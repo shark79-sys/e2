@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.6.5
+* Text entry (name, command, schedule text) uses the on-screen keyboard; the stock multi-tap box accepted only one character on some images.
+
 ## 1.6.4
 * Removed the diagnostic key logging; only real errors are logged to `/tmp/crontimer.log`.
 

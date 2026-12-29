@@ -32,6 +32,10 @@ from Screens.Screen import Screen
 from Screens.MessageBox import MessageBox
 from Screens.ChoiceBox import ChoiceBox
 from Screens.InputBox import InputBox
+try:
+    from Screens.VirtualKeyBoard import VirtualKeyBoard
+except ImportError:                      # very old images
+    VirtualKeyBoard = None
 from Screens.Standby import Standby, TryQuitMainloop
 from Screens import Standby as StandbyModule
 from Components.ActionMap import ActionMap
@@ -52,7 +56,7 @@ from .cronparser import CronExpr, validate, describe, DAYNAMES, MONTHNAMES
 from .translations import TR, translate, is_rtl, normalize
 from .crontab import sync_crontab, import_crontab, CRONTAB_FILE
 
-VERSION = "1.6.4"
+VERSION = "1.6.5"
 AUTHOR = "shark79"
 LICENSE_NAME = "GPL-2.0"
 CONFIG_FILE = "/etc/enigma2/crontimer.json"
@@ -690,6 +694,16 @@ def list_width(pad=12 + 20):
 
 
 # ------------------------------------------------------------ script UI
+def ask_text(session, callback, title, text="", maxsize=250):
+    """Text entry. The on-screen keyboard works on every remote; the stock
+    InputBox (multi-tap) only accepted one character on some images."""
+    if VirtualKeyBoard is not None:
+        session.openWithCallback(callback, VirtualKeyBoard, title=title, text=text)
+    else:
+        session.openWithCallback(callback, InputBox, title=title, text=text,
+                                 maxSize=maxsize, type=Input.TEXT)
+
+
 def about_text():
     return "\n".join([
         "%s   %s %s" % (_("Cron Timer"), _("Version"), VERSION),
@@ -1247,9 +1261,8 @@ class CronEditor(Screen, ConfigListScreen):
         self.close(text)
 
     def raw_edit(self):
-        self.session.openWithCallback(
-            self.got_raw, InputBox, title=_("Cron: min hour dom mon dow"),
-            text=self.current_text(), maxSize=60, type=Input.TEXT)
+        ask_text(self.session, self.got_raw, _("Cron: min hour dom mon dow"),
+                 self.current_text(), 60)
 
     def got_raw(self, value=None):
         if value is None:
@@ -1509,9 +1522,8 @@ class CronTimerList(ListNav, Screen):
             self.ask_name()
 
     def ask_name(self):
-        self.session.openWithCallback(
-            self.got_name, InputBox, title=_("Name"),
-            text=self.work.get("name", ""), maxSize=40, type=Input.TEXT)
+        ask_text(self.session, self.got_name, _("Name"),
+                 self.work.get("name", ""), 40)
 
     def got_name(self, value=None):
         if value is None:
@@ -1555,9 +1567,7 @@ class CronTimerList(ListNav, Screen):
             title = {"zap": _("Service reference"),
                      "command": _("Shell command"),
                      "message": _("Message text")}[choice[1]]
-            self.session.openWithCallback(
-                self.got_arg, InputBox, title=title,
-                text=default, maxSize=250, type=Input.TEXT)
+            ask_text(self.session, self.got_arg, title, default, 250)
         else:
             self.work["arg"] = ""
             self.work["crontab"] = False
