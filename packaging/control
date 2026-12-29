@@ -1,0 +1,9 @@
+Package: enigma2-plugin-extensions-crontimer
+Version: @VERSION@
+Description: CronTimer - modern cron scheduler: switch list, guided editor, script browser, crontab sync, crond control, 33 languages incl. Arabic, About page
+Section: extra
+Priority: optional
+Maintainer: shark79
+Architecture: all
+Depends: enigma2
+License: GPL-2.0-only

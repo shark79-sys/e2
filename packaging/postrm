@@ -1,0 +1,5 @@
+#!/bin/sh
+rm -rf /usr/lib/enigma2/python/Plugins/Extensions/CronTimer
+echo "CronTimer removed. Restart the GUI."
+echo "Timers, settings (/etc/enigma2/crontimer*.json) and the crontab lines it wrote were kept."
+exit 0

@@ -1,0 +1,3 @@
+#!/bin/sh
+echo "CronTimer installed. Restart the GUI (or reboot) to activate it."
+exit 0

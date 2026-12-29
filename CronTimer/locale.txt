@@ -1,0 +1,3914 @@
+[es]
+1|OK: activar/desactivar   MENU: crond/ajustes   INFO: ejecutar ahora   AZUL: scripts
+2|Eliminar
+3|Añadir
+4|Editar
+5|Scripts
+6|¿Eliminar '%s'?
+7|Error al guardar: %s
+8|Temporizador
+9|Cambiar a canal
+10|Pasar a standby
+11|Salir de standby
+12|Standby profundo (apagar)
+13|Reiniciar GUI
+14|Ejecutar comando de shell
+15|Mostrar mensaje
+16|Nombre
+17|Acción
+18|Referencia del servicio
+19|Comando de shell
+20|Texto del mensaje
+21|Expresión cron no válida: %s
+22|Scripts en %s
+23|OK: probar script   (%d encontrados)
+24|Cerrar
+25|Usar en temporizador
+26|Carpeta
+27|¿Ejecutar %s ahora?
+28|Ejecutando %s ... (EXIT para cancelar)
+29|(sin salida)
+30|%s  [código de salida %s]
+31|Seleccionar carpeta
+32|Seleccionar esta carpeta
+33|Accesos directos
+34|Carpeta: %s
+35|Ajustes
+36|Idioma
+37|Tamaño de fuente
+38|Carpeta de scripts
+39|Automático (idioma del receptor)
+40|Normal
+41|Grande
+42|Muy grande
+43|Enorme
+44|OK: cambiar ajuste
+45|Programación
+46|Plantilla
+47|Minuto
+48|Hora
+49|Día del mes
+50|Mes
+51|Día de la semana
+52|Personalizado (usa los campos de abajo)
+53|Cada minuto
+54|Cada hora (en :00)
+55|Diario a las 03:00
+56|Lun-Vie a las 07:30
+57|Semanal, lunes 03:00
+58|Mensual, día 1 a las 03:00
+59|Cada %s minutos
+60|En el minuto %s
+61|Cada hora
+62|Cada %s horas
+63|A las %s:xx
+64|Todos los días del mes
+65|Día %s
+66|Cada mes
+67|Todos los días de la semana
+68|De lunes a viernes
+69|Fin de semana (sáb, dom)
+70|lunes
+71|martes
+72|miércoles
+73|jueves
+74|viernes
+75|sábado
+76|domingo
+77|dom
+78|lun
+79|mar
+80|mié
+81|jue
+82|vie
+83|sáb
+84|ene
+85|feb
+86|mar
+87|abr
+88|may
+89|jun
+90|jul
+91|ago
+92|sep
+93|oct
+94|nov
+95|dic
+96|Personalizado: %s
+97|IZQUIERDA/DERECHA: cambiar   OK: elegir de la lista
+98|Cancelar
+99|Guardar
+100|Escribir texto cron
+101|Cron: min hora día mes día-sem
+102|No válido: %s
+103|Cron:
+104|Próximas ejecuciones:
+105|nunca
+106|Cada hora en el minuto %s
+107|Cada %s horas en el minuto %s
+108|A las %s
+109|Minuto %s, hora %s
+110|Lun-Vie
+111|día %s del mes
+112|en %s
+113|todos los días
+114|o
+115|Expresión no válida
+116|Programa acciones con expresiones cron, prueba scripts
+117|¿Guardar también en la crontab del sistema?
+118|Error al actualizar la crontab: %s
+119|Temporizador Cron
+120|Servicio cron
+121|Iniciar crond
+122|Detener crond
+123|Estado (crontab -l)
+124|crond: en ejecución (PID %s)
+125|crond: detenido
+126|Detalles
+127|activo
+128|detenido
+129|Desactivado
+130|Aún no hay temporizadores. Pulsa VERDE para añadir uno.
+131|Tamaño de pantalla
+132|Automático (%s)
+133|Editar nombre y acción
+134|Acerca de
+135|Programador cron y lanzador de scripts para Enigma2
+136|Idea, diseño y pruebas
+137|Código escrito con Claude
+138|Licencia
+139|Software libre, sin ninguna garantía.
+140|Versión
+141|Sí
+142|No
+143|OK: elegir   EXIT: cancelar
+
+[pt]
+1|OK: ligar/desligar   MENU: crond/definições   INFO: executar agora   AZUL: scripts
+2|Eliminar
+3|Adicionar
+4|Editar
+5|Scripts
+6|Eliminar '%s'?
+7|Falha ao guardar: %s
+8|Temporizador
+9|Mudar para o canal
+10|Entrar em standby
+11|Sair do standby
+12|Standby profundo (desligar)
+13|Reiniciar GUI
+14|Executar comando de shell
+15|Mostrar mensagem
+16|Nome
+17|Ação
+18|Referência do serviço
+19|Comando de shell
+20|Texto da mensagem
+21|Expressão cron inválida: %s
+22|Scripts em %s
+23|OK: testar script   (%d encontrados)
+24|Fechar
+25|Usar no temporizador
+26|Pasta
+27|Executar %s agora?
+28|A executar %s ... (EXIT para cancelar)
+29|(sem saída)
+30|%s  [código de saída %s]
+31|Selecionar pasta
+32|Selecionar esta pasta
+33|Atalhos
+34|Pasta: %s
+35|Definições
+36|Idioma
+37|Tamanho da letra
+38|Pasta de scripts
+39|Automático (idioma do recetor)
+40|Normal
+41|Grande
+42|Muito grande
+43|Enorme
+44|OK: alterar definição
+45|Agendamento
+46|Modelo
+47|Minuto
+48|Hora
+49|Dia do mês
+50|Mês
+51|Dia da semana
+52|Personalizado (usar os campos abaixo)
+53|Todos os minutos
+54|De hora a hora (às :00)
+55|Diariamente às 03:00
+56|Seg-Sex às 07:30
+57|Semanalmente, segunda 03:00
+58|Mensalmente, dia 1 às 03:00
+59|A cada %s minutos
+60|No minuto %s
+61|Todas as horas
+62|A cada %s horas
+63|Às %s:xx
+64|Todos os dias do mês
+65|Dia %s
+66|Todos os meses
+67|Todos os dias da semana
+68|De segunda a sexta
+69|Fim de semana (sáb, dom)
+70|segunda-feira
+71|terça-feira
+72|quarta-feira
+73|quinta-feira
+74|sexta-feira
+75|sábado
+76|domingo
+77|dom
+78|seg
+79|ter
+80|qua
+81|qui
+82|sex
+83|sáb
+84|jan
+85|fev
+86|mar
+87|abr
+88|mai
+89|jun
+90|jul
+91|ago
+92|set
+93|out
+94|nov
+95|dez
+96|Personalizado: %s
+97|ESQUERDA/DIREITA: alterar   OK: escolher da lista
+98|Cancelar
+99|Guardar
+100|Escrever texto cron
+101|Cron: min hora dia mês dia-sem
+102|Inválido: %s
+103|Cron:
+104|Próximas execuções:
+105|nunca
+106|Todas as horas no minuto %s
+107|A cada %s horas no minuto %s
+108|Às %s
+109|Minuto %s, hora %s
+110|Seg-Sex
+111|dia %s do mês
+112|em %s
+113|todos os dias
+114|ou
+115|Expressão inválida
+116|Agende ações com expressões cron, teste scripts
+117|Guardar também na crontab do sistema?
+118|Falha ao atualizar a crontab: %s
+119|Temporizador Cron
+120|Serviço cron
+121|Iniciar crond
+122|Parar crond
+123|Estado (crontab -l)
+124|crond: em execução (PID %s)
+125|crond: parado
+126|Detalhes
+127|ativo
+128|parado
+129|Desativado
+130|Ainda sem temporizadores. Prima VERDE para adicionar.
+131|Tamanho do ecrã
+132|Automático (%s)
+133|Editar nome e ação
+134|Acerca de
+135|Agendador cron e executor de scripts para Enigma2
+136|Ideia, conceção e testes
+137|Código escrito com o Claude
+138|Licença
+139|Software livre, fornecido sem qualquer garantia.
+140|Versão
+141|Sim
+142|Não
+143|OK: escolher   EXIT: cancelar
+
+[nl]
+1|OK: aan/uit   MENU: crond/instellingen   INFO: nu uitvoeren   BLAUW: scripts
+2|Verwijderen
+3|Toevoegen
+4|Bewerken
+5|Scripts
+6|'%s' verwijderen?
+7|Opslaan mislukt: %s
+8|Timer
+9|Naar zender schakelen
+10|Naar stand-by gaan
+11|Uit stand-by halen
+12|Diepe stand-by (afsluiten)
+13|GUI herstarten
+14|Shell-opdracht uitvoeren
+15|Bericht tonen
+16|Naam
+17|Actie
+18|Servicereferentie
+19|Shell-opdracht
+20|Berichttekst
+21|Ongeldige cron-expressie: %s
+22|Scripts in %s
+23|OK: script testen   (%d gevonden)
+24|Sluiten
+25|Gebruiken in timer
+26|Map
+27|%s nu uitvoeren?
+28|%s wordt uitgevoerd ... (EXIT om af te breken)
+29|(geen uitvoer)
+30|%s  [afsluitcode %s]
+31|Map kiezen
+32|Deze map kiezen
+33|Snelkoppelingen
+34|Map: %s
+35|Instellingen
+36|Taal
+37|Lettergrootte
+38|Scriptmap
+39|Automatisch (taal van de ontvanger)
+40|Normaal
+41|Groot
+42|Extra groot
+43|Enorm
+44|OK: instelling wijzigen
+45|Planning
+46|Voorinstelling
+47|Minuut
+48|Uur
+49|Dag van de maand
+50|Maand
+51|Dag van de week
+52|Aangepast (gebruik de velden hieronder)
+53|Elke minuut
+54|Elk uur (om :00)
+55|Dagelijks om 03:00
+56|Ma-Vr om 07:30
+57|Wekelijks, maandag 03:00
+58|Maandelijks, de 1e om 03:00
+59|Elke %s minuten
+60|Op minuut %s
+61|Elk uur
+62|Elke %s uur
+63|Om %s:xx
+64|Elke dag van de maand
+65|Dag %s
+66|Elke maand
+67|Elke dag van de week
+68|Maandag tot vrijdag
+69|Weekend (za, zo)
+70|maandag
+71|dinsdag
+72|woensdag
+73|donderdag
+74|vrijdag
+75|zaterdag
+76|zondag
+77|zo
+78|ma
+79|di
+80|wo
+81|do
+82|vr
+83|za
+84|jan
+85|feb
+86|mrt
+87|apr
+88|mei
+89|jun
+90|jul
+91|aug
+92|sep
+93|okt
+94|nov
+95|dec
+96|Aangepast: %s
+97|LINKS/RECHTS: wijzigen   OK: kiezen uit lijst
+98|Annuleren
+99|Opslaan
+100|Cron-tekst invoeren
+101|Cron: min uur dag maand weekdag
+102|Ongeldig: %s
+103|Cron:
+104|Volgende uitvoeringen:
+105|nooit
+106|Elk uur op minuut %s
+107|Elke %s uur op minuut %s
+108|Om %s
+109|Minuut %s, uur %s
+110|Ma-Vr
+111|dag %s van de maand
+112|in %s
+113|elke dag
+114|of
+115|Ongeldige expressie
+116|Plan acties met cron-expressies, test scripts
+117|Ook opslaan in de systeem-crontab?
+118|Crontab bijwerken mislukt: %s
+119|Cron-timer
+120|Cron-service
+121|crond starten
+122|crond stoppen
+123|Status (crontab -l)
+124|crond: actief (PID %s)
+125|crond: niet actief
+126|Details
+127|actief
+128|gestopt
+129|Uitgeschakeld
+130|Nog geen timers. Druk op GROEN om er een toe te voegen.
+131|Schermgrootte
+132|Automatisch (%s)
+133|Naam en actie bewerken
+134|Info
+135|Cron-planner en scriptuitvoerder voor Enigma2
+136|Idee, ontwerp en testen
+137|Code geschreven met Claude
+138|Licentie
+139|Vrije software, geleverd zonder enige garantie.
+140|Versie
+141|Ja
+142|Nee
+143|OK: kiezen   EXIT: annuleren
+
+[pl]
+1|OK: wł./wył.   MENU: crond/ustawienia   INFO: uruchom teraz   NIEBIESKI: skrypty
+2|Usuń
+3|Dodaj
+4|Edytuj
+5|Skrypty
+6|Usunąć '%s'?
+7|Zapis nie powiódł się: %s
+8|Timer
+9|Przełącz na kanał
+10|Przejdź w stan gotowości
+11|Wybudź ze stanu gotowości
+12|Głęboki standby (wyłączenie)
+13|Restart GUI
+14|Uruchom polecenie powłoki
+15|Pokaż komunikat
+16|Nazwa
+17|Akcja
+18|Odwołanie do usługi
+19|Polecenie powłoki
+20|Tekst komunikatu
+21|Nieprawidłowe wyrażenie cron: %s
+22|Skrypty w %s
+23|OK: testuj skrypt   (znaleziono: %d)
+24|Zamknij
+25|Użyj w timerze
+26|Folder
+27|Uruchomić %s teraz?
+28|Uruchamianie %s ... (EXIT aby przerwać)
+29|(brak wyjścia)
+30|%s  [kod wyjścia %s]
+31|Wybierz folder
+32|Wybierz ten folder
+33|Skróty
+34|Folder: %s
+35|Ustawienia
+36|Język
+37|Rozmiar czcionki
+38|Folder skryptów
+39|Automatycznie (język odbiornika)
+40|Normalny
+41|Duży
+42|Bardzo duży
+43|Ogromny
+44|OK: zmień ustawienie
+45|Harmonogram
+46|Szablon
+47|Minuta
+48|Godzina
+49|Dzień miesiąca
+50|Miesiąc
+51|Dzień tygodnia
+52|Własny (użyj pól poniżej)
+53|Co minutę
+54|Co godzinę (o :00)
+55|Codziennie o 03:00
+56|Pn-Pt o 07:30
+57|Co tydzień, poniedziałek 03:00
+58|Co miesiąc, 1. o 03:00
+59|Co %s min
+60|W minucie %s
+61|Co godzinę
+62|Co %s godz.
+63|O %s:xx
+64|Każdego dnia miesiąca
+65|Dzień %s
+66|Każdego miesiąca
+67|Każdego dnia tygodnia
+68|Od poniedziałku do piątku
+69|Weekend (sob, niedz)
+70|poniedziałek
+71|wtorek
+72|środa
+73|czwartek
+74|piątek
+75|sobota
+76|niedziela
+77|niedz
+78|pon
+79|wt
+80|śr
+81|czw
+82|pt
+83|sob
+84|sty
+85|lut
+86|mar
+87|kwi
+88|maj
+89|cze
+90|lip
+91|sie
+92|wrz
+93|paź
+94|lis
+95|gru
+96|Własny: %s
+97|LEWO/PRAWO: zmień   OK: wybierz z listy
+98|Anuluj
+99|Zapisz
+100|Wpisz tekst cron
+101|Cron: min godz dzień mies dzień-tyg
+102|Nieprawidłowe: %s
+103|Cron:
+104|Następne uruchomienia:
+105|nigdy
+106|Co godzinę w minucie %s
+107|Co %s godz. w minucie %s
+108|O %s
+109|Minuta %s, godzina %s
+110|Pn-Pt
+111|dzień %s miesiąca
+112|w: %s
+113|codziennie
+114|lub
+115|Nieprawidłowe wyrażenie
+116|Planuj akcje wyrażeniami cron, testuj skrypty
+117|Zapisać także w systemowym crontab?
+118|Aktualizacja crontab nie powiodła się: %s
+119|Cron Timer
+120|Usługa cron
+121|Uruchom crond
+122|Zatrzymaj crond
+123|Status (crontab -l)
+124|crond: działa (PID %s)
+125|crond: nie działa
+126|Szczegóły
+127|działa
+128|zatrzymany
+129|Wyłączony
+130|Brak timerów. Naciśnij ZIELONY, aby dodać.
+131|Rozmiar ekranu
+132|Automatycznie (%s)
+133|Edytuj nazwę i akcję
+134|Informacje
+135|Harmonogram cron i uruchamianie skryptów dla Enigma2
+136|Pomysł, projekt i testy
+137|Kod napisany z Claude
+138|Licencja
+139|Wolne oprogramowanie, bez jakiejkolwiek gwarancji.
+140|Wersja
+141|Tak
+142|Nie
+143|OK: wybierz   EXIT: anuluj
+
+[cs]
+1|OK: zap/vyp   MENU: crond/nastavení   INFO: spustit hned   MODRÁ: skripty
+2|Smazat
+3|Přidat
+4|Upravit
+5|Skripty
+6|Smazat '%s'?
+7|Uložení se nezdařilo: %s
+8|Časovač
+9|Přepnout na kanál
+10|Přejít do standby
+11|Probudit ze standby
+12|Hluboký standby (vypnutí)
+13|Restartovat GUI
+14|Spustit příkaz shellu
+15|Zobrazit zprávu
+16|Název
+17|Akce
+18|Reference služby
+19|Příkaz shellu
+20|Text zprávy
+21|Neplatný výraz cron: %s
+22|Skripty v %s
+23|OK: vyzkoušet skript   (nalezeno: %d)
+24|Zavřít
+25|Použít v časovači
+26|Složka
+27|Spustit %s nyní?
+28|Spouští se %s ... (EXIT pro zrušení)
+29|(žádný výstup)
+30|%s  [návratový kód %s]
+31|Vybrat složku
+32|Vybrat tuto složku
+33|Zkratky
+34|Složka: %s
+35|Nastavení
+36|Jazyk
+37|Velikost písma
+38|Složka skriptů
+39|Automaticky (jazyk přijímače)
+40|Normální
+41|Velké
+42|Extra velké
+43|Obří
+44|OK: změnit nastavení
+45|Plán
+46|Předvolba
+47|Minuta
+48|Hodina
+49|Den v měsíci
+50|Měsíc
+51|Den v týdnu
+52|Vlastní (použijte pole níže)
+53|Každou minutu
+54|Každou hodinu (v :00)
+55|Denně ve 03:00
+56|Po-Pá v 07:30
+57|Týdně, pondělí 03:00
+58|Měsíčně, 1. ve 03:00
+59|Každých %s minut
+60|V minutě %s
+61|Každou hodinu
+62|Každých %s hodin
+63|V %s:xx
+64|Každý den v měsíci
+65|Den %s
+66|Každý měsíc
+67|Každý den v týdnu
+68|Od pondělí do pátku
+69|Víkend (so, ne)
+70|pondělí
+71|úterý
+72|středa
+73|čtvrtek
+74|pátek
+75|sobota
+76|neděle
+77|ne
+78|po
+79|út
+80|st
+81|čt
+82|pá
+83|so
+84|led
+85|úno
+86|bře
+87|dub
+88|kvě
+89|čvn
+90|čvc
+91|srp
+92|zář
+93|říj
+94|lis
+95|pro
+96|Vlastní: %s
+97|VLEVO/VPRAVO: změnit   OK: vybrat ze seznamu
+98|Zrušit
+99|Uložit
+100|Zadat text cron
+101|Cron: min hod den měs den-týd
+102|Neplatné: %s
+103|Cron:
+104|Další spuštění:
+105|nikdy
+106|Každou hodinu v minutě %s
+107|Každých %s hodin v minutě %s
+108|V %s
+109|Minuta %s, hodina %s
+110|Po-Pá
+111|%s. den v měsíci
+112|v: %s
+113|každý den
+114|nebo
+115|Neplatný výraz
+116|Plánujte akce pomocí výrazů cron, testujte skripty
+117|Uložit také do systémového crontabu?
+118|Aktualizace crontabu se nezdařila: %s
+119|Cron časovač
+120|Služba cron
+121|Spustit crond
+122|Zastavit crond
+123|Stav (crontab -l)
+124|crond: běží (PID %s)
+125|crond: neběží
+126|Podrobnosti
+127|běží
+128|zastaveno
+129|Vypnuto
+130|Zatím žádné časovače. Stiskněte ZELENÉ pro přidání.
+131|Velikost obrazovky
+132|Automaticky (%s)
+133|Upravit název a akci
+134|O aplikaci
+135|Plánovač cron a spouštěč skriptů pro Enigma2
+136|Nápad, návrh a testování
+137|Kód napsán s Claude
+138|Licence
+139|Svobodný software, poskytovaný bez jakékoli záruky.
+140|Verze
+141|Ano
+142|Ne
+143|OK: vybrat   EXIT: zrušit
+
+[sk]
+1|OK: zap/vyp   MENU: crond/nastavenia   INFO: spustiť hneď   MODRÁ: skripty
+2|Odstrániť
+3|Pridať
+4|Upraviť
+5|Skripty
+6|Odstrániť '%s'?
+7|Uloženie zlyhalo: %s
+8|Časovač
+9|Prepnúť na kanál
+10|Prejsť do standby
+11|Prebudiť zo standby
+12|Hlboký standby (vypnutie)
+13|Reštartovať GUI
+14|Spustiť príkaz shellu
+15|Zobraziť správu
+16|Názov
+17|Akcia
+18|Referencia služby
+19|Príkaz shellu
+20|Text správy
+21|Neplatný výraz cron: %s
+22|Skripty v %s
+23|OK: vyskúšať skript   (nájdených: %d)
+24|Zavrieť
+25|Použiť v časovači
+26|Priečinok
+27|Spustiť %s teraz?
+28|Spúšťa sa %s ... (EXIT na zrušenie)
+29|(žiadny výstup)
+30|%s  [návratový kód %s]
+31|Vybrať priečinok
+32|Vybrať tento priečinok
+33|Odkazy
+34|Priečinok: %s
+35|Nastavenia
+36|Jazyk
+37|Veľkosť písma
+38|Priečinok skriptov
+39|Automaticky (jazyk prijímača)
+40|Normálne
+41|Veľké
+42|Extra veľké
+43|Obrovské
+44|OK: zmeniť nastavenie
+45|Plán
+46|Predvoľba
+47|Minúta
+48|Hodina
+49|Deň v mesiaci
+50|Mesiac
+51|Deň v týždni
+52|Vlastné (použite polia nižšie)
+53|Každú minútu
+54|Každú hodinu (o :00)
+55|Denne o 03:00
+56|Po-Pi o 07:30
+57|Týždenne, pondelok 03:00
+58|Mesačne, 1. o 03:00
+59|Každých %s minút
+60|V minúte %s
+61|Každú hodinu
+62|Každých %s hodín
+63|O %s:xx
+64|Každý deň v mesiaci
+65|Deň %s
+66|Každý mesiac
+67|Každý deň v týždni
+68|Od pondelka do piatka
+69|Víkend (so, ne)
+70|pondelok
+71|utorok
+72|streda
+73|štvrtok
+74|piatok
+75|sobota
+76|nedeľa
+77|ne
+78|po
+79|ut
+80|st
+81|št
+82|pi
+83|so
+84|jan
+85|feb
+86|mar
+87|apr
+88|máj
+89|jún
+90|júl
+91|aug
+92|sep
+93|okt
+94|nov
+95|dec
+96|Vlastné: %s
+97|VĽAVO/VPRAVO: zmeniť   OK: vybrať zo zoznamu
+98|Zrušiť
+99|Uložiť
+100|Zadať text cron
+101|Cron: min hod deň mes deň-týž
+102|Neplatné: %s
+103|Cron:
+104|Ďalšie spustenia:
+105|nikdy
+106|Každú hodinu v minúte %s
+107|Každých %s hodín v minúte %s
+108|O %s
+109|Minúta %s, hodina %s
+110|Po-Pi
+111|%s. deň v mesiaci
+112|v: %s
+113|každý deň
+114|alebo
+115|Neplatný výraz
+116|Plánujte akcie pomocou výrazov cron, testujte skripty
+117|Uložiť aj do systémového crontabu?
+118|Aktualizácia crontabu zlyhala: %s
+119|Cron časovač
+120|Služba cron
+121|Spustiť crond
+122|Zastaviť crond
+123|Stav (crontab -l)
+124|crond: beží (PID %s)
+125|crond: nebeží
+126|Podrobnosti
+127|beží
+128|zastavené
+129|Vypnuté
+130|Zatiaľ žiadne časovače. Stlačte ZELENÉ na pridanie.
+131|Veľkosť obrazovky
+132|Automaticky (%s)
+133|Upraviť názov a akciu
+134|O aplikácii
+135|Plánovač cron a spúšťač skriptov pre Enigma2
+136|Nápad, návrh a testovanie
+137|Kód napísaný s Claude
+138|Licencia
+139|Slobodný softvér, poskytovaný bez akejkoľvek záruky.
+140|Verzia
+141|Áno
+142|Nie
+143|OK: vybrať   EXIT: zrušiť
+
+[sl]
+1|OK: vkl/izkl   MENU: crond/nastavitve   INFO: zaženi zdaj   MODRA: skripte
+2|Izbriši
+3|Dodaj
+4|Uredi
+5|Skripte
+6|Izbrišem '%s'?
+7|Shranjevanje ni uspelo: %s
+8|Časovnik
+9|Preklopi na kanal
+10|Preklopi v pripravljenost
+11|Zbudi iz pripravljenosti
+12|Globoka pripravljenost (izklop)
+13|Ponovno zaženi GUI
+14|Zaženi ukaz lupine
+15|Prikaži sporočilo
+16|Ime
+17|Dejanje
+18|Sklic storitve
+19|Ukaz lupine
+20|Besedilo sporočila
+21|Neveljaven izraz cron: %s
+22|Skripte v %s
+23|OK: preizkusi skripto   (najdenih: %d)
+24|Zapri
+25|Uporabi v časovniku
+26|Mapa
+27|Zaženem %s zdaj?
+28|Izvajanje %s ... (EXIT za prekinitev)
+29|(brez izpisa)
+30|%s  [izhodna koda %s]
+31|Izberi mapo
+32|Izberi to mapo
+33|Bližnjice
+34|Mapa: %s
+35|Nastavitve
+36|Jezik
+37|Velikost pisave
+38|Mapa skript
+39|Samodejno (jezik sprejemnika)
+40|Običajna
+41|Velika
+42|Zelo velika
+43|Ogromna
+44|OK: spremeni nastavitev
+45|Urnik
+46|Predloga
+47|Minuta
+48|Ura
+49|Dan v mesecu
+50|Mesec
+51|Dan v tednu
+52|Po meri (uporabi polja spodaj)
+53|Vsako minuto
+54|Vsako uro (ob :00)
+55|Dnevno ob 03:00
+56|Pon-Pet ob 07:30
+57|Tedensko, ponedeljek 03:00
+58|Mesečno, 1. ob 03:00
+59|Vsakih %s minut
+60|V minuti %s
+61|Vsako uro
+62|Vsakih %s ur
+63|Ob %s:xx
+64|Vsak dan v mesecu
+65|Dan %s
+66|Vsak mesec
+67|Vsak dan v tednu
+68|Od ponedeljka do petka
+69|Vikend (sob, ned)
+70|ponedeljek
+71|torek
+72|sreda
+73|četrtek
+74|petek
+75|sobota
+76|nedelja
+77|ned
+78|pon
+79|tor
+80|sre
+81|čet
+82|pet
+83|sob
+84|jan
+85|feb
+86|mar
+87|apr
+88|maj
+89|jun
+90|jul
+91|avg
+92|sep
+93|okt
+94|nov
+95|dec
+96|Po meri: %s
+97|LEVO/DESNO: spremeni   OK: izberi s seznama
+98|Prekliči
+99|Shrani
+100|Vnesi besedilo cron
+101|Cron: min ura dan mes dan-ted
+102|Neveljavno: %s
+103|Cron:
+104|Naslednji zagoni:
+105|nikoli
+106|Vsako uro v minuti %s
+107|Vsakih %s ur v minuti %s
+108|Ob %s
+109|Minuta %s, ura %s
+110|Pon-Pet
+111|%s. dan v mesecu
+112|v: %s
+113|vsak dan
+114|ali
+115|Neveljaven izraz
+116|Načrtujte dejanja z izrazi cron, preizkusite skripte
+117|Shranim tudi v sistemski crontab?
+118|Posodobitev crontaba ni uspela: %s
+119|Cron časovnik
+120|Storitev cron
+121|Zaženi crond
+122|Ustavi crond
+123|Stanje (crontab -l)
+124|crond: teče (PID %s)
+125|crond: ne teče
+126|Podrobnosti
+127|teče
+128|ustavljen
+129|Onemogočeno
+130|Še ni časovnikov. Pritisnite ZELENO za dodajanje.
+131|Velikost zaslona
+132|Samodejno (%s)
+133|Uredi ime in dejanje
+134|O programu
+135|Načrtovalnik cron in zaganjalnik skript za Enigma2
+136|Zamisel, zasnova in testiranje
+137|Kodo je napisal Claude
+138|Licenca
+139|Prosta programska oprema, brez kakršnega koli jamstva.
+140|Različica
+141|Da
+142|Ne
+143|OK: izberi   EXIT: prekliči
+
+[hr]
+1|OK: uklj/isklj   MENU: crond/postavke   INFO: pokreni odmah   PLAVA: skripte
+2|Izbriši
+3|Dodaj
+4|Uredi
+5|Skripte
+6|Izbrisati '%s'?
+7|Spremanje nije uspjelo: %s
+8|Tajmer
+9|Prebaci na kanal
+10|Prijeđi u stanje pripravnosti
+11|Probudi iz stanja pripravnosti
+12|Duboka pripravnost (gašenje)
+13|Ponovno pokreni GUI
+14|Pokreni naredbu ljuske
+15|Prikaži poruku
+16|Naziv
+17|Radnja
+18|Referenca usluge
+19|Naredba ljuske
+20|Tekst poruke
+21|Neispravan cron izraz: %s
+22|Skripte u %s
+23|OK: testiraj skriptu   (pronađeno: %d)
+24|Zatvori
+25|Koristi u tajmeru
+26|Mapa
+27|Pokrenuti %s sada?
+28|Izvodi se %s ... (EXIT za prekid)
+29|(nema izlaza)
+30|%s  [izlazni kod %s]
+31|Odaberi mapu
+32|Odaberi ovu mapu
+33|Prečaci
+34|Mapa: %s
+35|Postavke
+36|Jezik
+37|Veličina fonta
+38|Mapa skripti
+39|Automatski (jezik prijemnika)
+40|Normalna
+41|Velika
+42|Vrlo velika
+43|Ogromna
+44|OK: promijeni postavku
+45|Raspored
+46|Predložak
+47|Minuta
+48|Sat
+49|Dan u mjesecu
+50|Mjesec
+51|Dan u tjednu
+52|Prilagođeno (koristite polja ispod)
+53|Svake minute
+54|Svakog sata (u :00)
+55|Svaki dan u 03:00
+56|Pon-Pet u 07:30
+57|Tjedno, ponedjeljak 03:00
+58|Mjesečno, 1. u 03:00
+59|Svakih %s minuta
+60|U minuti %s
+61|Svakog sata
+62|Svakih %s sati
+63|U %s:xx
+64|Svaki dan u mjesecu
+65|Dan %s
+66|Svaki mjesec
+67|Svaki dan u tjednu
+68|Od ponedjeljka do petka
+69|Vikend (sub, ned)
+70|ponedjeljak
+71|utorak
+72|srijeda
+73|četvrtak
+74|petak
+75|subota
+76|nedjelja
+77|ned
+78|pon
+79|uto
+80|sri
+81|čet
+82|pet
+83|sub
+84|sij
+85|velj
+86|ožu
+87|tra
+88|svi
+89|lip
+90|srp
+91|kol
+92|ruj
+93|lis
+94|stu
+95|pro
+96|Prilagođeno: %s
+97|LIJEVO/DESNO: promijeni   OK: odaberi s popisa
+98|Odustani
+99|Spremi
+100|Upiši cron tekst
+101|Cron: min sat dan mj dan-tj
+102|Neispravno: %s
+103|Cron:
+104|Sljedeća izvođenja:
+105|nikada
+106|Svakog sata u minuti %s
+107|Svakih %s sati u minuti %s
+108|U %s
+109|Minuta %s, sat %s
+110|Pon-Pet
+111|%s. dan u mjesecu
+112|u: %s
+113|svaki dan
+114|ili
+115|Neispravan izraz
+116|Zakažite radnje cron izrazima, testirajte skripte
+117|Spremiti i u sistemski crontab?
+118|Ažuriranje crontaba nije uspjelo: %s
+119|Cron tajmer
+120|Cron usluga
+121|Pokreni crond
+122|Zaustavi crond
+123|Stanje (crontab -l)
+124|crond: radi (PID %s)
+125|crond: ne radi
+126|Pojedinosti
+127|radi
+128|zaustavljen
+129|Onemogućeno
+130|Još nema tajmera. Pritisnite ZELENO za dodavanje.
+131|Veličina zaslona
+132|Automatski (%s)
+133|Uredi naziv i radnju
+134|O programu
+135|Cron planer i pokretač skripti za Enigma2
+136|Ideja, dizajn i testiranje
+137|Kod napisan uz Claude
+138|Licenca
+139|Slobodan softver, bez ikakvog jamstva.
+140|Verzija
+141|Da
+142|Ne
+143|OK: odaberi   EXIT: odustani
+
+[da]
+1|OK: til/fra   MENU: crond/indstillinger   INFO: kør nu   BLÅ: scripts
+2|Slet
+3|Tilføj
+4|Rediger
+5|Scripts
+6|Slet '%s'?
+7|Kunne ikke gemme: %s
+8|Timer
+9|Skift til kanal
+10|Gå i standby
+11|Væk fra standby
+12|Dyb standby (sluk)
+13|Genstart GUI
+14|Kør shell-kommando
+15|Vis besked
+16|Navn
+17|Handling
+18|Tjenestereference
+19|Shell-kommando
+20|Beskedtekst
+21|Ugyldigt cron-udtryk: %s
+22|Scripts i %s
+23|OK: test script   (%d fundet)
+24|Luk
+25|Brug i timer
+26|Mappe
+27|Kør %s nu?
+28|Kører %s ... (EXIT for at afbryde)
+29|(intet output)
+30|%s  [afslutningskode %s]
+31|Vælg mappe
+32|Vælg denne mappe
+33|Genveje
+34|Mappe: %s
+35|Indstillinger
+36|Sprog
+37|Skriftstørrelse
+38|Scriptmappe
+39|Automatisk (modtagerens sprog)
+40|Normal
+41|Stor
+42|Ekstra stor
+43|Kæmpe
+44|OK: skift indstilling
+45|Tidsplan
+46|Skabelon
+47|Minut
+48|Time
+49|Dag i måneden
+50|Måned
+51|Ugedag
+52|Brugerdefineret (brug felterne nedenfor)
+53|Hvert minut
+54|Hver time (kl. :00)
+55|Dagligt kl. 03:00
+56|Man-Fre kl. 07:30
+57|Ugentligt, mandag 03:00
+58|Månedligt, den 1. kl. 03:00
+59|Hvert %s. minut
+60|I minut %s
+61|Hver time
+62|Hver %s. time
+63|Kl. %s:xx
+64|Hver dag i måneden
+65|Dag %s
+66|Hver måned
+67|Hver ugedag
+68|Mandag til fredag
+69|Weekend (lør, søn)
+70|mandag
+71|tirsdag
+72|onsdag
+73|torsdag
+74|fredag
+75|lørdag
+76|søndag
+77|søn
+78|man
+79|tir
+80|ons
+81|tor
+82|fre
+83|lør
+84|jan
+85|feb
+86|mar
+87|apr
+88|maj
+89|jun
+90|jul
+91|aug
+92|sep
+93|okt
+94|nov
+95|dec
+96|Brugerdefineret: %s
+97|VENSTRE/HØJRE: skift   OK: vælg fra liste
+98|Annuller
+99|Gem
+100|Skriv cron-tekst
+101|Cron: min time dag md ugedag
+102|Ugyldigt: %s
+103|Cron:
+104|Næste kørsler:
+105|aldrig
+106|Hver time i minut %s
+107|Hver %s. time i minut %s
+108|Kl. %s
+109|Minut %s, time %s
+110|Man-Fre
+111|dag %s i måneden
+112|i %s
+113|hver dag
+114|eller
+115|Ugyldigt udtryk
+116|Planlæg handlinger med cron-udtryk, test scripts
+117|Gem også i system-crontab?
+118|Opdatering af crontab mislykkedes: %s
+119|Cron-timer
+120|Cron-tjeneste
+121|Start crond
+122|Stop crond
+123|Status (crontab -l)
+124|crond: kører (PID %s)
+125|crond: kører ikke
+126|Detaljer
+127|kører
+128|stoppet
+129|Deaktiveret
+130|Ingen timere endnu. Tryk GRØN for at tilføje.
+131|Skærmstørrelse
+132|Automatisk (%s)
+133|Rediger navn og handling
+134|Om
+135|Cron-planlægger og scriptstarter til Enigma2
+136|Idé, design og test
+137|Kode skrevet med Claude
+138|Licens
+139|Fri software, leveret uden nogen garanti.
+140|Version
+141|Ja
+142|Nej
+143|OK: vælg   EXIT: annuller
+
+[sv]
+1|OK: på/av   MENU: crond/inställningar   INFO: kör nu   BLÅ: skript
+2|Ta bort
+3|Lägg till
+4|Redigera
+5|Skript
+6|Ta bort '%s'?
+7|Det gick inte att spara: %s
+8|Timer
+9|Byt till kanal
+10|Gå till standby
+11|Väck från standby
+12|Djup standby (avstängning)
+13|Starta om GUI
+14|Kör skalkommando
+15|Visa meddelande
+16|Namn
+17|Åtgärd
+18|Tjänstreferens
+19|Skalkommando
+20|Meddelandetext
+21|Ogiltigt cron-uttryck: %s
+22|Skript i %s
+23|OK: testa skript   (%d hittades)
+24|Stäng
+25|Använd i timer
+26|Mapp
+27|Köra %s nu?
+28|Kör %s ... (EXIT för att avbryta)
+29|(ingen utdata)
+30|%s  [slutkod %s]
+31|Välj mapp
+32|Välj denna mapp
+33|Genvägar
+34|Mapp: %s
+35|Inställningar
+36|Språk
+37|Teckenstorlek
+38|Skriptmapp
+39|Automatiskt (mottagarens språk)
+40|Normal
+41|Stor
+42|Extra stor
+43|Enorm
+44|OK: ändra inställning
+45|Schema
+46|Mall
+47|Minut
+48|Timme
+49|Dag i månaden
+50|Månad
+51|Veckodag
+52|Anpassat (använd fälten nedan)
+53|Varje minut
+54|Varje timme (kl. :00)
+55|Dagligen kl. 03:00
+56|Mån-Fre kl. 07:30
+57|Varje vecka, måndag 03:00
+58|Varje månad, den 1:a kl. 03:00
+59|Var %s:e minut
+60|Vid minut %s
+61|Varje timme
+62|Var %s:e timme
+63|Kl. %s:xx
+64|Varje dag i månaden
+65|Dag %s
+66|Varje månad
+67|Varje veckodag
+68|Måndag till fredag
+69|Helg (lör, sön)
+70|måndag
+71|tisdag
+72|onsdag
+73|torsdag
+74|fredag
+75|lördag
+76|söndag
+77|sön
+78|mån
+79|tis
+80|ons
+81|tors
+82|fre
+83|lör
+84|jan
+85|feb
+86|mar
+87|apr
+88|maj
+89|jun
+90|jul
+91|aug
+92|sep
+93|okt
+94|nov
+95|dec
+96|Anpassat: %s
+97|VÄNSTER/HÖGER: ändra   OK: välj från lista
+98|Avbryt
+99|Spara
+100|Skriv cron-text
+101|Cron: min tim dag mån veckodag
+102|Ogiltigt: %s
+103|Cron:
+104|Nästa körningar:
+105|aldrig
+106|Varje timme vid minut %s
+107|Var %s:e timme vid minut %s
+108|Kl. %s
+109|Minut %s, timme %s
+110|Mån-Fre
+111|dag %s i månaden
+112|i %s
+113|varje dag
+114|eller
+115|Ogiltigt uttryck
+116|Schemalägg åtgärder med cron-uttryck, testa skript
+117|Spara även i system-crontab?
+118|Det gick inte att uppdatera crontab: %s
+119|Cron-timer
+120|Cron-tjänst
+121|Starta crond
+122|Stoppa crond
+123|Status (crontab -l)
+124|crond: körs (PID %s)
+125|crond: körs inte
+126|Detaljer
+127|körs
+128|stoppad
+129|Inaktiverad
+130|Inga timers än. Tryck GRÖN för att lägga till.
+131|Skärmstorlek
+132|Automatiskt (%s)
+133|Redigera namn och åtgärd
+134|Om
+135|Cron-schemaläggare och skriptkörare för Enigma2
+136|Idé, design och testning
+137|Kod skriven med Claude
+138|Licens
+139|Fri programvara, utan någon garanti.
+140|Version
+141|Ja
+142|Nej
+143|OK: välj   EXIT: avbryt
+
+[no]
+1|OK: av/på   MENU: crond/innstillinger   INFO: kjør nå   BLÅ: skript
+2|Slett
+3|Legg til
+4|Rediger
+5|Skript
+6|Slette '%s'?
+7|Kunne ikke lagre: %s
+8|Timer
+9|Bytt til kanal
+10|Gå i standby
+11|Vekk fra standby
+12|Dyp standby (slå av)
+13|Start GUI på nytt
+14|Kjør skallkommando
+15|Vis melding
+16|Navn
+17|Handling
+18|Tjenestereferanse
+19|Skallkommando
+20|Meldingstekst
+21|Ugyldig cron-uttrykk: %s
+22|Skript i %s
+23|OK: test skript   (%d funnet)
+24|Lukk
+25|Bruk i timer
+26|Mappe
+27|Kjøre %s nå?
+28|Kjører %s ... (EXIT for å avbryte)
+29|(ingen utdata)
+30|%s  [avslutningskode %s]
+31|Velg mappe
+32|Velg denne mappen
+33|Snarveier
+34|Mappe: %s
+35|Innstillinger
+36|Språk
+37|Skriftstørrelse
+38|Skriptmappe
+39|Automatisk (mottakerens språk)
+40|Normal
+41|Stor
+42|Ekstra stor
+43|Enorm
+44|OK: endre innstilling
+45|Tidsplan
+46|Mal
+47|Minutt
+48|Time
+49|Dag i måneden
+50|Måned
+51|Ukedag
+52|Egendefinert (bruk feltene under)
+53|Hvert minutt
+54|Hver time (kl. :00)
+55|Daglig kl. 03:00
+56|Man-Fre kl. 07:30
+57|Ukentlig, mandag 03:00
+58|Månedlig, den 1. kl. 03:00
+59|Hvert %s. minutt
+60|I minutt %s
+61|Hver time
+62|Hver %s. time
+63|Kl. %s:xx
+64|Hver dag i måneden
+65|Dag %s
+66|Hver måned
+67|Hver ukedag
+68|Mandag til fredag
+69|Helg (lør, søn)
+70|mandag
+71|tirsdag
+72|onsdag
+73|torsdag
+74|fredag
+75|lørdag
+76|søndag
+77|søn
+78|man
+79|tir
+80|ons
+81|tor
+82|fre
+83|lør
+84|jan
+85|feb
+86|mar
+87|apr
+88|mai
+89|jun
+90|jul
+91|aug
+92|sep
+93|okt
+94|nov
+95|des
+96|Egendefinert: %s
+97|VENSTRE/HØYRE: endre   OK: velg fra liste
+98|Avbryt
+99|Lagre
+100|Skriv cron-tekst
+101|Cron: min time dag mnd ukedag
+102|Ugyldig: %s
+103|Cron:
+104|Neste kjøringer:
+105|aldri
+106|Hver time i minutt %s
+107|Hver %s. time i minutt %s
+108|Kl. %s
+109|Minutt %s, time %s
+110|Man-Fre
+111|dag %s i måneden
+112|i %s
+113|hver dag
+114|eller
+115|Ugyldig uttrykk
+116|Planlegg handlinger med cron-uttrykk, test skript
+117|Lagre også i system-crontab?
+118|Oppdatering av crontab mislyktes: %s
+119|Cron-timer
+120|Cron-tjeneste
+121|Start crond
+122|Stopp crond
+123|Status (crontab -l)
+124|crond: kjører (PID %s)
+125|crond: kjører ikke
+126|Detaljer
+127|kjører
+128|stoppet
+129|Deaktivert
+130|Ingen timere ennå. Trykk GRØNN for å legge til.
+131|Skjermstørrelse
+132|Automatisk (%s)
+133|Rediger navn og handling
+134|Om
+135|Cron-planlegger og skriptstarter for Enigma2
+136|Idé, design og testing
+137|Kode skrevet med Claude
+138|Lisens
+139|Fri programvare, levert uten noen garanti.
+140|Versjon
+141|Ja
+142|Nei
+143|OK: velg   EXIT: avbryt
+
+[fi]
+1|OK: päälle/pois   MENU: crond/asetukset   INFO: suorita nyt   SININEN: skriptit
+2|Poista
+3|Lisää
+4|Muokkaa
+5|Skriptit
+6|Poistetaanko '%s'?
+7|Tallennus epäonnistui: %s
+8|Ajastin
+9|Vaihda kanavalle
+10|Siirry valmiustilaan
+11|Herätä valmiustilasta
+12|Syvä valmiustila (sammutus)
+13|Käynnistä GUI uudelleen
+14|Suorita komentotulkin komento
+15|Näytä viesti
+16|Nimi
+17|Toiminto
+18|Palveluviite
+19|Komentotulkin komento
+20|Viestiteksti
+21|Virheellinen cron-lauseke: %s
+22|Skriptit: %s
+23|OK: testaa skripti   (löytyi %d)
+24|Sulje
+25|Käytä ajastimessa
+26|Kansio
+27|Suoritetaanko %s nyt?
+28|Suoritetaan %s ... (EXIT keskeyttää)
+29|(ei tulostetta)
+30|%s  [paluukoodi %s]
+31|Valitse kansio
+32|Valitse tämä kansio
+33|Oikopolut
+34|Kansio: %s
+35|Asetukset
+36|Kieli
+37|Fonttikoko
+38|Skriptikansio
+39|Automaattinen (vastaanottimen kieli)
+40|Normaali
+41|Suuri
+42|Erittäin suuri
+43|Valtava
+44|OK: muuta asetusta
+45|Aikataulu
+46|Malli
+47|Minuutti
+48|Tunti
+49|Kuukauden päivä
+50|Kuukausi
+51|Viikonpäivä
+52|Oma (käytä alla olevia kenttiä)
+53|Joka minuutti
+54|Joka tunti (:00)
+55|Päivittäin klo 03:00
+56|Ma-Pe klo 07:30
+57|Viikoittain, maanantai 03:00
+58|Kuukausittain, 1. päivä klo 03:00
+59|%s minuutin välein
+60|Minuutilla %s
+61|Joka tunti
+62|%s tunnin välein
+63|Klo %s:xx
+64|Joka kuukauden päivä
+65|Päivä %s
+66|Joka kuukausi
+67|Joka viikonpäivä
+68|Maanantaista perjantaihin
+69|Viikonloppu (la, su)
+70|maanantai
+71|tiistai
+72|keskiviikko
+73|torstai
+74|perjantai
+75|lauantai
+76|sunnuntai
+77|su
+78|ma
+79|ti
+80|ke
+81|to
+82|pe
+83|la
+84|tam
+85|hel
+86|maa
+87|huh
+88|tou
+89|kes
+90|hei
+91|elo
+92|syy
+93|lok
+94|mar
+95|jou
+96|Oma: %s
+97|VASEN/OIKEA: muuta   OK: valitse luettelosta
+98|Peruuta
+99|Tallenna
+100|Kirjoita cron-teksti
+101|Cron: min tunti päivä kk viikonpv
+102|Virheellinen: %s
+103|Cron:
+104|Seuraavat suoritukset:
+105|ei koskaan
+106|Joka tunti minuutilla %s
+107|%s tunnin välein minuutilla %s
+108|Klo %s
+109|Minuutti %s, tunti %s
+110|Ma-Pe
+111|kuukauden %s. päivä
+112|kuukausi: %s
+113|joka päivä
+114|tai
+115|Virheellinen lauseke
+116|Ajasta toimintoja cron-lausekkeilla, testaa skriptejä
+117|Tallennetaanko myös järjestelmän crontabiin?
+118|Crontabin päivitys epäonnistui: %s
+119|Cron-ajastin
+120|Cron-palvelu
+121|Käynnistä crond
+122|Pysäytä crond
+123|Tila (crontab -l)
+124|crond: käynnissä (PID %s)
+125|crond: ei käynnissä
+126|Tiedot
+127|käynnissä
+128|pysäytetty
+129|Pois käytöstä
+130|Ei vielä ajastimia. Lisää painamalla VIHREÄ.
+131|Näytön koko
+132|Automaattinen (%s)
+133|Muokkaa nimeä ja toimintoa
+134|Tietoja
+135|Cron-ajastin ja skriptien suorittaja Enigma2:lle
+136|Idea, suunnittelu ja testaus
+137|Koodi kirjoitettu Clauden kanssa
+138|Lisenssi
+139|Vapaa ohjelmisto, ilman mitään takuuta.
+140|Versio
+141|Kyllä
+142|Ei
+143|OK: valitse   EXIT: peruuta
+
+[et]
+1|OK: sees/väljas   MENU: crond/seaded   INFO: käivita kohe   SININE: skriptid
+2|Kustuta
+3|Lisa
+4|Muuda
+5|Skriptid
+6|Kustutada '%s'?
+7|Salvestamine ebaõnnestus: %s
+8|Taimer
+9|Lülita kanalile
+10|Mine ooterežiimi
+11|Ärata ooterežiimist
+12|Sügav ooterežiim (väljalülitus)
+13|Taaskäivita GUI
+14|Käivita shelli käsk
+15|Näita teadet
+16|Nimi
+17|Toiming
+18|Teenuse viide
+19|Shelli käsk
+20|Teate tekst
+21|Vigane cron-avaldis: %s
+22|Skriptid: %s
+23|OK: testi skripti   (leitud: %d)
+24|Sulge
+25|Kasuta taimeris
+26|Kaust
+27|Käivitada %s nüüd?
+28|Käivitan %s ... (EXIT katkestab)
+29|(väljundit pole)
+30|%s  [väljumiskood %s]
+31|Vali kaust
+32|Vali see kaust
+33|Otseteed
+34|Kaust: %s
+35|Seaded
+36|Keel
+37|Fondi suurus
+38|Skriptide kaust
+39|Automaatne (vastuvõtja keel)
+40|Tavaline
+41|Suur
+42|Eriti suur
+43|Hiiglaslik
+44|OK: muuda seadet
+45|Ajakava
+46|Mall
+47|Minut
+48|Tund
+49|Kuupäev
+50|Kuu
+51|Nädalapäev
+52|Kohandatud (kasuta allolevaid välju)
+53|Iga minut
+54|Iga tund (kell :00)
+55|Iga päev kell 03:00
+56|E-R kell 07:30
+57|Iga nädal, esmaspäev 03:00
+58|Iga kuu, 1. kuupäev kell 03:00
+59|Iga %s minuti järel
+60|Minutil %s
+61|Iga tund
+62|Iga %s tunni järel
+63|Kell %s:xx
+64|Kuu iga päev
+65|Päev %s
+66|Iga kuu
+67|Nädala iga päev
+68|Esmaspäevast reedeni
+69|Nädalavahetus (L, P)
+70|esmaspäev
+71|teisipäev
+72|kolmapäev
+73|neljapäev
+74|reede
+75|laupäev
+76|pühapäev
+77|P
+78|E
+79|T
+80|K
+81|N
+82|R
+83|L
+84|jaan
+85|veebr
+86|märts
+87|apr
+88|mai
+89|juuni
+90|juuli
+91|aug
+92|sept
+93|okt
+94|nov
+95|dets
+96|Kohandatud: %s
+97|VASAK/PAREM: muuda   OK: vali loendist
+98|Loobu
+99|Salvesta
+100|Sisesta cron-tekst
+101|Cron: min tund päev kuu nädalapäev
+102|Vigane: %s
+103|Cron:
+104|Järgmised käivitused:
+105|mitte kunagi
+106|Iga tund minutil %s
+107|Iga %s tunni järel minutil %s
+108|Kell %s
+109|Minut %s, tund %s
+110|E-R
+111|kuu %s. päev
+112|kuu: %s
+113|iga päev
+114|või
+115|Vigane avaldis
+116|Ajasta toiminguid cron-avaldistega, testi skripte
+117|Salvestada ka süsteemi crontabi?
+118|Crontabi uuendamine ebaõnnestus: %s
+119|Cron-taimer
+120|Cron-teenus
+121|Käivita crond
+122|Peata crond
+123|Olek (crontab -l)
+124|crond: töötab (PID %s)
+125|crond: ei tööta
+126|Üksikasjad
+127|töötab
+128|peatatud
+129|Keelatud
+130|Taimereid pole veel. Lisamiseks vajuta ROHELIST.
+131|Ekraani suurus
+132|Automaatne (%s)
+133|Muuda nime ja toimingut
+134|Teave
+135|Cron-ajastaja ja skriptide käivitaja Enigma2 jaoks
+136|Idee, kujundus ja testimine
+137|Kood kirjutatud Claude'iga
+138|Litsents
+139|Vaba tarkvara, ilma igasuguse garantiita.
+140|Versioon
+141|Jah
+142|Ei
+143|OK: vali   EXIT: loobu
+
+[is]
+1|OK: kveikja/slökkva   MENU: crond/stillingar   INFO: keyra núna   BLÁTT: skriftur
+2|Eyða
+3|Bæta við
+4|Breyta
+5|Skriftur
+6|Eyða '%s'?
+7|Vistun mistókst: %s
+8|Tímastillir
+9|Skipta yfir á rás
+10|Fara í biðstöðu
+11|Vekja úr biðstöðu
+12|Djúp biðstaða (slökkva)
+13|Endurræsa GUI
+14|Keyra skeljarskipun
+15|Birta skilaboð
+16|Heiti
+17|Aðgerð
+18|Tilvísun þjónustu
+19|Skeljarskipun
+20|Texti skilaboða
+21|Ógild cron-segð: %s
+22|Skriftur í %s
+23|OK: prófa skriftu   (%d fundust)
+24|Loka
+25|Nota í tímastilli
+26|Mappa
+27|Keyra %s núna?
+28|Keyri %s ... (EXIT til að hætta við)
+29|(ekkert úttak)
+30|%s  [skilakóði %s]
+31|Velja möppu
+32|Velja þessa möppu
+33|Flýtileiðir
+34|Mappa: %s
+35|Stillingar
+36|Tungumál
+37|Leturstærð
+38|Skriftumappa
+39|Sjálfvirkt (tungumál móttakara)
+40|Venjulegt
+41|Stórt
+42|Mjög stórt
+43|Risastórt
+44|OK: breyta stillingu
+45|Tímaáætlun
+46|Sniðmát
+47|Mínúta
+48|Klukkustund
+49|Dagur mánaðar
+50|Mánuður
+51|Vikudagur
+52|Sérsniðið (notaðu reitina hér að neðan)
+53|Á hverri mínútu
+54|Á hverri klukkustund (kl. :00)
+55|Daglega kl. 03:00
+56|Mán-Fös kl. 07:30
+57|Vikulega, mánudagur 03:00
+58|Mánaðarlega, 1. kl. 03:00
+59|Á %s mínútna fresti
+60|Á mínútu %s
+61|Á hverri klukkustund
+62|Á %s klukkustunda fresti
+63|Kl. %s:xx
+64|Alla daga mánaðarins
+65|Dagur %s
+66|Alla mánuði
+67|Alla daga vikunnar
+68|Mánudaga til föstudaga
+69|Helgi (lau, sun)
+70|mánudagur
+71|þriðjudagur
+72|miðvikudagur
+73|fimmtudagur
+74|föstudagur
+75|laugardagur
+76|sunnudagur
+77|sun
+78|mán
+79|þri
+80|mið
+81|fim
+82|fös
+83|lau
+84|jan
+85|feb
+86|mar
+87|apr
+88|maí
+89|jún
+90|júl
+91|ágú
+92|sep
+93|okt
+94|nóv
+95|des
+96|Sérsniðið: %s
+97|VINSTRI/HÆGRI: breyta   OK: velja af lista
+98|Hætta við
+99|Vista
+100|Slá inn cron-texta
+101|Cron: mín klst dagur mán vikudagur
+102|Ógilt: %s
+103|Cron:
+104|Næstu keyrslur:
+105|aldrei
+106|Á hverri klukkustund á mínútu %s
+107|Á %s klukkustunda fresti á mínútu %s
+108|Kl. %s
+109|Mínúta %s, klukkustund %s
+110|Mán-Fös
+111|dagur %s í mánuði
+112|í %s
+113|alla daga
+114|eða
+115|Ógild segð
+116|Tímasettu aðgerðir með cron-segðum, prófaðu skriftur
+117|Vista líka í kerfis-crontab?
+118|Uppfærsla crontab mistókst: %s
+119|Cron-tímastillir
+120|Cron-þjónusta
+121|Ræsa crond
+122|Stöðva crond
+123|Staða (crontab -l)
+124|crond: í gangi (PID %s)
+125|crond: ekki í gangi
+126|Nánar
+127|í gangi
+128|stöðvað
+129|Óvirkt
+130|Engir tímastillar ennþá. Ýttu á GRÆNT til að bæta við.
+131|Skjástærð
+132|Sjálfvirkt (%s)
+133|Breyta heiti og aðgerð
+134|Um forritið
+135|Cron-tímasetning og skriftukeyrsla fyrir Enigma2
+136|Hugmynd, hönnun og prófanir
+137|Kóði skrifaður með Claude
+138|Leyfi
+139|Frjáls hugbúnaður, án nokkurrar ábyrgðar.
+140|Útgáfa
+141|Já
+142|Nei
+143|OK: velja   EXIT: hætta við
+
+[lv]
+1|OK: ieslēgt/izslēgt   MENU: crond/iestatījumi   INFO: palaist tagad   ZILĀ: skripti
+2|Dzēst
+3|Pievienot
+4|Rediģēt
+5|Skripti
+6|Dzēst '%s'?
+7|Saglabāšana neizdevās: %s
+8|Taimeris
+9|Pārslēgt uz kanālu
+10|Pāriet gaidstāvē
+11|Pamodināt no gaidstāves
+12|Dziļā gaidstāve (izslēgšana)
+13|Pārstartēt GUI
+14|Palaist čaulas komandu
+15|Rādīt ziņojumu
+16|Nosaukums
+17|Darbība
+18|Pakalpojuma atsauce
+19|Čaulas komanda
+20|Ziņojuma teksts
+21|Nederīga cron izteiksme: %s
+22|Skripti mapē %s
+23|OK: testēt skriptu   (atrasti: %d)
+24|Aizvērt
+25|Izmantot taimerī
+26|Mape
+27|Palaist %s tagad?
+28|Darbojas %s ... (EXIT, lai pārtrauktu)
+29|(nav izvades)
+30|%s  [izejas kods %s]
+31|Izvēlēties mapi
+32|Izvēlēties šo mapi
+33|Saīsnes
+34|Mape: %s
+35|Iestatījumi
+36|Valoda
+37|Fonta izmērs
+38|Skriptu mape
+39|Automātiski (uztvērēja valoda)
+40|Parasts
+41|Liels
+42|Ļoti liels
+43|Milzīgs
+44|OK: mainīt iestatījumu
+45|Grafiks
+46|Sagatave
+47|Minūte
+48|Stunda
+49|Mēneša diena
+50|Mēnesis
+51|Nedēļas diena
+52|Pielāgots (izmantojiet laukus zemāk)
+53|Katru minūti
+54|Katru stundu (plkst. :00)
+55|Katru dienu plkst. 03:00
+56|Pr-Pk plkst. 07:30
+57|Katru nedēļu, pirmdiena 03:00
+58|Katru mēnesi, 1. datumā plkst. 03:00
+59|Ik pēc %s minūtēm
+60|Minūtē %s
+61|Katru stundu
+62|Ik pēc %s stundām
+63|Plkst. %s:xx
+64|Katru mēneša dienu
+65|Diena %s
+66|Katru mēnesi
+67|Katru nedēļas dienu
+68|No pirmdienas līdz piektdienai
+69|Nedēļas nogale (se, sv)
+70|pirmdiena
+71|otrdiena
+72|trešdiena
+73|ceturtdiena
+74|piektdiena
+75|sestdiena
+76|svētdiena
+77|Sv
+78|Pr
+79|Ot
+80|Tr
+81|Ce
+82|Pk
+83|Se
+84|jan
+85|feb
+86|mar
+87|apr
+88|mai
+89|jūn
+90|jūl
+91|aug
+92|sep
+93|okt
+94|nov
+95|dec
+96|Pielāgots: %s
+97|PA KREISI/PA LABI: mainīt   OK: izvēlēties no saraksta
+98|Atcelt
+99|Saglabāt
+100|Ievadīt cron tekstu
+101|Cron: min st diena mēn nedēļas diena
+102|Nederīgs: %s
+103|Cron:
+104|Nākamās palaišanas:
+105|nekad
+106|Katru stundu minūtē %s
+107|Ik pēc %s stundām minūtē %s
+108|Plkst. %s
+109|Minūte %s, stunda %s
+110|Pr-Pk
+111|mēneša %s. diena
+112|mēnesis: %s
+113|katru dienu
+114|vai
+115|Nederīga izteiksme
+116|Plānojiet darbības ar cron izteiksmēm, testējiet skriptus
+117|Saglabāt arī sistēmas crontab?
+118|Crontab atjaunināšana neizdevās: %s
+119|Cron taimeris
+120|Cron pakalpojums
+121|Palaist crond
+122|Apturēt crond
+123|Statuss (crontab -l)
+124|crond: darbojas (PID %s)
+125|crond: nedarbojas
+126|Detaļas
+127|darbojas
+128|apturēts
+129|Atspējots
+130|Taimeru vēl nav. Nospiediet ZAĻO, lai pievienotu.
+131|Ekrāna izmērs
+132|Automātiski (%s)
+133|Rediģēt nosaukumu un darbību
+134|Par programmu
+135|Cron plānotājs un skriptu palaidējs priekš Enigma2
+136|Ideja, dizains un testēšana
+137|Kods uzrakstīts ar Claude
+138|Licence
+139|Brīva programmatūra, bez jebkādas garantijas.
+140|Versija
+141|Jā
+142|Nē
+143|OK: izvēlēties   EXIT: atcelt
+
+[lt]
+1|OK: įj./išj.   MENU: crond/nustatymai   INFO: vykdyti dabar   MĖLYNAS: scenarijai
+2|Ištrinti
+3|Pridėti
+4|Redaguoti
+5|Scenarijai
+6|Ištrinti '%s'?
+7|Nepavyko išsaugoti: %s
+8|Laikmatis
+9|Perjungti į kanalą
+10|Pereiti į budėjimo režimą
+11|Pažadinti iš budėjimo režimo
+12|Gilus budėjimas (išjungimas)
+13|Perkrauti GUI
+14|Vykdyti apvalkalo komandą
+15|Rodyti pranešimą
+16|Pavadinimas
+17|Veiksmas
+18|Paslaugos nuoroda
+19|Apvalkalo komanda
+20|Pranešimo tekstas
+21|Netinkama cron išraiška: %s
+22|Scenarijai aplanke %s
+23|OK: išbandyti scenarijų   (rasta: %d)
+24|Uždaryti
+25|Naudoti laikmatyje
+26|Aplankas
+27|Vykdyti %s dabar?
+28|Vykdoma %s ... (EXIT nutraukti)
+29|(išvesties nėra)
+30|%s  [išėjimo kodas %s]
+31|Pasirinkti aplanką
+32|Pasirinkti šį aplanką
+33|Nuorodos
+34|Aplankas: %s
+35|Nustatymai
+36|Kalba
+37|Šrifto dydis
+38|Scenarijų aplankas
+39|Automatiškai (imtuvo kalba)
+40|Įprastas
+41|Didelis
+42|Labai didelis
+43|Milžiniškas
+44|OK: keisti nustatymą
+45|Tvarkaraštis
+46|Šablonas
+47|Minutė
+48|Valanda
+49|Mėnesio diena
+50|Mėnuo
+51|Savaitės diena
+52|Pasirinktinis (naudokite laukus žemiau)
+53|Kas minutę
+54|Kas valandą (:00)
+55|Kasdien 03:00
+56|Pr-Pn 07:30
+57|Kas savaitę, pirmadienį 03:00
+58|Kas mėnesį, 1 d. 03:00
+59|Kas %s min.
+60|%s minutę
+61|Kas valandą
+62|Kas %s val.
+63|%s:xx val.
+64|Kiekvieną mėnesio dieną
+65|%s diena
+66|Kas mėnesį
+67|Kiekvieną savaitės dieną
+68|Nuo pirmadienio iki penktadienio
+69|Savaitgalis (š, sk)
+70|pirmadienis
+71|antradienis
+72|trečiadienis
+73|ketvirtadienis
+74|penktadienis
+75|šeštadienis
+76|sekmadienis
+77|sk
+78|pr
+79|an
+80|tr
+81|kt
+82|pn
+83|št
+84|saus
+85|vas
+86|kov
+87|bal
+88|geg
+89|birž
+90|liep
+91|rugp
+92|rugs
+93|spal
+94|lapkr
+95|gruod
+96|Pasirinktinis: %s
+97|KAIRĖN/DEŠINĖN: keisti   OK: rinktis iš sąrašo
+98|Atšaukti
+99|Išsaugoti
+100|Įvesti cron tekstą
+101|Cron: min val diena mėn sav. diena
+102|Netinkama: %s
+103|Cron:
+104|Kiti paleidimai:
+105|niekada
+106|Kas valandą %s minutę
+107|Kas %s val. %s minutę
+108|%s
+109|Minutė %s, valanda %s
+110|Pr-Pn
+111|mėnesio %s diena
+112|mėnuo: %s
+113|kasdien
+114|arba
+115|Netinkama išraiška
+116|Planuokite veiksmus cron išraiškomis, išbandykite scenarijus
+117|Išsaugoti ir sistemos crontab?
+118|Nepavyko atnaujinti crontab: %s
+119|Cron laikmatis
+120|Cron paslauga
+121|Paleisti crond
+122|Sustabdyti crond
+123|Būsena (crontab -l)
+124|crond: veikia (PID %s)
+125|crond: neveikia
+126|Išsami informacija
+127|veikia
+128|sustabdyta
+129|Išjungta
+130|Laikmačių dar nėra. Paspauskite ŽALIĄ, kad pridėtumėte.
+131|Ekrano dydis
+132|Automatiškai (%s)
+133|Redaguoti pavadinimą ir veiksmą
+134|Apie
+135|Cron planuoklis ir scenarijų vykdyklė Enigma2
+136|Idėja, dizainas ir testavimas
+137|Kodas parašytas su Claude
+138|Licencija
+139|Laisvoji programinė įranga, be jokios garantijos.
+140|Versija
+141|Taip
+142|Ne
+143|OK: pasirinkti   EXIT: atšaukti
+
+[tr]
+1|OK: aç/kapat   MENU: crond/ayarlar   INFO: şimdi çalıştır   MAVİ: betikler
+2|Sil
+3|Ekle
+4|Düzenle
+5|Betikler
+6|'%s' silinsin mi?
+7|Kaydetme başarısız: %s
+8|Zamanlayıcı
+9|Kanala geç
+10|Bekleme moduna geç
+11|Bekleme modundan çıkar
+12|Derin bekleme (kapat)
+13|GUI'yi yeniden başlat
+14|Kabuk komutu çalıştır
+15|Mesaj göster
+16|Ad
+17|Eylem
+18|Servis referansı
+19|Kabuk komutu
+20|Mesaj metni
+21|Geçersiz cron ifadesi: %s
+22|%s içindeki betikler
+23|OK: betiği dene   (%d bulundu)
+24|Kapat
+25|Zamanlayıcıda kullan
+26|Klasör
+27|%s şimdi çalıştırılsın mı?
+28|%s çalışıyor ... (iptal için EXIT)
+29|(çıktı yok)
+30|%s  [çıkış kodu %s]
+31|Klasör seç
+32|Bu klasörü seç
+33|Kısayollar
+34|Klasör: %s
+35|Ayarlar
+36|Dil
+37|Yazı boyutu
+38|Betik klasörü
+39|Otomatik (alıcı dili)
+40|Normal
+41|Büyük
+42|Çok büyük
+43|Devasa
+44|OK: ayarı değiştir
+45|Zamanlama
+46|Şablon
+47|Dakika
+48|Saat
+49|Ayın günü
+50|Ay
+51|Haftanın günü
+52|Özel (aşağıdaki alanları kullanın)
+53|Her dakika
+54|Her saat (:00'da)
+55|Her gün 03:00'te
+56|Pzt-Cum 07:30'da
+57|Haftalık, pazartesi 03:00
+58|Aylık, 1'inde 03:00'te
+59|Her %s dakikada bir
+60|%s. dakikada
+61|Her saat
+62|Her %s saatte bir
+63|%s:xx'te
+64|Ayın her günü
+65|%s. gün
+66|Her ay
+67|Haftanın her günü
+68|Pazartesiden cumaya
+69|Hafta sonu (Cmt, Paz)
+70|pazartesi
+71|salı
+72|çarşamba
+73|perşembe
+74|cuma
+75|cumartesi
+76|pazar
+77|Paz
+78|Pzt
+79|Sal
+80|Çar
+81|Per
+82|Cum
+83|Cmt
+84|Oca
+85|Şub
+86|Mar
+87|Nis
+88|May
+89|Haz
+90|Tem
+91|Ağu
+92|Eyl
+93|Eki
+94|Kas
+95|Ara
+96|Özel: %s
+97|SOL/SAĞ: değiştir   OK: listeden seç
+98|İptal
+99|Kaydet
+100|Cron metni gir
+101|Cron: dk saat gün ay haftanın günü
+102|Geçersiz: %s
+103|Cron:
+104|Sonraki çalıştırmalar:
+105|asla
+106|Her saat %s. dakikada
+107|Her %s saatte bir, %s. dakikada
+108|%s'te
+109|Dakika %s, saat %s
+110|Pzt-Cum
+111|ayın %s. günü
+112|ay: %s
+113|her gün
+114|veya
+115|Geçersiz ifade
+116|Eylemleri cron ifadeleriyle zamanlayın, betikleri test edin
+117|Sistem crontab'ına da kaydedilsin mi?
+118|Crontab güncellemesi başarısız: %s
+119|Cron Zamanlayıcı
+120|Cron servisi
+121|crond başlat
+122|crond durdur
+123|Durum (crontab -l)
+124|crond: çalışıyor (PID %s)
+125|crond: çalışmıyor
+126|Ayrıntılar
+127|çalışıyor
+128|durduruldu
+129|Devre dışı
+130|Henüz zamanlayıcı yok. Eklemek için YEŞİL'e basın.
+131|Ekran boyutu
+132|Otomatik (%s)
+133|Adı ve eylemi düzenle
+134|Hakkında
+135|Enigma2 için cron zamanlayıcı ve betik çalıştırıcı
+136|Fikir, tasarım ve test
+137|Kod Claude ile yazıldı
+138|Lisans
+139|Özgür yazılım, hiçbir garanti verilmez.
+140|Sürüm
+141|Evet
+142|Hayır
+143|OK: seç   EXIT: iptal
+
+[el]
+1|OK: ενεργ./απενεργ.   MENU: crond/ρυθμίσεις   INFO: εκτέλεση τώρα   ΜΠΛΕ: σενάρια
+2|Διαγραφή
+3|Προσθήκη
+4|Επεξεργασία
+5|Σενάρια
+6|Διαγραφή του '%s';
+7|Αποτυχία αποθήκευσης: %s
+8|Χρονοδιακόπτης
+9|Αλλαγή σε κανάλι
+10|Μετάβαση σε αναμονή
+11|Αφύπνιση από αναμονή
+12|Βαθιά αναμονή (τερματισμός)
+13|Επανεκκίνηση GUI
+14|Εκτέλεση εντολής κελύφους
+15|Εμφάνιση μηνύματος
+16|Όνομα
+17|Ενέργεια
+18|Αναφορά υπηρεσίας
+19|Εντολή κελύφους
+20|Κείμενο μηνύματος
+21|Μη έγκυρη έκφραση cron: %s
+22|Σενάρια στο %s
+23|OK: δοκιμή σεναρίου   (βρέθηκαν %d)
+24|Κλείσιμο
+25|Χρήση σε χρονοδιακόπτη
+26|Φάκελος
+27|Εκτέλεση του %s τώρα;
+28|Εκτέλεση του %s ... (EXIT για ακύρωση)
+29|(καμία έξοδος)
+30|%s  [κωδικός εξόδου %s]
+31|Επιλογή φακέλου
+32|Επιλογή αυτού του φακέλου
+33|Συντομεύσεις
+34|Φάκελος: %s
+35|Ρυθμίσεις
+36|Γλώσσα
+37|Μέγεθος γραμματοσειράς
+38|Φάκελος σεναρίων
+39|Αυτόματα (γλώσσα δέκτη)
+40|Κανονικό
+41|Μεγάλο
+42|Πολύ μεγάλο
+43|Τεράστιο
+44|OK: αλλαγή ρύθμισης
+45|Προγραμματισμός
+46|Πρότυπο
+47|Λεπτό
+48|Ώρα
+49|Ημέρα του μήνα
+50|Μήνας
+51|Ημέρα της εβδομάδας
+52|Προσαρμοσμένο (χρησιμοποιήστε τα πεδία παρακάτω)
+53|Κάθε λεπτό
+54|Κάθε ώρα (στις :00)
+55|Καθημερινά στις 03:00
+56|Δευ-Παρ στις 07:30
+57|Εβδομαδιαία, Δευτέρα 03:00
+58|Μηνιαία, την 1η στις 03:00
+59|Κάθε %s λεπτά
+60|Στο λεπτό %s
+61|Κάθε ώρα
+62|Κάθε %s ώρες
+63|Στις %s:xx
+64|Κάθε ημέρα του μήνα
+65|Ημέρα %s
+66|Κάθε μήνα
+67|Κάθε ημέρα της εβδομάδας
+68|Δευτέρα έως Παρασκευή
+69|Σαββατοκύριακο (Σαβ, Κυρ)
+70|Δευτέρα
+71|Τρίτη
+72|Τετάρτη
+73|Πέμπτη
+74|Παρασκευή
+75|Σάββατο
+76|Κυριακή
+77|Κυρ
+78|Δευ
+79|Τρί
+80|Τετ
+81|Πέμ
+82|Παρ
+83|Σάβ
+84|Ιαν
+85|Φεβ
+86|Μαρ
+87|Απρ
+88|Μάι
+89|Ιούν
+90|Ιούλ
+91|Αύγ
+92|Σεπ
+93|Οκτ
+94|Νοε
+95|Δεκ
+96|Προσαρμοσμένο: %s
+97|ΑΡΙΣΤΕΡΑ/ΔΕΞΙΑ: αλλαγή   OK: επιλογή από λίστα
+98|Ακύρωση
+99|Αποθήκευση
+100|Εισαγωγή κειμένου cron
+101|Cron: λεπτ ώρα ημέρα μήνας ημ.εβδ.
+102|Μη έγκυρο: %s
+103|Cron:
+104|Επόμενες εκτελέσεις:
+105|ποτέ
+106|Κάθε ώρα στο λεπτό %s
+107|Κάθε %s ώρες στο λεπτό %s
+108|Στις %s
+109|Λεπτό %s, ώρα %s
+110|Δευ-Παρ
+111|ημέρα %s του μήνα
+112|σε %s
+113|κάθε μέρα
+114|ή
+115|Μη έγκυρη έκφραση
+116|Προγραμματίστε ενέργειες με εκφράσεις cron, δοκιμάστε σενάρια
+117|Αποθήκευση και στο crontab του συστήματος;
+118|Αποτυχία ενημέρωσης crontab: %s
+119|Cron Timer
+120|Υπηρεσία cron
+121|Εκκίνηση crond
+122|Διακοπή crond
+123|Κατάσταση (crontab -l)
+124|crond: εκτελείται (PID %s)
+125|crond: δεν εκτελείται
+126|Λεπτομέρειες
+127|εκτελείται
+128|σταματημένο
+129|Απενεργοποιημένο
+130|Δεν υπάρχουν χρονοδιακόπτες. Πατήστε ΠΡΑΣΙΝΟ για προσθήκη.
+131|Μέγεθος οθόνης
+132|Αυτόματα (%s)
+133|Επεξεργασία ονόματος και ενέργειας
+134|Πληροφορίες
+135|Προγραμματιστής cron και εκτελεστής σεναρίων για Enigma2
+136|Ιδέα, σχεδιασμός και δοκιμές
+137|Κώδικας γραμμένος με το Claude
+138|Άδεια χρήσης
+139|Ελεύθερο λογισμικό, χωρίς καμία εγγύηση.
+140|Έκδοση
+141|Ναι
+142|Όχι
+143|OK: επιλογή   EXIT: ακύρωση
+
+[sq]
+1|OK: aktiv/çaktiv   MENU: crond/cilësimet   INFO: ekzekuto tani   BLU: skriptet
+2|Fshij
+3|Shto
+4|Ndrysho
+5|Skriptet
+6|Të fshihet '%s'?
+7|Ruajtja dështoi: %s
+8|Kohëmatës
+9|Kalo te kanali
+10|Kalo në gatishmëri
+11|Zgjo nga gatishmëria
+12|Gatishmëri e thellë (fikje)
+13|Rinis GUI
+14|Ekzekuto komandën e shell-it
+15|Shfaq mesazh
+16|Emri
+17|Veprimi
+18|Referenca e shërbimit
+19|Komanda e shell-it
+20|Teksti i mesazhit
+21|Shprehje cron e pavlefshme: %s
+22|Skriptet në %s
+23|OK: testo skriptin   (u gjetën %d)
+24|Mbyll
+25|Përdor te kohëmatësi
+26|Dosja
+27|Të ekzekutohet %s tani?
+28|Po ekzekutohet %s ... (EXIT për ndërprerje)
+29|(pa dalje)
+30|%s  [kodi i daljes %s]
+31|Zgjidh dosjen
+32|Zgjidh këtë dosje
+33|Shkurtore
+34|Dosja: %s
+35|Cilësimet
+36|Gjuha
+37|Madhësia e shkronjave
+38|Dosja e skripteve
+39|Automatike (gjuha e marrësit)
+40|Normale
+41|E madhe
+42|Shumë e madhe
+43|Gjigante
+44|OK: ndrysho cilësimin
+45|Orari
+46|Shabllon
+47|Minuta
+48|Ora
+49|Dita e muajit
+50|Muaji
+51|Dita e javës
+52|Personalizuar (përdor fushat më poshtë)
+53|Çdo minutë
+54|Çdo orë (në :00)
+55|Çdo ditë në 03:00
+56|Hën-Pre në 07:30
+57|Çdo javë, e hënë 03:00
+58|Çdo muaj, më 1 në 03:00
+59|Çdo %s minuta
+60|Në minutën %s
+61|Çdo orë
+62|Çdo %s orë
+63|Në %s:xx
+64|Çdo ditë të muajit
+65|Dita %s
+66|Çdo muaj
+67|Çdo ditë të javës
+68|Nga e hëna në të premte
+69|Fundjavë (Sht, Die)
+70|e hënë
+71|e martë
+72|e mërkurë
+73|e enjte
+74|e premte
+75|e shtunë
+76|e diel
+77|Die
+78|Hën
+79|Mar
+80|Mër
+81|Enj
+82|Pre
+83|Sht
+84|Jan
+85|Shk
+86|Mar
+87|Pri
+88|Maj
+89|Qer
+90|Kor
+91|Gus
+92|Sht
+93|Tet
+94|Nën
+95|Dhj
+96|Personalizuar: %s
+97|MAJTAS/DJATHTAS: ndrysho   OK: zgjidh nga lista
+98|Anulo
+99|Ruaj
+100|Shkruaj tekstin cron
+101|Cron: min ora dita muaji dita-javës
+102|E pavlefshme: %s
+103|Cron:
+104|Ekzekutimet e radhës:
+105|kurrë
+106|Çdo orë në minutën %s
+107|Çdo %s orë në minutën %s
+108|Në %s
+109|Minuta %s, ora %s
+110|Hën-Pre
+111|dita %s e muajit
+112|në %s
+113|çdo ditë
+114|ose
+115|Shprehje e pavlefshme
+116|Planifiko veprime me shprehje cron, testo skriptet
+117|Të ruhet edhe në crontab-in e sistemit?
+118|Përditësimi i crontab dështoi: %s
+119|Kohëmatës Cron
+120|Shërbimi cron
+121|Nis crond
+122|Ndalo crond
+123|Gjendja (crontab -l)
+124|crond: po funksionon (PID %s)
+125|crond: nuk funksionon
+126|Detaje
+127|aktiv
+128|i ndaluar
+129|I çaktivizuar
+130|Ende pa kohëmatës. Shtyp JESHILE për të shtuar.
+131|Madhësia e ekranit
+132|Automatike (%s)
+133|Ndrysho emrin dhe veprimin
+134|Rreth
+135|Planifikues cron dhe ekzekutues skriptesh për Enigma2
+136|Ideja, dizajni dhe testimi
+137|Kodi u shkrua me Claude
+138|Licenca
+139|Softuer i lirë, pa asnjë garanci.
+140|Versioni
+141|Po
+142|Jo
+143|OK: zgjidh   EXIT: anulo
+
+[bg]
+1|OK: вкл./изкл.   MENU: crond/настройки   INFO: стартиране   СИНЬО: скриптове
+2|Изтриване
+3|Добавяне
+4|Редактиране
+5|Скриптове
+6|Да се изтрие ли '%s'?
+7|Неуспешно записване: %s
+8|Таймер
+9|Превключване на канал
+10|Преминаване в режим на готовност
+11|Събуждане от готовност
+12|Дълбока готовност (изключване)
+13|Рестарт на GUI
+14|Изпълнение на команда
+15|Показване на съобщение
+16|Име
+17|Действие
+18|Референция на услугата
+19|Команда
+20|Текст на съобщението
+21|Невалиден cron израз: %s
+22|Скриптове в %s
+23|OK: тест на скрипт   (намерени: %d)
+24|Затваряне
+25|Използване в таймер
+26|Папка
+27|Да се стартира ли %s сега?
+28|Изпълнява се %s ... (EXIT за отказ)
+29|(няма изход)
+30|%s  [код на изход %s]
+31|Избор на папка
+32|Избор на тази папка
+33|Бързи връзки
+34|Папка: %s
+35|Настройки
+36|Език
+37|Размер на шрифта
+38|Папка със скриптове
+39|Автоматично (език на приемника)
+40|Нормален
+41|Голям
+42|Много голям
+43|Огромен
+44|OK: промяна на настройка
+45|График
+46|Шаблон
+47|Минута
+48|Час
+49|Ден от месеца
+50|Месец
+51|Ден от седмицата
+52|Персонален (използвайте полетата долу)
+53|Всяка минута
+54|Всеки час (в :00)
+55|Всеки ден в 03:00
+56|Пон-Пет в 07:30
+57|Седмично, понеделник 03:00
+58|Месечно, на 1-во число в 03:00
+59|На всеки %s минути
+60|В минута %s
+61|Всеки час
+62|На всеки %s часа
+63|В %s:xx
+64|Всеки ден от месеца
+65|Ден %s
+66|Всеки месец
+67|Всеки ден от седмицата
+68|От понеделник до петък
+69|Почивни дни (съб, нед)
+70|понеделник
+71|вторник
+72|сряда
+73|четвъртък
+74|петък
+75|събота
+76|неделя
+77|нед
+78|пон
+79|вто
+80|сря
+81|чет
+82|пет
+83|съб
+84|яну
+85|фев
+86|мар
+87|апр
+88|май
+89|юни
+90|юли
+91|авг
+92|сеп
+93|окт
+94|ное
+95|дек
+96|Персонален: %s
+97|НАЛЯВО/НАДЯСНО: промяна   OK: избор от списък
+98|Отказ
+99|Запис
+100|Въведете cron текст
+101|Cron: мин час ден мес седм.ден
+102|Невалидно: %s
+103|Cron:
+104|Следващи изпълнения:
+105|никога
+106|Всеки час в минута %s
+107|На всеки %s часа в минута %s
+108|В %s
+109|Минута %s, час %s
+110|Пон-Пет
+111|%s-о число на месеца
+112|през %s
+113|всеки ден
+114|или
+115|Невалиден израз
+116|Планиране на действия с cron изрази, тест на скриптове
+117|Да се запише ли и в системния crontab?
+118|Неуспешно обновяване на crontab: %s
+119|Cron таймер
+120|Cron услуга
+121|Старт на crond
+122|Стоп на crond
+123|Състояние (crontab -l)
+124|crond: работи (PID %s)
+125|crond: не работи
+126|Подробности
+127|работи
+128|спрян
+129|Изключен
+130|Все още няма таймери. Натиснете ЗЕЛЕНО за добавяне.
+131|Размер на екрана
+132|Автоматично (%s)
+133|Редакция на име и действие
+134|Относно
+135|Cron планировчик и стартиране на скриптове за Enigma2
+136|Идея, дизайн и тестване
+137|Кодът е написан с Claude
+138|Лиценз
+139|Свободен софтуер, без каквато и да е гаранция.
+140|Версия
+141|Да
+142|Не
+143|OK: избор   EXIT: отказ
+
+[ru]
+1|OK: вкл./выкл.   MENU: crond/настройки   INFO: запустить   СИНЯЯ: скрипты
+2|Удалить
+3|Добавить
+4|Изменить
+5|Скрипты
+6|Удалить '%s'?
+7|Не удалось сохранить: %s
+8|Таймер
+9|Переключить на канал
+10|Перейти в режим ожидания
+11|Выйти из режима ожидания
+12|Глубокий сон (выключение)
+13|Перезапустить GUI
+14|Выполнить команду shell
+15|Показать сообщение
+16|Название
+17|Действие
+18|Ссылка на службу
+19|Команда shell
+20|Текст сообщения
+21|Неверное cron-выражение: %s
+22|Скрипты в %s
+23|OK: проверить скрипт   (найдено: %d)
+24|Закрыть
+25|Использовать в таймере
+26|Папка
+27|Запустить %s сейчас?
+28|Выполняется %s ... (EXIT для отмены)
+29|(нет вывода)
+30|%s  [код возврата %s]
+31|Выберите папку
+32|Выбрать эту папку
+33|Быстрый переход
+34|Папка: %s
+35|Настройки
+36|Язык
+37|Размер шрифта
+38|Папка скриптов
+39|Автоматически (язык ресивера)
+40|Обычный
+41|Крупный
+42|Очень крупный
+43|Огромный
+44|OK: изменить параметр
+45|Расписание
+46|Шаблон
+47|Минута
+48|Час
+49|День месяца
+50|Месяц
+51|День недели
+52|Свое (используйте поля ниже)
+53|Каждую минуту
+54|Каждый час (в :00)
+55|Ежедневно в 03:00
+56|Пн-Пт в 07:30
+57|Еженедельно, понедельник 03:00
+58|Ежемесячно, 1-го числа в 03:00
+59|Каждые %s мин.
+60|На минуте %s
+61|Каждый час
+62|Каждые %s ч.
+63|В %s:xx
+64|Каждый день месяца
+65|День %s
+66|Каждый месяц
+67|Каждый день недели
+68|С понедельника по пятницу
+69|Выходные (сб, вс)
+70|понедельник
+71|вторник
+72|среда
+73|четверг
+74|пятница
+75|суббота
+76|воскресенье
+77|вс
+78|пн
+79|вт
+80|ср
+81|чт
+82|пт
+83|сб
+84|янв
+85|фев
+86|мар
+87|апр
+88|май
+89|июн
+90|июл
+91|авг
+92|сен
+93|окт
+94|ноя
+95|дек
+96|Свое: %s
+97|ВЛЕВО/ВПРАВО: изменить   OK: выбрать из списка
+98|Отмена
+99|Сохранить
+100|Введите cron-текст
+101|Cron: мин час день мес дн.нед.
+102|Неверно: %s
+103|Cron:
+104|Ближайшие запуски:
+105|никогда
+106|Каждый час на минуте %s
+107|Каждые %s ч. на минуте %s
+108|В %s
+109|Минута %s, час %s
+110|Пн-Пт
+111|%s-е число месяца
+112|в %s
+113|каждый день
+114|или
+115|Неверное выражение
+116|Планирование действий по cron-выражениям, проверка скриптов
+117|Сохранить также в системный crontab?
+118|Не удалось обновить crontab: %s
+119|Cron-таймер
+120|Служба cron
+121|Запустить crond
+122|Остановить crond
+123|Состояние (crontab -l)
+124|crond: работает (PID %s)
+125|crond: не работает
+126|Подробности
+127|работает
+128|остановлен
+129|Отключено
+130|Таймеров пока нет. Нажмите ЗЕЛЕНУЮ для добавления.
+131|Размер экрана
+132|Автоматически (%s)
+133|Изменить название и действие
+134|О программе
+135|Планировщик cron и запуск скриптов для Enigma2
+136|Идея, дизайн и тестирование
+137|Код написан с помощью Claude
+138|Лицензия
+139|Свободное ПО, предоставляется без каких-либо гарантий.
+140|Версия
+141|Да
+142|Нет
+143|OK: выбрать   EXIT: отмена
+
+[uk]
+1|OK: увімк./вимк.   MENU: crond/налаштування   INFO: запустити   СИНЯ: скрипти
+2|Видалити
+3|Додати
+4|Змінити
+5|Скрипти
+6|Видалити '%s'?
+7|Не вдалося зберегти: %s
+8|Таймер
+9|Перемкнути на канал
+10|Перейти в режим очікування
+11|Вийти з режиму очікування
+12|Глибокий сон (вимкнення)
+13|Перезапустити GUI
+14|Виконати команду shell
+15|Показати повідомлення
+16|Назва
+17|Дія
+18|Посилання на службу
+19|Команда shell
+20|Текст повідомлення
+21|Неправильний cron-вираз: %s
+22|Скрипти в %s
+23|OK: перевірити скрипт   (знайдено: %d)
+24|Закрити
+25|Використати в таймері
+26|Тека
+27|Запустити %s зараз?
+28|Виконується %s ... (EXIT для скасування)
+29|(немає виводу)
+30|%s  [код завершення %s]
+31|Виберіть теку
+32|Вибрати цю теку
+33|Швидкі переходи
+34|Тека: %s
+35|Налаштування
+36|Мова
+37|Розмір шрифту
+38|Тека скриптів
+39|Автоматично (мова ресивера)
+40|Звичайний
+41|Великий
+42|Дуже великий
+43|Величезний
+44|OK: змінити параметр
+45|Розклад
+46|Шаблон
+47|Хвилина
+48|Година
+49|День місяця
+50|Місяць
+51|День тижня
+52|Власний (використайте поля нижче)
+53|Щохвилини
+54|Щогодини (о :00)
+55|Щодня о 03:00
+56|Пн-Пт о 07:30
+57|Щотижня, понеділок 03:00
+58|Щомісяця, 1-го числа о 03:00
+59|Кожні %s хв.
+60|На хвилині %s
+61|Щогодини
+62|Кожні %s год.
+63|О %s:xx
+64|Кожен день місяця
+65|День %s
+66|Щомісяця
+67|Кожен день тижня
+68|З понеділка по п'ятницю
+69|Вихідні (сб, нд)
+70|понеділок
+71|вівторок
+72|середа
+73|четвер
+74|п'ятниця
+75|субота
+76|неділя
+77|нд
+78|пн
+79|вт
+80|ср
+81|чт
+82|пт
+83|сб
+84|січ
+85|лют
+86|бер
+87|кві
+88|тра
+89|чер
+90|лип
+91|сер
+92|вер
+93|жов
+94|лис
+95|гру
+96|Власний: %s
+97|ВЛІВО/ВПРАВО: змінити   OK: вибрати зі списку
+98|Скасувати
+99|Зберегти
+100|Введіть cron-текст
+101|Cron: хв год день міс дн.тижн.
+102|Неправильно: %s
+103|Cron:
+104|Найближчі запуски:
+105|ніколи
+106|Щогодини на хвилині %s
+107|Кожні %s год. на хвилині %s
+108|О %s
+109|Хвилина %s, година %s
+110|Пн-Пт
+111|%s-е число місяця
+112|у %s
+113|щодня
+114|або
+115|Неправильний вираз
+116|Планування дій за cron-виразами, перевірка скриптів
+117|Зберегти також у системний crontab?
+118|Не вдалося оновити crontab: %s
+119|Cron-таймер
+120|Служба cron
+121|Запустити crond
+122|Зупинити crond
+123|Стан (crontab -l)
+124|crond: працює (PID %s)
+125|crond: не працює
+126|Подробиці
+127|працює
+128|зупинено
+129|Вимкнено
+130|Таймерів ще немає. Натисніть ЗЕЛЕНУ, щоб додати.
+131|Розмір екрана
+132|Автоматично (%s)
+133|Змінити назву та дію
+134|Про програму
+135|Планувальник cron і запуск скриптів для Enigma2
+136|Ідея, дизайн і тестування
+137|Код написано з Claude
+138|Ліцензія
+139|Вільне ПЗ, надається без жодних гарантій.
+140|Версія
+141|Так
+142|Ні
+143|OK: вибрати   EXIT: скасувати
+
+[mk]
+1|OK: вкл./искл.   MENU: crond/поставки   INFO: изврши сега   СИНО: скрипти
+2|Избриши
+3|Додај
+4|Уреди
+5|Скрипти
+6|Да се избрише '%s'?
+7|Зачувувањето не успеа: %s
+8|Тајмер
+9|Префрли на канал
+10|Премини во стенд-бај
+11|Разбуди од стенд-бај
+12|Длабок стенд-бај (исклучување)
+13|Рестартирај GUI
+14|Изврши shell команда
+15|Прикажи порака
+16|Име
+17|Дејство
+18|Референца на сервис
+19|Shell команда
+20|Текст на порака
+21|Неважечки cron израз: %s
+22|Скрипти во %s
+23|OK: тестирај скрипта   (пронајдени: %d)
+24|Затвори
+25|Користи во тајмер
+26|Папка
+27|Да се изврши %s сега?
+28|Се извршува %s ... (EXIT за откажување)
+29|(нема излез)
+30|%s  [излезен код %s]
+31|Избери папка
+32|Избери ја оваа папка
+33|Кратенки
+34|Папка: %s
+35|Поставки
+36|Јазик
+37|Големина на фонт
+38|Папка за скрипти
+39|Автоматски (јазик на приемникот)
+40|Нормален
+41|Голем
+42|Многу голем
+43|Огромен
+44|OK: промени поставка
+45|Распоред
+46|Шаблон
+47|Минута
+48|Час
+49|Ден од месецот
+50|Месец
+51|Ден од неделата
+52|Прилагоден (користете ги полињата подолу)
+53|Секоја минута
+54|Секој час (во :00)
+55|Секој ден во 03:00
+56|Пон-Пет во 07:30
+57|Неделно, понеделник 03:00
+58|Месечно, на 1-ви во 03:00
+59|На секои %s минути
+60|Во минута %s
+61|Секој час
+62|На секои %s часа
+63|Во %s:xx
+64|Секој ден од месецот
+65|Ден %s
+66|Секој месец
+67|Секој ден од неделата
+68|Од понеделник до петок
+69|Викенд (саб, нед)
+70|понеделник
+71|вторник
+72|среда
+73|четврток
+74|петок
+75|сабота
+76|недела
+77|нед
+78|пон
+79|вто
+80|сре
+81|чет
+82|пет
+83|саб
+84|јан
+85|фев
+86|мар
+87|апр
+88|мај
+89|јун
+90|јул
+91|авг
+92|сеп
+93|окт
+94|ное
+95|дек
+96|Прилагоден: %s
+97|ЛЕВО/ДЕСНО: промени   OK: избери од листа
+98|Откажи
+99|Зачувај
+100|Внесете cron текст
+101|Cron: мин час ден мес ден-нед
+102|Неважечки: %s
+103|Cron:
+104|Следни извршувања:
+105|никогаш
+106|Секој час во минута %s
+107|На секои %s часа во минута %s
+108|Во %s
+109|Минута %s, час %s
+110|Пон-Пет
+111|%s-ти ден од месецот
+112|во %s
+113|секој ден
+114|или
+115|Неважечки израз
+116|Закажување дејства со cron изрази, тестирање скрипти
+117|Да се зачува и во системскиот crontab?
+118|Ажурирањето на crontab не успеа: %s
+119|Cron тајмер
+120|Cron сервис
+121|Стартувај crond
+122|Запри crond
+123|Статус (crontab -l)
+124|crond: работи (PID %s)
+125|crond: не работи
+126|Детали
+127|работи
+128|запрено
+129|Оневозможено
+130|Сè уште нема тајмери. Притиснете ЗЕЛЕНО за додавање.
+131|Големина на екран
+132|Автоматски (%s)
+133|Уреди име и дејство
+134|За програмата
+135|Cron распоредувач и извршувач на скрипти за Enigma2
+136|Идеја, дизајн и тестирање
+137|Кодот е напишан со Claude
+138|Лиценца
+139|Слободен софтвер, без никаква гаранција.
+140|Верзија
+141|Да
+142|Не
+143|OK: избери   EXIT: откажи
+
+[sr]
+1|OK: uklj./isklj.   MENU: crond/podešavanja   INFO: pokreni   PLAVO: skripte
+2|Obriši
+3|Dodaj
+4|Izmeni
+5|Skripte
+6|Obrisati '%s'?
+7|Čuvanje nije uspelo: %s
+8|Tajmer
+9|Prebaci na kanal
+10|Pređi u stanje pripravnosti
+11|Probudi iz pripravnosti
+12|Duboka pripravnost (isključivanje)
+13|Restartuj GUI
+14|Izvrši shell komandu
+15|Prikaži poruku
+16|Naziv
+17|Radnja
+18|Referenca servisa
+19|Shell komanda
+20|Tekst poruke
+21|Neispravan cron izraz: %s
+22|Skripte u %s
+23|OK: testiraj skriptu   (pronađeno: %d)
+24|Zatvori
+25|Koristi u tajmeru
+26|Fascikla
+27|Pokrenuti %s sada?
+28|Izvršava se %s ... (EXIT za prekid)
+29|(nema izlaza)
+30|%s  [izlazni kod %s]
+31|Izaberi fasciklu
+32|Izaberi ovu fasciklu
+33|Prečice
+34|Fascikla: %s
+35|Podešavanja
+36|Jezik
+37|Veličina fonta
+38|Fascikla sa skriptama
+39|Automatski (jezik risivera)
+40|Normalna
+41|Velika
+42|Veoma velika
+43|Ogromna
+44|OK: promeni podešavanje
+45|Raspored
+46|Šablon
+47|Minut
+48|Sat
+49|Dan u mesecu
+50|Mesec
+51|Dan u nedelji
+52|Prilagođeno (koristite polja ispod)
+53|Svakog minuta
+54|Svakog sata (u :00)
+55|Svakog dana u 03:00
+56|Pon-Pet u 07:30
+57|Nedeljno, ponedeljak 03:00
+58|Mesečno, 1. u 03:00
+59|Svakih %s minuta
+60|U minutu %s
+61|Svakog sata
+62|Svakih %s sati
+63|U %s:xx
+64|Svakog dana u mesecu
+65|Dan %s
+66|Svakog meseca
+67|Svakog dana u nedelji
+68|Od ponedeljka do petka
+69|Vikend (sub, ned)
+70|ponedeljak
+71|utorak
+72|sreda
+73|četvrtak
+74|petak
+75|subota
+76|nedelja
+77|ned
+78|pon
+79|uto
+80|sre
+81|čet
+82|pet
+83|sub
+84|jan
+85|feb
+86|mar
+87|apr
+88|maj
+89|jun
+90|jul
+91|avg
+92|sep
+93|okt
+94|nov
+95|dec
+96|Prilagođeno: %s
+97|LEVO/DESNO: promeni   OK: izaberi sa liste
+98|Otkaži
+99|Sačuvaj
+100|Unesite cron tekst
+101|Cron: min sat dan mes dan-ned
+102|Neispravno: %s
+103|Cron:
+104|Sledeća izvršavanja:
+105|nikad
+106|Svakog sata u minutu %s
+107|Svakih %s sati u minutu %s
+108|U %s
+109|Minut %s, sat %s
+110|Pon-Pet
+111|%s. dan u mesecu
+112|u %s
+113|svakog dana
+114|ili
+115|Neispravan izraz
+116|Zakazivanje radnji cron izrazima, testiranje skripti
+117|Sačuvati i u sistemski crontab?
+118|Ažuriranje crontab-a nije uspelo: %s
+119|Cron tajmer
+120|Cron servis
+121|Pokreni crond
+122|Zaustavi crond
+123|Status (crontab -l)
+124|crond: radi (PID %s)
+125|crond: ne radi
+126|Detalji
+127|radi
+128|zaustavljeno
+129|Onemogućeno
+130|Još nema tajmera. Pritisnite ZELENO za dodavanje.
+131|Veličina ekrana
+132|Automatski (%s)
+133|Izmeni naziv i radnju
+134|O programu
+135|Cron planer i pokretač skripti za Enigma2
+136|Ideja, dizajn i testiranje
+137|Kod napisan uz Claude
+138|Licenca
+139|Slobodan softver, bez ikakve garancije.
+140|Verzija
+141|Da
+142|Ne
+143|OK: izaberi   EXIT: otkaži
+
+[mt]
+1|OK: attiva/iddiżattiva   MENU: crond/settings   INFO: mexxi issa   AZZURR: skripts
+2|Ħassar
+3|Żid
+4|Editja
+5|Skripts
+6|Taħassar '%s'?
+7|Ma setgħetx tiġi ssejvjata: %s
+8|Timer
+9|Aqleb għal kanal
+10|Mur fi standby
+11|Qajjem minn standby
+12|Standby profond (itfi)
+13|Erġa' ibda l-GUI
+14|Mexxi kmand tal-shell
+15|Uri messaġġ
+16|Isem
+17|Azzjoni
+18|Referenza tas-servizz
+19|Kmand tal-shell
+20|Test tal-messaġġ
+21|Espressjoni cron invalida: %s
+22|Skripts f'%s
+23|OK: ittestja skript   (instabu %d)
+24|Agħlaq
+25|Uża fit-timer
+26|Folder
+27|Timexxi %s issa?
+28|Qed jitmexxa %s ... (EXIT biex tikkanċella)
+29|(l-ebda output)
+30|%s  [kodiċi ta' ħruġ %s]
+31|Agħżel folder
+32|Agħżel dan il-folder
+33|Shortcuts
+34|Folder: %s
+35|Settings
+36|Lingwa
+37|Daqs tat-tipa
+38|Folder tal-iskripts
+39|Awtomatiku (lingwa tar-riċevitur)
+40|Normali
+41|Kbir
+42|Kbir ħafna
+43|Enormi
+44|OK: biddel is-setting
+45|Skeda
+46|Mudell
+47|Minuta
+48|Siegħa
+49|Jum tax-xahar
+50|Xahar
+51|Jum tal-ġimgħa
+52|Personalizzat (uża l-oqsma hawn taħt)
+53|Kull minuta
+54|Kull siegħa (fil-:00)
+55|Kuljum fit-03:00
+56|Tne-Ġim fis-07:30
+57|Kull ġimgħa, it-Tnejn 03:00
+58|Kull xahar, fl-1 fit-03:00
+59|Kull %s minuti
+60|Fil-minuta %s
+61|Kull siegħa
+62|Kull %s sigħat
+63|Fil-%s:xx
+64|Kull jum tax-xahar
+65|Jum %s
+66|Kull xahar
+67|Kull jum tal-ġimgħa
+68|Mit-Tnejn sal-Ġimgħa
+69|Weekend (Sib, Ħad)
+70|it-Tnejn
+71|it-Tlieta
+72|l-Erbgħa
+73|il-Ħamis
+74|il-Ġimgħa
+75|is-Sibt
+76|il-Ħadd
+77|Ħad
+78|Tne
+79|Tli
+80|Erb
+81|Ħam
+82|Ġim
+83|Sib
+84|Jan
+85|Fra
+86|Mar
+87|Apr
+88|Mej
+89|Ġun
+90|Lul
+91|Aww
+92|Set
+93|Ott
+94|Nov
+95|Diċ
+96|Personalizzat: %s
+97|ŻGĦIR/DEJJAQ: biddel   OK: agħżel mil-lista
+98|Ikkanċella
+99|Issejvja
+100|Daħħal test cron
+101|Cron: min siegħa jum xahar jum-ġimgħa
+102|Invalid: %s
+103|Cron:
+104|Eżekuzzjonijiet li jmiss:
+105|qatt
+106|Kull siegħa fil-minuta %s
+107|Kull %s sigħat fil-minuta %s
+108|F'%s
+109|Minuta %s, siegħa %s
+110|Tne-Ġim
+111|jum %s tax-xahar
+112|f'%s
+113|kuljum
+114|jew
+115|Espressjoni invalida
+116|Skeda azzjonijiet b'espressjonijiet cron, ittestja skripts
+117|Issejvja wkoll fil-crontab tas-sistema?
+118|L-aġġornament tal-crontab falla: %s
+119|Cron Timer
+120|Servizz cron
+121|Ibda crond
+122|Waqqaf crond
+123|Status (crontab -l)
+124|crond: qed jaħdem (PID %s)
+125|crond: ma jaħdimx
+126|Dettalji
+127|qed jaħdem
+128|mwaqqaf
+129|Diżattivat
+130|Għad m'hemmx timers. Agħfas ĦADRA biex iżżid.
+131|Daqs tal-iskrin
+132|Awtomatiku (%s)
+133|Editja isem u azzjoni
+134|Dwar
+135|Skedatur cron u eżekutur ta' skripts għal Enigma2
+136|Idea, disinn u ttestjar
+137|Kodiċi miktub b'Claude
+138|Liċenzja
+139|Softwer ħieles, mingħajr ebda garanzija.
+140|Verżjoni
+141|Iva
+142|Le
+143|OK: agħżel   EXIT: ikkanċella
+
+[ga]
+1|OK: air/as   MENU: crond/socruithe   INFO: rith anois   GORM: scripteanna
+2|Scrios
+3|Cuir leis
+4|Cuir in eagar
+5|Scripteanna
+6|An scriosfar '%s'?
+7|Theip ar shábháil: %s
+8|Amadóir
+9|Athraigh go cainéal
+10|Téigh go fuireachas
+11|Músclaigh ó fhuireachas
+12|Fuireachas domhain (cuir as)
+13|Atosaigh an GUI
+14|Rith ordú blaoisce
+15|Taispeáin teachtaireacht
+16|Ainm
+17|Gníomh
+18|Tagairt seirbhíse
+19|Ordú blaoisce
+20|Téacs teachtaireachta
+21|Slonn cron neamhbhailí: %s
+22|Scripteanna i %s
+23|OK: tástáil script   (%d aimsithe)
+24|Dún
+25|Úsáid san amadóir
+26|Fillteán
+27|An rithfear %s anois?
+28|Ag rith %s ... (EXIT chun cealú)
+29|(gan aschur)
+30|%s  [cód scoir %s]
+31|Roghnaigh fillteán
+32|Roghnaigh an fillteán seo
+33|Aicearraí
+34|Fillteán: %s
+35|Socruithe
+36|Teanga
+37|Méid cló
+38|Fillteán scripteanna
+39|Uathoibríoch (teanga an ghlacadóra)
+40|Gnáth
+41|Mór
+42|An-mhór
+43|Ollmhór
+44|OK: athraigh socrú
+45|Sceideal
+46|Teimpléad
+47|Nóiméad
+48|Uair
+49|Lá den mhí
+50|Mí
+51|Lá na seachtaine
+52|Saincheaptha (úsáid na réimsí thíos)
+53|Gach nóiméad
+54|Gach uair (ag :00)
+55|Gach lá ag 03:00
+56|Luan-Aoine ag 07:30
+57|Seachtainiúil, Dé Luain 03:00
+58|Míosúil, ar an 1ú ag 03:00
+59|Gach %s nóiméad
+60|Ag nóiméad %s
+61|Gach uair
+62|Gach %s uair
+63|Ag %s:xx
+64|Gach lá den mhí
+65|Lá %s
+66|Gach mí
+67|Gach lá den tseachtain
+68|Dé Luain go dtí Dé hAoine
+69|Deireadh seachtaine (Sath, Domh)
+70|Dé Luain
+71|Dé Máirt
+72|Dé Céadaoin
+73|Déardaoin
+74|Dé hAoine
+75|Dé Sathairn
+76|Dé Domhnaigh
+77|Domh
+78|Luan
+79|Máirt
+80|Céad
+81|Déar
+82|Aoine
+83|Sath
+84|Ean
+85|Fea
+86|Már
+87|Aib
+88|Bea
+89|Mei
+90|Iúil
+91|Lún
+92|MFo
+93|DFo
+94|Samh
+95|Noll
+96|Saincheaptha: %s
+97|CLÉ/DEAS: athraigh   OK: roghnaigh ón liosta
+98|Cealaigh
+99|Sábháil
+100|Cuir isteach téacs cron
+101|Cron: nóim uair lá mí lá-sheachtaine
+102|Neamhbhailí: %s
+103|Cron:
+104|Rith eile:
+105|go deo
+106|Gach uair ag nóiméad %s
+107|Gach %s uair ag nóiméad %s
+108|Ag %s
+109|Nóiméad %s, uair %s
+110|Luan-Aoine
+111|lá %s den mhí
+112|i %s
+113|gach lá
+114|nó
+115|Slonn neamhbhailí
+116|Sceidealaigh gníomhartha le sloinn cron, tástáil scripteanna
+117|An sábháilfear sa chrontab córais freisin?
+118|Theip ar nuashonrú crontab: %s
+119|Amadóir Cron
+120|Seirbhís cron
+121|Tosaigh crond
+122|Stop crond
+123|Stádas (crontab -l)
+124|crond: ag rith (PID %s)
+125|crond: ní ritheann
+126|Sonraí
+127|ag rith
+128|stoptha
+129|Díchumasaithe
+130|Gan amadóirí go fóill. Brúigh GLAS chun ceann a chur leis.
+131|Méid scáileáin
+132|Uathoibríoch (%s)
+133|Cuir ainm agus gníomh in eagar
+134|Maidir leis
+135|Sceidealóir cron agus rithlóir scripteanna do Enigma2
+136|Smaoineamh, dearadh agus tástáil
+137|Cód scríofa le Claude
+138|Ceadúnas
+139|Bogearraí saora, gan aon bharántas.
+140|Leagan
+141|Tá
+142|Níl
+143|OK: roghnaigh   EXIT: cealaigh
+
+[ar]
+1|OK: تشغيل/إيقاف   MENU: crond/الإعدادات   INFO: تشغيل الآن   الأزرق: السكربتات
+2|حذف
+3|إضافة
+4|تعديل
+5|السكربتات
+6|هل تريد حذف '%s'؟
+7|فشل الحفظ: %s
+8|مؤقت
+9|التبديل إلى قناة
+10|الدخول في وضع الاستعداد
+11|الإيقاظ من الاستعداد
+12|استعداد عميق (إيقاف التشغيل)
+13|إعادة تشغيل الواجهة
+14|تنفيذ أمر shell
+15|عرض رسالة
+16|الاسم
+17|الإجراء
+18|مرجع الخدمة
+19|أمر shell
+20|نص الرسالة
+21|تعبير cron غير صالح: %s
+22|السكربتات في %s
+23|OK: اختبار السكربت   (تم العثور على %d)
+24|إغلاق
+25|استخدام في المؤقت
+26|المجلد
+27|هل تريد تشغيل %s الآن؟
+28|جارٍ تشغيل %s ... (EXIT للإلغاء)
+29|(لا يوجد ناتج)
+30|%s  [رمز الخروج %s]
+31|اختر مجلداً
+32|اختر هذا المجلد
+33|اختصارات
+34|المجلد: %s
+35|الإعدادات
+36|اللغة
+37|حجم الخط
+38|مجلد السكربتات
+39|تلقائي (لغة الجهاز)
+40|عادي
+41|كبير
+42|كبير جداً
+43|ضخم
+44|OK: تغيير الإعداد
+45|الجدولة
+46|قالب
+47|الدقيقة
+48|الساعة
+49|يوم الشهر
+50|الشهر
+51|يوم الأسبوع
+52|مخصص (استخدم الحقول أدناه)
+53|كل دقيقة
+54|كل ساعة (عند :00)
+55|يومياً عند 03:00
+56|الإثنين-الجمعة عند 07:30
+57|أسبوعياً، الإثنين 03:00
+58|شهرياً، في اليوم الأول عند 03:00
+59|كل %s دقيقة
+60|عند الدقيقة %s
+61|كل ساعة
+62|كل %s ساعة
+63|عند %s:xx
+64|كل يوم من الشهر
+65|اليوم %s
+66|كل شهر
+67|كل يوم من الأسبوع
+68|من الإثنين إلى الجمعة
+69|عطلة نهاية الأسبوع (سبت، أحد)
+70|الإثنين
+71|الثلاثاء
+72|الأربعاء
+73|الخميس
+74|الجمعة
+75|السبت
+76|الأحد
+77|أحد
+78|إثنين
+79|ثلاثاء
+80|أربعاء
+81|خميس
+82|جمعة
+83|سبت
+84|يناير
+85|فبراير
+86|مارس
+87|أبريل
+88|مايو
+89|يونيو
+90|يوليو
+91|أغسطس
+92|سبتمبر
+93|أكتوبر
+94|نوفمبر
+95|ديسمبر
+96|مخصص: %s
+97|يسار/يمين: تغيير   OK: اختيار من القائمة
+98|إلغاء
+99|حفظ
+100|أدخل نص cron
+101|Cron: دقيقة ساعة يوم شهر يوم-الأسبوع
+102|غير صالح: %s
+103|Cron:
+104|التشغيلات القادمة:
+105|أبداً
+106|كل ساعة عند الدقيقة %s
+107|كل %s ساعة عند الدقيقة %s
+108|عند %s
+109|الدقيقة %s، الساعة %s
+110|الإثنين-الجمعة
+111|اليوم %s من الشهر
+112|في %s
+113|كل يوم
+114|أو
+115|تعبير غير صالح
+116|جدولة الإجراءات بتعابير cron واختبار السكربتات
+117|هل تريد الحفظ أيضاً في crontab النظام؟
+118|فشل تحديث crontab: %s
+119|مؤقت Cron
+120|خدمة cron
+121|تشغيل crond
+122|إيقاف crond
+123|الحالة (crontab -l)
+124|crond: يعمل (PID %s)
+125|crond: لا يعمل
+126|التفاصيل
+127|يعمل
+128|متوقف
+129|معطّل
+130|لا توجد مؤقتات بعد. اضغط الأخضر للإضافة.
+131|حجم الشاشة
+132|تلقائي (%s)
+133|تعديل الاسم والإجراء
+134|حول
+135|مجدول cron ومشغّل سكربتات لـ Enigma2
+136|الفكرة والتصميم والاختبار
+137|الكود مكتوب بمساعدة Claude
+138|الترخيص
+139|برنامج حر، يُقدَّم دون أي ضمان.
+140|الإصدار
+141|نعم
+142|لا
+143|OK: اختيار   EXIT: إلغاء
