@@ -15,6 +15,8 @@ Cron scheduler and script runner for Enigma2 receivers, in one plugin.
 
 Idea, design and testing: shark79. Code written with Claude. License: GPL-2.0.
 
+Source and releases: https://github.com/shark79-sys/e2
+
 ## Install
 
 ```
