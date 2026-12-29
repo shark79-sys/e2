@@ -17,6 +17,10 @@ Idea, design and testing: shark79. Code written with Claude. License: GPL-2.0.
 
 Source and releases: https://github.com/shark79-sys/e2
 
+## Presentation
+
+An 11-slide overview of what the plugin does: [docs/CronTimer-presentation.pdf](docs/CronTimer-presentation.pdf)
+
 ## Install
 
 ```
