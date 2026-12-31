@@ -6,7 +6,7 @@ cd "$(dirname "$0")"
 VERSION=$(sed -n 's/^VERSION = "\(.*\)"/\1/p' CronTimer/plugin.py)
 PKG=enigma2-plugin-extensions-crontimer
 DEST=usr/lib/enigma2/python/Plugins/Extensions/CronTimer
-rm -rf build && mkdir -p build/data/$DEST build/control dist
+rm -rf build dist && mkdir -p build/data/$DEST build/control dist
 cp -r CronTimer/. build/data/$DEST/
 find build/data -name __pycache__ -prune -exec rm -rf {} \;
 sed "s/@VERSION@/$VERSION/" packaging/control > build/control/control
