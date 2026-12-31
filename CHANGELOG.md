@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.6.6
+* A zap that runs together with a wake-up waits a few seconds, so the box does not return to the old channel.
+* EXIT closes the schedule screen.
+* A lost or damaged timer file no longer makes the plugin remove its crontab lines: the timers are rebuilt from the crontab.
+* The crontab is re-read before each action, so changes made elsewhere are not undone or duplicated.
+* Switching a timer on/off or editing it rewrites its line in place (keeps `MAILTO=` / `SHELL=` order).
+* `postrm` removes the plugin only on remove/purge, not on an update.
+* Values in the schedule screen use the larger font (`secondfont`).
+* Invalid schedules name the faulty field in the plugin language.
+
 ## 1.6.5
 * Text entry (name, command, schedule text) uses the on-screen keyboard; the stock multi-tap box accepted only one character on some images.
 

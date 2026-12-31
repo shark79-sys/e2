@@ -59,6 +59,36 @@ class Crontab(unittest.TestCase):
         self.sync([])
         self.assertEqual(self.read(), orig)
 
+    def test_toggle_keeps_position(self):
+        orig = "MAILTO=me\n0 1 * * * /home/root/a.sh\nSHELL=/bin/sh\n"
+        open(self.p, "w").write(orig)
+        e = [entry("1", "0 9 * * *", "/home/root/b.sh"), entry("2", "0 5 * * *", "/home/root/c.sh")]
+        self.sync(e)
+        e[0]["enabled"] = False
+        self.sync(e)
+        self.assertEqual(self.read().splitlines()[3:],
+                         ["#0 9 * * * /home/root/b.sh", "0 5 * * * /home/root/c.sh"])
+        e[0]["cron"] = "15 9 * * *"
+        e[0]["enabled"] = True
+        self.sync(e)
+        self.assertEqual(self.read().splitlines()[3], "15 9 * * * /home/root/b.sh")
+        self.assertEqual(self.read().splitlines()[:3], orig.splitlines())
+
+    def test_lost_timer_list_is_adopted_not_deleted(self):
+        open(self.p, "w").write("*/5 * * * * /home/root/a.sh\n")
+        e = []
+        import_crontab(e, self.p, self.s)
+        self.sync(e)                                    # the plugin always syncs after import
+        e[0]["enabled"] = False
+        self.sync(e)                                    # line is now "#..."
+        e2 = []                                         # timer list lost
+        self.assertTrue(import_crontab(e2, self.p, self.s, adopt=True))
+        self.assertEqual(len(e2), 1)
+        self.assertFalse(e2[0]["enabled"])
+        self.assertEqual(e2[0]["id"], e[0]["id"])
+        self.sync(e2)
+        self.assertIn("#*/5 * * * * /home/root/a.sh", self.read())
+
     def test_legacy_marker_migration(self):
         open(self.p, "w").write("0 9 * * * /home/root/b.sh # crontimer:abc\n")
         self.sync([entry("1", "0 9 * * *", "/home/root/b.sh")])

@@ -195,3 +195,19 @@ def validate(text):
         return None
     except Exception as e:
         return str(e)
+
+
+def bad_field(text):
+    """None if `text` is valid; -1 if it has the wrong number of fields;
+    else the index (0-4: minute, hour, day, month, weekday) of the first bad field."""
+    text = (text or "").strip()
+    text = ALIASES.get(text.lower(), text)
+    parts = text.split()
+    if len(parts) != 5:
+        return -1
+    for i, (p, (lo, hi, n)) in enumerate(zip(parts, RANGES)):
+        try:
+            _parse_field(p, lo, hi, n)
+        except Exception:
+            return i
+    return None

@@ -14,6 +14,7 @@ from __future__ import print_function
 import json
 import os
 import random
+import shutil
 import time
 
 from enigma import (eTimer, eServiceReference, eConsoleAppContainer, getDesktop,
@@ -52,11 +53,11 @@ try:
 except ImportError:
     parseColor = None
 
-from .cronparser import CronExpr, validate, describe, DAYNAMES, MONTHNAMES
+from .cronparser import bad_field, CronExpr, validate, describe, DAYNAMES, MONTHNAMES
 from .translations import TR, translate, is_rtl, normalize
-from .crontab import sync_crontab, import_crontab, CRONTAB_FILE
+from .crontab import sync_crontab, import_crontab, has_state, CRONTAB_FILE
 
-VERSION = "1.6.5"
+VERSION = "1.6.6"
 AUTHOR = "shark79"
 LICENSE_NAME = "GPL-2.0"
 CONFIG_FILE = "/etc/enigma2/crontimer.json"
@@ -95,6 +96,7 @@ SCALES = [("auto", None), ("1.0", "HD (1280x720)"), ("1.5", "Full HD (1920x1080)
 SHORTCUT_DIRS = ["/home/root", "/usr/script", "/usr/scripts", "/media/hdd",
                  "/media/usb", "/etc/enigma2", "/tmp"]
 
+WAKE_SETTLE = 6            # seconds a zap waits after the receiver woke up
 PY2 = str is bytes
 LOG_FILE = "/tmp/crontimer.log"
 
@@ -191,15 +193,31 @@ def load_entries():
             for e in data:
                 e.setdefault("id", new_id())
             return data
+    except IOError:
+        pass                                    # no file yet
     except Exception:
-        pass
+        try:                                    # unreadable: keep it for inspection
+            shutil.copy2(CONFIG_FILE, CONFIG_FILE + ".bad")
+        except Exception:
+            pass
     return []
+
+
+def crontab_sig():
+    """Cheap fingerprint of the crontab file, to notice changes made elsewhere."""
+    try:
+        st = os.stat(CRONTAB_FILE)
+        return (st.st_mtime, st.st_size)
+    except OSError:
+        return None
 
 
 def save_entries(entries):
     tmp = CONFIG_FILE + ".tmp"
     with open(tmp, "w") as f:
         json.dump(entries, f, indent=2)
+        f.flush()
+        os.fsync(f.fileno())
     os.rename(tmp, CONFIG_FILE)
 
 
@@ -303,6 +321,8 @@ class CronScheduler(object):
         self.compiled = {}
         self.containers = []
         self.last_key = None
+        self.wake_at = 0
+        self.delayed = []
         self.reload()
         self.timer = eTimer()
         try:
@@ -341,12 +361,13 @@ class CronScheduler(object):
         print("[CronTimer] run %s: %s %s" % (entry.get("name"), action, arg))
         try:
             if action == "zap":
-                self.session.nav.playService(eServiceReference(arg))
+                self.zap(arg)
             elif action == "standby":
                 if not StandbyModule.inStandby:
                     self.session.open(Standby)
             elif action == "wakeup":
-                if StandbyModule.inStandby:
+                if StandbyModule.inStandby and time.time() - self.wake_at > WAKE_SETTLE:
+                    self.wake_at = time.time()
                     StandbyModule.inStandby.Power()
             elif action == "deepstandby":
                 self.session.open(TryQuitMainloop, 1)
@@ -366,6 +387,36 @@ class CronScheduler(object):
                                   MessageBox.TYPE_INFO, timeout=15)
         except Exception as err:
             print("[CronTimer] action failed: %s" % err)
+
+    def zap(self, ref):
+        """Leaving standby restores the old channel, so a zap that runs at the
+        same time as the wake-up (or in standby) waits until the box has settled."""
+        delay = 0
+        if StandbyModule.inStandby:
+            if time.time() - self.wake_at > WAKE_SETTLE:
+                self.wake_at = time.time()
+                StandbyModule.inStandby.Power()
+            delay = WAKE_SETTLE
+        else:
+            delay = WAKE_SETTLE - (time.time() - self.wake_at)
+        if delay <= 0:
+            self.session.nav.playService(eServiceReference(ref))
+            return
+        t = eTimer()
+
+        def fire(t=t):
+            if t in self.delayed:
+                self.delayed.remove(t)
+            try:
+                self.session.nav.playService(eServiceReference(ref))
+            except Exception as err:
+                clog("delayed zap failed: %s" % err)
+        try:
+            t.callback.append(fire)
+        except AttributeError:
+            t.timeout_conn = t.timeout.connect(fire)
+        self.delayed.append(t)
+        t.start(int(delay * 1000) + 500, True)
 
     def _done(self, c):
         if c in self.containers:
@@ -575,7 +626,8 @@ def editor_skin():
     cw = 640
     sb.card(m, top, cw, bottom - top)
     sb.lst("config", m + 6, top + 6, cw - 12, bottom - top - 12,
-           'font="Regular;%d" itemHeight="%d"' % (S(f), S(f + 16)))
+           'font="Regular;%d" secondfont="Regular;%d" itemHeight="%d"'
+           % (S(f), S(f), S(f + 16)))
     rx = m + cw + 14
     rw = W_HD - 2 * m - cw - 14
     sb.card(rx, top, rw, bottom - top)
@@ -702,6 +754,16 @@ def ask_text(session, callback, title, text="", maxsize=250):
     else:
         session.openWithCallback(callback, InputBox, title=title, text=text,
                                  maxSize=maxsize, type=Input.TEXT)
+
+
+def cron_problem(text):
+    """Translated, short reason why a cron text is invalid ('' if it is valid)."""
+    idx = bad_field(text)
+    if idx is None:
+        return ""
+    if idx < 0:
+        return _("Cron: min hour dom mon dow")
+    return [_("Minute"), _("Hour"), _("Day of month"), _("Month"), _("Weekday")][idx]
 
 
 def about_text():
@@ -1147,10 +1209,11 @@ class CronEditor(Screen, ConfigListScreen):
         self["key_green"] = Label(_("Save"))
         self["key_yellow"] = Label(_("Type cron text"))
         self["editor_actions"] = ActionMap(
-            ["ColorActions"], {
+            ["ColorActions", "OkCancelActions"], {
                 "green": self.save,
                 "red": self.cancel_editor,
                 "yellow": self.raw_edit,
+                "cancel": self.cancel_editor,
             }, -2)
         self.build(cron)
 
@@ -1209,7 +1272,7 @@ class CronEditor(Screen, ConfigListScreen):
         err = validate(text)
         self["pv_cron"].setText(text)
         if err:
-            self["pv_desc"].setText(_("Invalid: %s") % err)
+            self["pv_desc"].setText(_("Invalid: %s") % cron_problem(text))
             self["pv_next"].setText("")
             return
         runs = CronExpr(text).next_runs(3)
@@ -1269,7 +1332,7 @@ class CronEditor(Screen, ConfigListScreen):
             return
         err = validate(value)
         if err:
-            self.session.open(ConfirmBox, _("Cron Timer"), _("Invalid cron expression: %s") % err, False)
+            self.session.open(ConfirmBox, _("Cron Timer"), _("Invalid cron expression: %s") % cron_problem(value), False)
             return
         self.build(value.strip())
 
@@ -1281,6 +1344,7 @@ class CronTimerList(ListNav, Screen):
         self.skin = main_skin()
         Screen.__init__(self, session)
         self.entries = load_entries()
+        self.cron_sig = None
         self.auto_import()
         self.svc = None
         self.row_w = main_geom()["lw"] - 12 - 22
@@ -1377,13 +1441,36 @@ class CronTimerList(ListNav, Screen):
     def auto_import(self):
         """The crontab file is the truth: pick up lines added / changed by hand."""
         try:
-            if import_crontab(self.entries):
+            # empty list but we remember lines we wrote: the timer file was lost or
+            # damaged. Rebuild the timers from the crontab instead of deleting lines.
+            adopt = not self.entries and has_state()
+            if import_crontab(self.entries, adopt=adopt):
                 save_entries(self.entries)
                 if scheduler:
                     scheduler.reload()
             sync_crontab(self.entries)          # also records which lines are ours
         except Exception as err:
             clog("crontab import failed: %s" % err)
+        self.cron_sig = crontab_sig()
+
+    def fresh(self):
+        """True if it is safe to act on the selected timer. If the crontab was
+        changed elsewhere meanwhile (web page, telnet), re-read it first; False when
+        the selected timer no longer exists."""
+        if crontab_sig() == self.cron_sig:
+            return True
+        i = self.current()
+        eid = self.entries[i].get("id") if i is not None else None
+        self.auto_import()
+        keep, ok = 0, True
+        if eid is not None:
+            ids = [e.get("id") for e in self.entries]
+            if eid in ids:
+                keep = ids.index(eid)
+            else:
+                ok = False
+        self.refresh(keep)
+        return ok
 
     def persist(self, keep=0):
         try:
@@ -1397,9 +1484,12 @@ class CronTimerList(ListNav, Screen):
             sync_crontab(self.entries)
         except Exception as err:
             self.session.open(ConfirmBox, _("Cron Timer"), _("Crontab update failed: %s") % err, False)
+        self.cron_sig = crontab_sig()
         self.refresh(keep)
 
     def toggle(self):
+        if not self.fresh():
+            return
         i = self.current()
         if i is None:
             return
@@ -1407,6 +1497,8 @@ class CronTimerList(ListNav, Screen):
         self.persist(i)
 
     def delete(self):
+        if not self.fresh():
+            return
         i = self.current()
         if i is None:
             return
@@ -1497,18 +1589,24 @@ class CronTimerList(ListNav, Screen):
 
     # ---- add / edit wizard
     def add(self):
+        if not self.fresh():
+            return
         self.start_wizard({"name": "", "cron": "*/5 * * * *",
                            "action": "message", "arg": "", "enabled": True,
                            "crontab": False}, None)
 
     def edit(self):
         """Yellow: change only the schedule; Save returns straight to the list."""
+        if not self.fresh():
+            return
         i = self.current()
         if i is not None:
             self.start_wizard(dict(self.entries[i]), i, only_schedule=True)
 
     def edit_full(self):
         """Menu entry: name, schedule, action, command, crontab question."""
+        if not self.fresh():
+            return
         i = self.current()
         if i is not None:
             self.start_wizard(dict(self.entries[i]), i)

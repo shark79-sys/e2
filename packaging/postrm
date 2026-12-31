@@ -1,5 +1,10 @@
 #!/bin/sh
-rm -rf /usr/lib/enigma2/python/Plugins/Extensions/CronTimer
-echo "CronTimer removed. Restart the GUI."
-echo "Timers, settings (/etc/enigma2/crontimer*.json) and the crontab lines it wrote were kept."
+# opkg runs the old package's postrm with "upgrade" during an update: only remove on a real removal.
+case "$1" in
+    remove|purge)
+        rm -rf /usr/lib/enigma2/python/Plugins/Extensions/CronTimer
+        echo "CronTimer removed. Restart the GUI."
+        echo "Timers, settings (/etc/enigma2/crontimer*.json) and the crontab lines it wrote were kept."
+        ;;
+esac
 exit 0
