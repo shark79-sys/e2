@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.6.9 (unreleased)
+* Colour key labels in the footer share one baseline (words with g or p no longer sit higher).
+
 ## 1.6.8
 * Larger text in the details panel on the right (headings 20, values 22; still fits "Huge").
 

@@ -551,19 +551,23 @@ def frame(sb, f, chip=False):
 def footer(sb, colors, f, status=True):
     W, H, m = sb.W, sb.H, 14
     y = H - 74
+    # No valign="center" for the key labels: enigma2 centres the ink of each text,
+    # so words with descenders (g, p) end up higher than their neighbours.
+    # Top-aligned text shares one baseline; the middle of the capitals is about
+    # 0.71 * font size below the top and is put on the middle of the colour key.
+    kf = f - 6
+    ky, kh = y + 19 - 0.71 * kf, 1.45 * kf
     sb.bar(m, y - 6, W - 2 * m, 1, LINE)
     slot = (W - 2 * m) // max(len(colors), 1)
     for i, c in enumerate(colors):
         if rtl():
             x = m + (len(colors) - 1 - i) * slot
             sb.bar(x + slot - 20, y + 12, 14, 14, KEYCOL[c])
-            sb.w("key_" + c, x + 6, y + 2, slot - 34, 34, f - 6, "#cfd8fa",
-                 'valign="center"')
+            sb.w("key_" + c, x + 6, ky, slot - 34, kh, kf, "#cfd8fa")
         else:
             x = m + i * slot
             sb.bar(x + 6, y + 12, 14, 14, KEYCOL[c])
-            sb.w("key_" + c, x + 28, y + 2, slot - 34, 34, f - 6, "#cfd8fa",
-                 'valign="center"')
+            sb.w("key_" + c, x + 28, ky, slot - 34, kh, kf, "#cfd8fa")
     if status:
         sb.w("status", m, y + 38, W - 2 * m, 32, f - 10, SUB, 'valign="center"')
 

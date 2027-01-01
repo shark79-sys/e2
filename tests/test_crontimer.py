@@ -136,6 +136,34 @@ class Translations(unittest.TestCase):
         for row in T.TABLE:
             self.assertEqual(len(row), len(T.LANGS))
 
+class Footer(unittest.TestCase):
+    def test_key_labels_level(self):
+        """Labels share one top edge, are not ink-centred and match the key square."""
+        src = open(os.path.join(os.path.dirname(os.path.abspath(T.__file__)), "plugin.py"),
+                   encoding="utf-8").read()
+        code = src[src.index("class SB(object)"):src.index("def main_geom")]
+        cols = ["red", "green", "yellow", "blue"]
+        for res in (1.0, 1.5, 3.0):
+            for is_rtl in (False, True):
+                for f in range(18, 35):
+                    ns = dict.fromkeys(("ACCENT", "LINE", "CARD", "BG", "TXT", "SUB", "SEL", "GREEN"), "#0")
+                    ns.update(W_HD=1180, H_HD=660, KEYCOL=dict.fromkeys(cols, "#1"),
+                              S=lambda n: int(round(n * res)), rtl=lambda: is_rtl)
+                    exec(code, ns)
+                    sb = ns["SB"]()
+                    ns["footer"](sb, cols, f)
+                    keys = [p for p in sb.p if 'name="key_' in p]
+                    self.assertEqual(len(keys), 4)
+                    self.assertFalse([p for p in keys if "valign" in p])
+                    box = set(tuple(map(int, re.search(
+                        r'position="\d+,(\d+)" size="\d+,(\d+)" font="Regular;(\d+)"', p).groups()))
+                        for p in keys)
+                    self.assertEqual(len(box), 1)
+                    top, height, font = box.pop()
+                    self.assertGreaterEqual(height, int(1.36 * font))
+                    self.assertLessEqual(abs(top + 0.71 * font - (660 - 74 + 19) * res), 1.0)
+
+
 class UpdaterTests(unittest.TestCase):
     def test_versions(self):
         from CronTimer import updater as u
