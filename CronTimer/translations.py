@@ -275,6 +275,15 @@ TABLE = [
  ("No", "Nein", "Non", "No", "Nu", "Nem"),
  ("OK: select   EXIT: cancel", "OK: auswählen   EXIT: abbrechen", "OK : choisir   EXIT : annuler",
   "OK: seleziona   EXIT: annulla", "OK: alege   EXIT: anulează", "OK: kiválaszt   EXIT: mégse"),
+ ('Update plugin', 'Plugin aktualisieren', 'Mettre à jour le plugin', 'Aggiorna plugin', 'Actualizează pluginul', 'Bővítmény frissítése'),
+ ('Checking for updates ...', 'Suche nach Updates ...', 'Recherche de mises à jour ...', 'Ricerca aggiornamenti ...', 'Se caută actualizări ...', 'Frissítések keresése ...'),
+ ('Installed: %s   Available: %s\n\nInstall the update now?', 'Installiert: %s   Verfügbar: %s\n\nUpdate jetzt installieren?', 'Installée : %s   Disponible : %s\n\nInstaller la mise à jour maintenant ?', "Installata: %s   Disponibile: %s\n\nInstallare ora l'aggiornamento?", 'Instalat: %s   Disponibil: %s\n\nInstalezi actualizarea acum?', 'Telepítve: %s   Elérhető: %s\n\nTelepíti most a frissítést?'),
+ ('The plugin is up to date (version %s).', 'Das Plugin ist aktuell (Version %s).', 'Le plugin est à jour (version %s).', 'Il plugin è aggiornato (versione %s).', 'Pluginul este la zi (versiunea %s).', 'A bővítmény naprakész (%s verzió).'),
+ ('Update check failed. Is the receiver online?', 'Update-Prüfung fehlgeschlagen. Ist der Receiver online?', 'Échec de la recherche. Le récepteur est-il en ligne ?', 'Controllo non riuscito. Il ricevitore è online?', 'Verificarea a eșuat. Receiverul este online?', 'A keresés sikertelen. A vevő online van?'),
+ ('No installable .ipk was found in the release.', 'Im Release wurde keine installierbare .ipk gefunden.', 'Aucun fichier .ipk installable dans la version.', 'Nessun file .ipk installabile nella release.', 'Nu s-a găsit niciun .ipk instalabil în release.', 'A kiadásban nincs telepíthető .ipk.'),
+ ('Update installed. Restart the GUI now?', 'Update installiert. GUI jetzt neu starten?', "Mise à jour installée. Redémarrer l'interface ?", 'Aggiornamento installato. Riavviare la GUI?', 'Actualizare instalată. Repornești GUI acum?', 'A frissítés telepítve. Újraindítja a GUI-t?'),
+ ('Update failed. See the output for details.', 'Update fehlgeschlagen. Details in der Ausgabe.', 'Échec de la mise à jour. Voir la sortie.', "Aggiornamento non riuscito. Vedi l'output.", 'Actualizarea a eșuat. Vezi detaliile.', 'A frissítés sikertelen. Lásd a kimenetet.'),
+ ('no active timers', 'keine aktiven Timer', 'aucun minuteur actif', 'nessun timer attivo', 'niciun timer activ', 'nincs aktív időzítő'),
 ]
 
 TR = {}
@@ -325,6 +334,7 @@ def load_extra(lang):
                 if not inside or "|" not in line:
                     continue
                 num, txt = line.split("|", 1)
+                txt = txt.replace("\\n", "\n")
                 try:
                     i = int(num) - 1
                 except ValueError:

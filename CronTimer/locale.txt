@@ -142,7 +142,15 @@
 141|Sí
 142|No
 143|OK: elegir   EXIT: cancelar
-
+144|Actualizar plugin
+145|Buscando actualizaciones ...
+146|Instalada: %s   Disponible: %s\n\n¿Instalar la actualización ahora?
+147|El plugin está actualizado (versión %s).
+148|Error al buscar actualizaciones. ¿Está el receptor en línea?
+149|No se encontró ningún .ipk instalable en la versión.
+150|Actualización instalada. ¿Reiniciar la GUI ahora?
+151|Error en la actualización. Vea los detalles.
+152|ningún temporizador activo
 [pt]
 1|OK: ligar/desligar   MENU: crond/definições   INFO: executar agora   AZUL: scripts
 2|Eliminar
@@ -287,7 +295,15 @@
 141|Sim
 142|Não
 143|OK: escolher   EXIT: cancelar
-
+144|Atualizar plugin
+145|A procurar atualizações ...
+146|Instalada: %s   Disponível: %s\n\nInstalar a atualização agora?
+147|O plugin está atualizado (versão %s).
+148|Falha na verificação. O recetor está online?
+149|Nenhum .ipk instalável na versão.
+150|Atualização instalada. Reiniciar a GUI agora?
+151|Falha na atualização. Veja os detalhes.
+152|nenhum temporizador ativo
 [nl]
 1|OK: aan/uit   MENU: crond/instellingen   INFO: nu uitvoeren   BLAUW: scripts
 2|Verwijderen
@@ -432,7 +448,15 @@
 141|Ja
 142|Nee
 143|OK: kiezen   EXIT: annuleren
-
+144|Plugin bijwerken
+145|Zoeken naar updates ...
+146|Geïnstalleerd: %s   Beschikbaar: %s\n\nUpdate nu installeren?
+147|De plugin is up-to-date (versie %s).
+148|Controle mislukt. Is de ontvanger online?
+149|Geen installeerbare .ipk in de release gevonden.
+150|Update geïnstalleerd. GUI nu herstarten?
+151|Update mislukt. Zie de uitvoer.
+152|geen actieve timers
 [pl]
 1|OK: wł./wył.   MENU: crond/ustawienia   INFO: uruchom teraz   NIEBIESKI: skrypty
 2|Usuń
@@ -577,7 +601,15 @@
 141|Tak
 142|Nie
 143|OK: wybierz   EXIT: anuluj
-
+144|Aktualizuj wtyczkę
+145|Szukanie aktualizacji ...
+146|Zainstalowana: %s   Dostępna: %s\n\nZainstalować aktualizację teraz?
+147|Wtyczka jest aktualna (wersja %s).
+148|Sprawdzanie nie powiodło się. Czy odbiornik jest online?
+149|Nie znaleziono pliku .ipk w wydaniu.
+150|Aktualizacja zainstalowana. Zrestartować GUI?
+151|Aktualizacja nie powiodła się. Zobacz szczegóły.
+152|brak aktywnych timerów
 [cs]
 1|OK: zap/vyp   MENU: crond/nastavení   INFO: spustit hned   MODRÁ: skripty
 2|Smazat
@@ -722,7 +754,15 @@
 141|Ano
 142|Ne
 143|OK: vybrat   EXIT: zrušit
-
+144|Aktualizovat plugin
+145|Hledání aktualizací ...
+146|Nainstalováno: %s   Dostupné: %s\n\nNainstalovat aktualizaci nyní?
+147|Plugin je aktuální (verze %s).
+148|Kontrola selhala. Je přijímač online?
+149|Ve vydání nebyl nalezen žádný soubor .ipk.
+150|Aktualizace nainstalována. Restartovat GUI?
+151|Aktualizace selhala. Viz výstup.
+152|žádné aktivní časovače
 [sk]
 1|OK: zap/vyp   MENU: crond/nastavenia   INFO: spustiť hneď   MODRÁ: skripty
 2|Odstrániť
@@ -867,7 +907,15 @@
 141|Áno
 142|Nie
 143|OK: vybrať   EXIT: zrušiť
-
+144|Aktualizovať plugin
+145|Hľadanie aktualizácií ...
+146|Nainštalované: %s   Dostupné: %s\n\nNainštalovať aktualizáciu teraz?
+147|Plugin je aktuálny (verzia %s).
+148|Kontrola zlyhala. Je prijímač online?
+149|Vo vydaní nebol nájdený súbor .ipk.
+150|Aktualizácia nainštalovaná. Reštartovať GUI?
+151|Aktualizácia zlyhala. Pozrite výstup.
+152|žiadne aktívne časovače
 [sl]
 1|OK: vkl/izkl   MENU: crond/nastavitve   INFO: zaženi zdaj   MODRA: skripte
 2|Izbriši
@@ -1012,7 +1060,15 @@
 141|Da
 142|Ne
 143|OK: izberi   EXIT: prekliči
-
+144|Posodobi vtičnik
+145|Iskanje posodobitev ...
+146|Nameščeno: %s   Na voljo: %s\n\nNamestim posodobitev zdaj?
+147|Vtičnik je posodobljen (različica %s).
+148|Preverjanje ni uspelo. Ali je sprejemnik na spletu?
+149|V izdaji ni namestljive datoteke .ipk.
+150|Posodobitev nameščena. Znova zaženem GUI?
+151|Posodobitev ni uspela. Glej izpis.
+152|ni aktivnih časovnikov
 [hr]
 1|OK: uklj/isklj   MENU: crond/postavke   INFO: pokreni odmah   PLAVA: skripte
 2|Izbriši
@@ -1157,7 +1213,15 @@
 141|Da
 142|Ne
 143|OK: odaberi   EXIT: odustani
-
+144|Ažuriraj dodatak
+145|Traženje ažuriranja ...
+146|Instalirano: %s   Dostupno: %s\n\nInstalirati ažuriranje sada?
+147|Dodatak je ažuran (verzija %s).
+148|Provjera nije uspjela. Je li prijemnik online?
+149|U izdanju nema instalabilne .ipk datoteke.
+150|Ažuriranje instalirano. Ponovno pokrenuti GUI?
+151|Ažuriranje nije uspjelo. Vidi ispis.
+152|nema aktivnih tajmera
 [da]
 1|OK: til/fra   MENU: crond/indstillinger   INFO: kør nu   BLÅ: scripts
 2|Slet
@@ -1302,7 +1366,15 @@
 141|Ja
 142|Nej
 143|OK: vælg   EXIT: annuller
-
+144|Opdater plugin
+145|Søger efter opdateringer ...
+146|Installeret: %s   Tilgængelig: %s\n\nInstaller opdateringen nu?
+147|Pluginet er opdateret (version %s).
+148|Kontrol mislykkedes. Er modtageren online?
+149|Ingen installerbar .ipk i udgivelsen.
+150|Opdatering installeret. Genstart GUI nu?
+151|Opdatering mislykkedes. Se output.
+152|ingen aktive timere
 [sv]
 1|OK: på/av   MENU: crond/inställningar   INFO: kör nu   BLÅ: skript
 2|Ta bort
@@ -1447,7 +1519,15 @@
 141|Ja
 142|Nej
 143|OK: välj   EXIT: avbryt
-
+144|Uppdatera plugin
+145|Söker efter uppdateringar ...
+146|Installerad: %s   Tillgänglig: %s\n\nInstallera uppdateringen nu?
+147|Pluginet är uppdaterat (version %s).
+148|Kontrollen misslyckades. Är mottagaren online?
+149|Ingen installerbar .ipk i utgåvan.
+150|Uppdateringen installerad. Starta om GUI nu?
+151|Uppdateringen misslyckades. Se utdata.
+152|inga aktiva timers
 [no]
 1|OK: av/på   MENU: crond/innstillinger   INFO: kjør nå   BLÅ: skript
 2|Slett
@@ -1592,7 +1672,15 @@
 141|Ja
 142|Nei
 143|OK: velg   EXIT: avbryt
-
+144|Oppdater plugin
+145|Søker etter oppdateringer ...
+146|Installert: %s   Tilgjengelig: %s\n\nInstallere oppdateringen nå?
+147|Pluginen er oppdatert (versjon %s).
+148|Kontrollen mislyktes. Er mottakeren online?
+149|Ingen installerbar .ipk i utgivelsen.
+150|Oppdatering installert. Starte GUI på nytt nå?
+151|Oppdateringen mislyktes. Se utdata.
+152|ingen aktive timere
 [fi]
 1|OK: päälle/pois   MENU: crond/asetukset   INFO: suorita nyt   SININEN: skriptit
 2|Poista
@@ -1737,7 +1825,15 @@
 141|Kyllä
 142|Ei
 143|OK: valitse   EXIT: peruuta
-
+144|Päivitä lisäosa
+145|Haetaan päivityksiä ...
+146|Asennettu: %s   Saatavilla: %s\n\nAsennetaanko päivitys nyt?
+147|Lisäosa on ajan tasalla (versio %s).
+148|Tarkistus epäonnistui. Onko vastaanotin verkossa?
+149|Julkaisusta ei löytynyt asennettavaa .ipk-tiedostoa.
+150|Päivitys asennettu. Käynnistetäänkö GUI uudelleen?
+151|Päivitys epäonnistui. Katso tuloste.
+152|ei aktiivisia ajastimia
 [et]
 1|OK: sees/väljas   MENU: crond/seaded   INFO: käivita kohe   SININE: skriptid
 2|Kustuta
@@ -1882,7 +1978,15 @@
 141|Jah
 142|Ei
 143|OK: vali   EXIT: loobu
-
+144|Uuenda pistikprogrammi
+145|Uuenduste otsimine ...
+146|Paigaldatud: %s   Saadaval: %s\n\nPaigaldada uuendus nüüd?
+147|Pistikprogramm on ajakohane (versioon %s).
+148|Kontroll ebaõnnestus. Kas vastuvõtja on ühendatud?
+149|Väljalaskes pole paigaldatavat .ipk faili.
+150|Uuendus paigaldatud. Taaskäivita GUI?
+151|Uuendus ebaõnnestus. Vaata väljundit.
+152|aktiivseid taimereid pole
 [is]
 1|OK: kveikja/slökkva   MENU: crond/stillingar   INFO: keyra núna   BLÁTT: skriftur
 2|Eyða
@@ -2027,7 +2131,15 @@
 141|Já
 142|Nei
 143|OK: velja   EXIT: hætta við
-
+144|Uppfæra viðbót
+145|Leita að uppfærslum ...
+146|Uppsett: %s   Tiltækt: %s\n\nSetja upp uppfærsluna núna?
+147|Viðbótin er uppfærð (útgáfa %s).
+148|Athugun mistókst. Er móttakarinn nettengdur?
+149|Engin uppsetjanleg .ipk skrá í útgáfunni.
+150|Uppfærsla sett upp. Endurræsa GUI núna?
+151|Uppfærsla mistókst. Sjá úttak.
+152|engir virkir tímar
 [lv]
 1|OK: ieslēgt/izslēgt   MENU: crond/iestatījumi   INFO: palaist tagad   ZILĀ: skripti
 2|Dzēst
@@ -2172,7 +2284,15 @@
 141|Jā
 142|Nē
 143|OK: izvēlēties   EXIT: atcelt
-
+144|Atjaunināt spraudni
+145|Meklē atjauninājumus ...
+146|Instalēts: %s   Pieejams: %s\n\nInstalēt atjauninājumu tagad?
+147|Spraudnis ir atjaunināts (versija %s).
+148|Pārbaude neizdevās. Vai uztvērējs ir tiešsaistē?
+149|Izlaidumā nav atrasts instalējams .ipk.
+150|Atjauninājums instalēts. Restartēt GUI?
+151|Atjaunināšana neizdevās. Skatiet izvadi.
+152|nav aktīvu taimeru
 [lt]
 1|OK: įj./išj.   MENU: crond/nustatymai   INFO: vykdyti dabar   MĖLYNAS: scenarijai
 2|Ištrinti
@@ -2317,7 +2437,15 @@
 141|Taip
 142|Ne
 143|OK: pasirinkti   EXIT: atšaukti
-
+144|Atnaujinti įskiepį
+145|Ieškoma naujinimų ...
+146|Įdiegta: %s   Galima: %s\n\nĮdiegti naujinimą dabar?
+147|Įskiepis yra naujausias (versija %s).
+148|Patikra nepavyko. Ar imtuvas prisijungęs?
+149|Leidime nerasta įdiegiamo .ipk failo.
+150|Naujinimas įdiegtas. Perkrauti GUI?
+151|Naujinimas nepavyko. Žr. išvestį.
+152|nėra aktyvių laikmačių
 [tr]
 1|OK: aç/kapat   MENU: crond/ayarlar   INFO: şimdi çalıştır   MAVİ: betikler
 2|Sil
@@ -2462,7 +2590,15 @@
 141|Evet
 142|Hayır
 143|OK: seç   EXIT: iptal
-
+144|Eklentiyi güncelle
+145|Güncellemeler aranıyor ...
+146|Yüklü: %s   Mevcut: %s\n\nGüncelleme şimdi yüklensin mi?
+147|Eklenti güncel (sürüm %s).
+148|Kontrol başarısız. Alıcı çevrimiçi mi?
+149|Sürümde yüklenebilir .ipk bulunamadı.
+150|Güncelleme yüklendi. GUI yeniden başlatılsın mı?
+151|Güncelleme başarısız. Çıktıya bakın.
+152|etkin zamanlayıcı yok
 [el]
 1|OK: ενεργ./απενεργ.   MENU: crond/ρυθμίσεις   INFO: εκτέλεση τώρα   ΜΠΛΕ: σενάρια
 2|Διαγραφή
@@ -2607,7 +2743,15 @@
 141|Ναι
 142|Όχι
 143|OK: επιλογή   EXIT: ακύρωση
-
+144|Ενημέρωση πρόσθετου
+145|Αναζήτηση ενημερώσεων ...
+146|Εγκατεστημένη: %s   Διαθέσιμη: %s\n\nΕγκατάσταση της ενημέρωσης τώρα;
+147|Το πρόσθετο είναι ενημερωμένο (έκδοση %s).
+148|Ο έλεγχος απέτυχε. Είναι online ο δέκτης;
+149|Δεν βρέθηκε εγκαταστάσιμο .ipk στην έκδοση.
+150|Η ενημέρωση εγκαταστάθηκε. Επανεκκίνηση GUI;
+151|Η ενημέρωση απέτυχε. Δείτε την έξοδο.
+152|κανένας ενεργός χρονοδιακόπτης
 [sq]
 1|OK: aktiv/çaktiv   MENU: crond/cilësimet   INFO: ekzekuto tani   BLU: skriptet
 2|Fshij
@@ -2752,7 +2896,15 @@
 141|Po
 142|Jo
 143|OK: zgjidh   EXIT: anulo
-
+144|Përditëso shtojcën
+145|Po kërkohen përditësime ...
+146|Instaluar: %s   E disponueshme: %s\n\nTa instaloj përditësimin tani?
+147|Shtojca është e përditësuar (versioni %s).
+148|Kontrolli dështoi. A është marrësi online?
+149|Në botim nuk u gjet asnjë .ipk i instalueshëm.
+150|Përditësimi u instalua. Të rinisë GUI-n?
+151|Përditësimi dështoi. Shihni daljen.
+152|asnjë kohëmatës aktiv
 [bg]
 1|OK: вкл./изкл.   MENU: crond/настройки   INFO: стартиране   СИНЬО: скриптове
 2|Изтриване
@@ -2897,7 +3049,15 @@
 141|Да
 142|Не
 143|OK: избор   EXIT: отказ
-
+144|Обновяване на добавката
+145|Търсене на актуализации ...
+146|Инсталирана: %s   Налична: %s\n\nДа се инсталира ли актуализацията сега?
+147|Добавката е актуална (версия %s).
+148|Проверката неуспешна. Онлайн ли е приемникът?
+149|В изданието няма инсталируем .ipk файл.
+150|Актуализацията е инсталирана. Рестарт на GUI?
+151|Актуализацията неуспешна. Вижте изхода.
+152|няма активни таймери
 [ru]
 1|OK: вкл./выкл.   MENU: crond/настройки   INFO: запустить   СИНЯЯ: скрипты
 2|Удалить
@@ -3042,7 +3202,15 @@
 141|Да
 142|Нет
 143|OK: выбрать   EXIT: отмена
-
+144|Обновить плагин
+145|Поиск обновлений ...
+146|Установлена: %s   Доступна: %s\n\nУстановить обновление сейчас?
+147|Плагин актуален (версия %s).
+148|Проверка не удалась. Ресивер в сети?
+149|В релизе нет устанавливаемого .ipk.
+150|Обновление установлено. Перезапустить GUI?
+151|Обновление не удалось. См. вывод.
+152|нет активных таймеров
 [uk]
 1|OK: увімк./вимк.   MENU: crond/налаштування   INFO: запустити   СИНЯ: скрипти
 2|Видалити
@@ -3187,7 +3355,15 @@
 141|Так
 142|Ні
 143|OK: вибрати   EXIT: скасувати
-
+144|Оновити плагін
+145|Пошук оновлень ...
+146|Встановлена: %s   Доступна: %s\n\nВстановити оновлення зараз?
+147|Плагін актуальний (версія %s).
+148|Перевірка не вдалася. Ресивер онлайн?
+149|У релізі немає придатного .ipk.
+150|Оновлення встановлено. Перезапустити GUI?
+151|Оновлення не вдалося. Див. вивід.
+152|немає активних таймерів
 [mk]
 1|OK: вкл./искл.   MENU: crond/поставки   INFO: изврши сега   СИНО: скрипти
 2|Избриши
@@ -3332,7 +3508,15 @@
 141|Да
 142|Не
 143|OK: избери   EXIT: откажи
-
+144|Ажурирај го додатокот
+145|Пребарување ажурирања ...
+146|Инсталирана: %s   Достапна: %s\n\nДа се инсталира ажурирањето сега?
+147|Додатокот е ажуриран (верзија %s).
+148|Проверката не успеа. Дали е приемникот онлајн?
+149|Во изданието нема инсталабилен .ipk.
+150|Ажурирањето е инсталирано. Рестарт на GUI?
+151|Ажурирањето не успеа. Видете го излезот.
+152|нема активни тајмери
 [sr]
 1|OK: uklj./isklj.   MENU: crond/podešavanja   INFO: pokreni   PLAVO: skripte
 2|Obriši
@@ -3477,7 +3661,15 @@
 141|Da
 142|Ne
 143|OK: izaberi   EXIT: otkaži
-
+144|Ažuriraj dodatak
+145|Traženje ažuriranja ...
+146|Instalirano: %s   Dostupno: %s\n\nInstalirati ažuriranje sada?
+147|Dodatak je ažuran (verzija %s).
+148|Provera nije uspela. Da li je risiver na mreži?
+149|U izdanju nema instalabilne .ipk datoteke.
+150|Ažuriranje je instalirano. Ponovo pokrenuti GUI?
+151|Ažuriranje nije uspelo. Pogledajte izlaz.
+152|nema aktivnih tajmera
 [mt]
 1|OK: attiva/iddiżattiva   MENU: crond/settings   INFO: mexxi issa   AZZURR: skripts
 2|Ħassar
@@ -3622,7 +3814,15 @@
 141|Iva
 142|Le
 143|OK: agħżel   EXIT: ikkanċella
-
+144|Aġġorna l-plugin
+145|Qed infittex aġġornamenti ...
+146|Installat: %s   Disponibbli: %s\n\nTinstalla l-aġġornament issa?
+147|Il-plugin huwa aġġornat (verżjoni %s).
+148|Il-kontroll falla. Ir-riċevitur huwa online?
+149|Ma nstab l-ebda .ipk installabbli fil-verżjoni.
+150|Aġġornament installat. Terġa' tibda l-GUI?
+151|L-aġġornament falla. Ara l-output.
+152|l-ebda timers attivi
 [ga]
 1|OK: air/as   MENU: crond/socruithe   INFO: rith anois   GORM: scripteanna
 2|Scrios
@@ -3767,7 +3967,15 @@
 141|Tá
 142|Níl
 143|OK: roghnaigh   EXIT: cealaigh
-
+144|Nuashonraigh an breiseán
+145|Ag cuardach nuashonruithe ...
+146|Suiteáilte: %s   Ar fáil: %s\n\nSuiteáil an nuashonrú anois?
+147|Tá an breiseán cothrom le dáta (leagan %s).
+148|Theip ar an seiceáil. An bhfuil an glacadóir ar líne?
+149|Níor aimsíodh .ipk insuiteáilte sa eisiúint.
+150|Suiteáladh an nuashonrú. Atosaigh an GUI anois?
+151|Theip ar an nuashonrú. Féach an t-aschur.
+152|gan amadóirí gníomhacha
 [ar]
 1|OK: تشغيل/إيقاف   MENU: crond/الإعدادات   INFO: تشغيل الآن   الأزرق: السكربتات
 2|حذف
@@ -3912,3 +4120,12 @@
 141|نعم
 142|لا
 143|OK: اختيار   EXIT: إلغاء
+144|تحديث الإضافة
+145|جارٍ البحث عن تحديثات ...
+146|المثبّت: %s   المتاح: %s\n\nتثبيت التحديث الآن؟
+147|الإضافة محدّثة (الإصدار %s).
+148|فشل الفحص. هل الجهاز متصل بالإنترنت؟
+149|لا يوجد ملف .ipk قابل للتثبيت في الإصدار.
+150|تم تثبيت التحديث. إعادة تشغيل الواجهة الآن؟
+151|فشل التحديث. راجع المخرجات.
+152|لا توجد مؤقتات نشطة

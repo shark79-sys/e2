@@ -42,6 +42,7 @@ from Screens import Standby as StandbyModule
 from Components.ActionMap import ActionMap
 from Components.MenuList import MenuList
 from Components.Label import Label
+from Components.Pixmap import Pixmap
 from Components.Input import Input
 from Components.ScrollLabel import ScrollLabel
 from Components.ConfigList import ConfigListScreen
@@ -55,9 +56,10 @@ except ImportError:
 
 from .cronparser import bad_field, CronExpr, validate, describe, DAYNAMES, MONTHNAMES
 from .translations import TR, translate, is_rtl, normalize
+from . import updater
 from .crontab import sync_crontab, import_crontab, has_state, CRONTAB_FILE
 
-VERSION = "1.6.6"
+VERSION = "1.6.7"
 AUTHOR = "shark79"
 LICENSE_NAME = "GPL-2.0"
 CONFIG_FILE = "/etc/enigma2/crontimer.json"
@@ -439,6 +441,7 @@ TXT, SUB, DIM = "#e9eefc", "#9aa7e8", "#6b78ad"
 HILITE = "#8fb2ff"
 GREEN, RED, YELLOW, BLUE = "#34c98c", "#e0534e", "#e2b93b", "#4a78f0"
 KEYCOL = {"red": RED, "green": GREEN, "yellow": YELLOW, "blue": BLUE}
+TRANSPARENCY = 10          # percent, fixed (not a user setting)
 W_HD, H_HD = 1180, 660
 IMG_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "img")
 
@@ -478,6 +481,12 @@ def rgb(c):
     return int(c.lstrip("#")[-6:], 16)
 
 
+def tc(color):
+    """Background colour with a fixed 10 % transparency (Enigma2 colours are
+    #AARRGGBB, where 00 is opaque), like the EMC mod."""
+    return "#%02x%s" % (int(round(255 * TRANSPARENCY / 100.0)), color[1:])
+
+
 class SB(object):
     """Tiny skin builder: all coordinates in HD pixels, scaled by S()."""
 
@@ -492,7 +501,7 @@ class SB(object):
 
     def card(self, x, y, w, h):
         self.bar(x, y, w, h, LINE)
-        self.bar(x + 1, y + 1, w - 2, h - 2, CARD)
+        self.bar(x + 1, y + 1, w - 2, h - 2, tc(CARD))
 
     def w(self, name, x, y, w, h, font, color=TXT, extra=""):
         if rtl() and "halign" not in extra:
@@ -505,12 +514,12 @@ class SB(object):
         self.p.append('<widget name="%s" position="%d,%d" size="%d,%d" backgroundColor="%s" '
                       'foregroundColor="%s" backgroundColorSelected="%s" '
                       'foregroundColorSelected="#ffffff" scrollbarMode="showOnDemand" zPosition="1" %s />'
-                      % (name, S(x), S(y), S(w), S(h), CARD, TXT, SEL, extra))
+                      % (name, S(x), S(y), S(w), S(h), tc(CARD), TXT, SEL, extra))
 
     def xml(self, name):
         return ('<screen name="%s" position="center,center" size="%d,%d" backgroundColor="%s" '
                 'flags="wfNoBorder" title=" ">%s</screen>'
-                % (name, S(self.W), S(self.H), BG, "".join(self.p)))
+                % (name, S(self.W), S(self.H), tc(BG), "".join(self.p)))
 
 
 def frame(sb, f, chip=False):
@@ -519,16 +528,22 @@ def frame(sb, f, chip=False):
     sb.bar(0, 2, 1, H - 2, LINE)
     sb.bar(W - 1, 2, 1, H - 2, LINE)
     sb.bar(0, H - 1, W, 1, LINE)
+    LW, LH = 21, 46                      # mini traffic light
     if rtl():
-        tx = 340 if chip else 22
+        tx = 360 if chip else 22
         sb.w("hdr_title", tx, 10, W - tx - 22, f + 20, f + 6, TXT, 'valign="center"')
         if chip:
-            sb.w("crond", 22, 14, 318, 36, f - 6, GREEN, 'halign="left" valign="center"')
+            sb.p.append('<widget name="lamp" position="%d,%d" size="%d,%d" alphatest="blend" '
+                        'scale="1" zPosition="1" />' % (S(22), S(10), S(LW), S(LH)))
+            sb.w("crond", 22 + LW + 10, 14, 300, 36, f - 6, GREEN,
+                 'halign="left" valign="center"')
     else:
         sb.w("hdr_title", 22, 10, W - (360 if chip else 44), f + 20, f + 6, TXT,
              'valign="center"')
         if chip:
-            sb.w("crond", W - 340, 14, 318, 36, f - 6, GREEN,
+            sb.p.append('<widget name="lamp" position="%d,%d" size="%d,%d" alphatest="blend" '
+                        'scale="1" zPosition="1" />' % (S(W - 22 - LW), S(10), S(LW), S(LH)))
+            sb.w("crond", W - 22 - LW - 10 - 300, 14, 300, 36, f - 6, GREEN,
                  'halign="right" valign="center"')
     sb.bar(14, 66, W - 28, 1, LINE)
 
@@ -1351,6 +1366,7 @@ class CronTimerList(ListNav, Screen):
         self["hdr_title"] = Label("")
         set_header(self, "%s  v%s" % (_("Cron Timer"), VERSION))
         self["crond"] = Label("")
+        self["lamp"] = Pixmap()
         self["list"] = RowList(timer_row_height(f), f, f - 6)
         self["d_name"] = Label("")
         self["d_sched_h"] = Label(_("Schedule"))
@@ -1389,12 +1405,20 @@ class CronTimerList(ListNav, Screen):
 
     def update_crond(self):
         pids = crond_pids()
-        word = _("running") if pids else _("stopped")
-        self["crond"].setText("\u25a0 crond  %s" % word if not PY2
-                              else "crond  %s" % word)
+        active = any(e.get("enabled", True) for e in self.entries)
+        if not pids:
+            state, color, text = "red", RED, "crond  %s" % _("stopped")
+        elif not active:            # running, but nothing would ever fire
+            state, color, text = "yellow", YELLOW, "crond: %s" % _("no active timers")
+        else:
+            state, color, text = "green", GREEN, "crond  %s" % _("running")
+        self["crond"].setText(text)
         try:
-            self["crond"].instance.setForegroundColor(
-                parseColor(GREEN if pids else RED))
+            self["crond"].instance.setForegroundColor(parseColor(color))
+        except Exception:
+            pass
+        try:
+            self["lamp"].instance.setPixmap(pix("lamp_" + state))
         except Exception:
             pass
 
@@ -1432,6 +1456,7 @@ class CronTimerList(ListNav, Screen):
         if self.entries:
             self["list"].moveToIndex(min(keep, len(self.entries) - 1))
         self.update_details()
+        self.update_crond()
 
     def current(self):
         if not self.entries:
@@ -1524,7 +1549,7 @@ class CronTimerList(ListNav, Screen):
             items.append((_("Edit name and action"), "editfull"))
         items += [(_("Start crond"), "start"), (_("Stop crond"), "stop"),
                   (_("Status (crontab -l)"), "status"), (_("Settings"), "settings"),
-                  (_("About"), "about")]
+                  (_("Update plugin"), "update"), (_("About"), "about")]
         self.session.openWithCallback(self.menu_choice, ChoiceBox,
                                       title=_("Cron service"), list=items)
 
@@ -1537,8 +1562,105 @@ class CronTimerList(ListNav, Screen):
             self.open_settings()
         elif choice[1] == "about":
             self.session.open(ScriptOutput, _("About"), about_text())
+        elif choice[1] == "update":
+            self.update_check()
         else:
             self.run_service(choice[1])
+
+    # ---- update from GitHub (Menu -> Update plugin)
+    def update_run(self, cmd, done):
+        """Run a shell command in the background; call done(retval) when finished."""
+        c = self.upd_c = eConsoleAppContainer()
+        self.upd_done = done
+        try:
+            c.appClosed.append(self.update_closed)
+        except AttributeError:
+            c.appClosed_conn = c.appClosed.connect(self.update_closed)
+        c.execute(cmd)
+
+    def update_closed(self, retval=0):
+        done, self.upd_done, self.upd_c = self.upd_done, None, None
+        if done:
+            done(retval)
+
+    def update_wait(self, text=None):
+        """Show (text) or remove (None) a small 'please wait' box."""
+        box, self.upd_box = getattr(self, "upd_box", None), None
+        if box is not None:
+            try:
+                box.close(True)
+            except Exception:
+                pass
+        if text:
+            self.upd_box = self.session.open(ConfirmBox, _("Update plugin"), text, False)
+
+    def update_message(self, text):
+        self.session.open(ConfirmBox, _("Update plugin"), text, False)
+
+    def update_check(self):
+        if getattr(self, "upd_c", None):
+            return
+        self.update_wait(_("Checking for updates ..."))
+        try:
+            os.remove(updater.RELEASE_JSON)
+        except OSError:
+            pass
+        self.update_run(updater.download_command(updater.API_URL, updater.RELEASE_JSON),
+                        self.update_checked)
+
+    def update_checked(self, retval):
+        self.update_wait(None)
+        try:
+            with open(updater.RELEASE_JSON, "rb") as f:
+                version, url = updater.parse_release(f.read().decode("utf-8", "replace"))
+        except Exception:
+            self.update_message(_("Update check failed. Is the receiver online?"))
+            return
+        if not updater.is_newer(version, VERSION):
+            self.update_message(_("The plugin is up to date (version %s).") % VERSION)
+        elif not url:
+            self.update_message(_("No installable .ipk was found in the release."))
+        else:
+            self.upd_url, self.upd_ver = url, version
+            self.session.openWithCallback(
+                self.update_confirmed, ConfirmBox, _("Update plugin"),
+                _("Installed: %s   Available: %s\n\nInstall the update now?") % (VERSION, version),
+                True, True)
+
+    def update_confirmed(self, ok=False):
+        if not ok:
+            return
+        self.update_wait(_("Checking for updates ..."))
+        try:
+            os.remove(updater.IPK_FILE)
+        except OSError:
+            pass
+        self.update_run(updater.download_command(self.upd_url, updater.IPK_FILE),
+                        self.update_downloaded)
+
+    def update_downloaded(self, retval):
+        if retval != 0 or not os.path.exists(updater.IPK_FILE) \
+                or os.path.getsize(updater.IPK_FILE) < 1024:
+            self.update_wait(None)
+            self.update_message(_("Update check failed. Is the receiver online?"))
+            return
+        self.update_run(updater.install_command(), self.update_installed)
+
+    def update_installed(self, retval):
+        self.update_wait(None)
+        if retval != 0:
+            try:
+                with open(updater.INSTALL_OUT, "rb") as f:
+                    out = f.read().decode("utf-8", "replace")
+            except (IOError, OSError):
+                out = ""
+            self.session.open(ScriptOutput, _("Update failed. See the output for details."),
+                              out.strip() or "opkg: exit %s" % retval)
+            return
+        self.session.openWithCallback(
+            lambda yes: yes and self.session.open(TryQuitMainloop, 3),
+            ConfirmBox, _("Update plugin"),
+            _("Update installed. Restart the GUI now?"), True, True)
 
     def open_settings(self):
         self.session.openWithCallback(self.settings_done, SettingsScreen)

@@ -136,6 +136,22 @@ class Translations(unittest.TestCase):
         for row in T.TABLE:
             self.assertEqual(len(row), len(T.LANGS))
 
+class UpdaterTests(unittest.TestCase):
+    def test_versions(self):
+        from CronTimer import updater as u
+        self.assertTrue(u.is_newer("v1.6.7", "1.6.6"))
+        self.assertTrue(u.is_newer("1.10.0", "1.9.9"))
+        self.assertFalse(u.is_newer("1.6.6", "1.6.6"))
+        self.assertFalse(u.is_newer("", "1.6.6"))
+
+    def test_parse_release(self):
+        from CronTimer import updater as u
+        js = ('{"tag_name":"v1.7.0","assets":[{"name":"notes.txt","browser_download_url":"x"},'
+              '{"name":"enigma2-plugin-extensions-crontimer_1.7.0_all.ipk",'
+              '"browser_download_url":"https://example/a.ipk"}]}')
+        self.assertEqual(u.parse_release(js), ("1.7.0", "https://example/a.ipk"))
+        self.assertEqual(u.parse_release('{"tag_name":"v1.7.0","assets":[]}'), ("1.7.0", None))
+
 
 if __name__ == "__main__":
     unittest.main()

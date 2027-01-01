@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.6.7
+* The dark navy design is 10 % transparent (like the EMC mod); text, selection and keys stay opaque.
+* Menu -> "Update plugin": checks the latest GitHub release and installs its `.ipk` with opkg (asks first, offers a GUI restart).
+* Mini traffic light in the header: green = crond running, yellow = running but no active timer, red = stopped.
+* New texts translated in all 33 languages.
+
 ## 1.6.6
 * A zap that runs together with a wake-up waits a few seconds, so the box does not return to the old channel.
 * EXIT closes the schedule screen.
