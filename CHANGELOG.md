@@ -2,6 +2,11 @@
 
 ## 1.6.9 (unreleased)
 * Colour key labels in the footer share one baseline (words with g or p no longer sit higher).
+* New action "Restart receiver": a full restart that lets Enigma2 shut down cleanly and save its settings.
+* New option "If a recording is running" for zap, deep standby, GUI/receiver restart and shell commands: always run, skip, or postpone until the recording is over (at most 6 hours).
+  Restarts and deep standby also respect a recording that starts within 20 minutes.
+  Not available for lines in the system crontab, because crond runs those. Existing timers keep their behaviour.
+* New texts translated in all 33 languages.
 
 ## 1.6.8
 * Larger text in the details panel on the right (headings 20, values 22; still fits "Huge").

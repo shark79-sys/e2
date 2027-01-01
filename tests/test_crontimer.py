@@ -181,5 +181,141 @@ class UpdaterTests(unittest.TestCase):
         self.assertEqual(u.parse_release('{"tag_name":"v1.7.0","assets":[]}'), ("1.7.0", None))
 
 
+def load_plugin():
+    """Import plugin.py with empty stand-ins for the Enigma2 modules."""
+    import importlib
+    import types
+
+    class Stub(types.ModuleType):
+        __path__ = []
+
+        def __getattr__(self, name):
+            if name.startswith("__"):
+                raise AttributeError(name)
+            value = type(name, (object,), {})
+            setattr(self, name, value)
+            return value
+    for name in ("enigma", "Plugins", "Plugins.Plugin", "Screens", "Screens.Screen",
+                 "Screens.MessageBox", "Screens.ChoiceBox", "Screens.InputBox",
+                 "Screens.VirtualKeyBoard", "Screens.Standby", "Components",
+                 "Components.ActionMap", "Components.MenuList", "Components.Label",
+                 "Components.Pixmap", "Components.Input", "Components.ScrollLabel",
+                 "Components.ConfigList", "Components.config", "Components.MultiContent",
+                 "Tools", "Tools.LoadPixmap", "skin"):
+        sys.modules.setdefault(name, Stub(name))
+    return importlib.import_module("CronTimer.plugin")
+
+
+class Recording(unittest.TestCase):
+    """Recording option of the scheduler, with a simulated receiver."""
+    def setUp(self):
+        self.P = P = load_plugin()
+        self.now, self.rec, self.next_rec, self.opened = 1800000000, False, -1, []
+        test = self
+
+        class RecordTimer(object):
+            def isRecording(self):
+                return test.rec
+
+            def getNextRecordingTime(self):
+                return test.next_rec
+
+        class Nav(object):
+            pass
+        self.session = Nav()
+        self.session.nav = Nav()
+        self.session.nav.RecordTimer = RecordTimer()
+        self.session.nav.getRecordings = lambda: []
+        self.session.open = lambda *a: self.opened.append(a[1:])
+        real = P.time
+
+        class Clock(object):
+            time = staticmethod(lambda: test.now)
+            localtime = staticmethod(lambda *a: real.localtime(*(a or (test.now,))))
+        P.time = Clock
+        self.addCleanup(setattr, P, "time", real)
+
+    def sched(self, **kw):
+        e = dict({"id": "1", "name": "x", "cron": "* * * * *", "action": "reboot",
+                  "rec": "wait", "enabled": True}, **kw)
+        s = self.P.CronScheduler.__new__(self.P.CronScheduler)
+        s.session, s.entries, s.pending, s.last_key = self.session, [e], {}, None
+        s.compiled = {0: CronExpr(e["cron"])}
+        return s
+
+    def step(self, s, seconds=60):
+        self.now += seconds
+        s.tick()
+        return len(self.opened)
+
+    def test_reboot_is_clean_full_restart(self):
+        self.step(self.sched())
+        self.assertEqual(self.opened, [(2,)])
+
+    def test_wait_runs_once_after_recording(self):
+        s = self.sched()
+        self.rec = True
+        for _i in range(5):
+            self.assertEqual(self.step(s), 0)
+        self.rec = False
+        self.assertEqual(self.step(s), 1)       # due and postponed: only one run
+        self.assertEqual(s.pending, {})
+
+    def test_wait_ends_between_minutes(self):
+        s = self.sched(cron="0 0 1 1 *")
+        s.pending = {"1": self.now}
+        self.rec = True
+        self.assertEqual(self.step(s, 10), 0)
+        self.rec = False
+        self.assertEqual(self.step(s, 10), 1)
+        self.assertEqual(self.step(s, 10), 1)
+
+    def test_skip_and_always(self):
+        self.rec = True
+        s = self.sched(rec="skip")
+        self.step(s)
+        self.assertEqual((self.opened, s.pending), ([], {}))
+        old = self.sched()
+        del old.entries[0]["rec"]               # timer from an older version
+        self.assertEqual(self.step(old), 1)
+
+    def test_recording_starts_soon(self):
+        self.next_rec = self.now + 15 * 60
+        self.assertEqual(self.step(self.sched(rec="skip")), 0)
+        self.next_rec = self.now + 60 * 60
+        self.assertEqual(self.step(self.sched(rec="skip")), 1)
+        self.next_rec = self.now + 15 * 60
+        self.assertFalse(self.P.recording_blocks(self.session, "zap"))
+
+    def test_pending_dropped_when_changed_or_too_old(self):
+        for change in ({"enabled": False}, {"rec": "run"}, {"id": "2"}):
+            s = self.sched(cron="0 0 1 1 *")
+            s.pending = {"1": self.now}
+            s.entries[0].update(change)
+            self.assertEqual(self.step(s), 0)
+            self.assertEqual(s.pending, {})
+        s = self.sched(cron="0 0 1 1 *")
+        s.pending = {"1": self.now}
+        self.assertEqual(self.step(s, self.P.REC_MAX_WAIT + 1), 0)
+        self.assertEqual(s.pending, {})
+
+    def test_crontab_lines_are_not_affected(self):
+        self.assertEqual(self.P.rec_mode({"action": "command", "crontab": True, "rec": "skip"}), "run")
+        self.assertEqual(self.P.rec_mode({"action": "command", "rec": "skip"}), "skip")
+
+    def test_wizard(self):
+        P = self.P
+        for action, entry_rec, shown in (("reboot", None, 2), ("zap", None, 0),
+                                         ("zap", "skip", 1), ("message", None, None)):
+            w = P.CronTimerList.__new__(P.CronTimerList)
+            w.work, w.index, w.entries, calls = {"action": action}, None, [], []
+            if entry_rec:
+                w.work["rec"] = entry_rec
+            w.finish = lambda: calls.append("finish")
+            w.choose = lambda cb, title, items, sel: calls.append(sel)
+            w.ask_rec()
+            self.assertEqual(calls, ["finish" if shown is None else shown])
+
+
 if __name__ == "__main__":
     unittest.main()

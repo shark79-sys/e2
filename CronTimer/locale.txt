@@ -151,6 +151,11 @@
 150|Actualización instalada. ¿Reiniciar la GUI ahora?
 151|Error en la actualización. Vea los detalles.
 152|ningún temporizador activo
+153|Reiniciar receptor
+154|Si hay una grabación en curso
+155|Ejecutar siempre
+156|Omitir si está grabando
+157|Aplazar si está grabando
 [pt]
 1|OK: ligar/desligar   MENU: crond/definições   INFO: executar agora   AZUL: scripts
 2|Eliminar
@@ -304,6 +309,11 @@
 150|Atualização instalada. Reiniciar a GUI agora?
 151|Falha na atualização. Veja os detalhes.
 152|nenhum temporizador ativo
+153|Reiniciar recetor
+154|Se houver uma gravação em curso
+155|Executar sempre
+156|Ignorar durante gravação
+157|Adiar durante gravação
 [nl]
 1|OK: aan/uit   MENU: crond/instellingen   INFO: nu uitvoeren   BLAUW: scripts
 2|Verwijderen
@@ -457,6 +467,11 @@
 150|Update geïnstalleerd. GUI nu herstarten?
 151|Update mislukt. Zie de uitvoer.
 152|geen actieve timers
+153|Ontvanger herstarten
+154|Als er een opname loopt
+155|Altijd uitvoeren
+156|Overslaan bij opname
+157|Uitstellen bij opname
 [pl]
 1|OK: wł./wył.   MENU: crond/ustawienia   INFO: uruchom teraz   NIEBIESKI: skrypty
 2|Usuń
@@ -610,6 +625,11 @@
 150|Aktualizacja zainstalowana. Zrestartować GUI?
 151|Aktualizacja nie powiodła się. Zobacz szczegóły.
 152|brak aktywnych timerów
+153|Restart odbiornika
+154|Gdy trwa nagrywanie
+155|Zawsze uruchamiaj
+156|Pomiń podczas nagrywania
+157|Odłóż podczas nagrywania
 [cs]
 1|OK: zap/vyp   MENU: crond/nastavení   INFO: spustit hned   MODRÁ: skripty
 2|Smazat
@@ -763,6 +783,11 @@
 150|Aktualizace nainstalována. Restartovat GUI?
 151|Aktualizace selhala. Viz výstup.
 152|žádné aktivní časovače
+153|Restartovat přijímač
+154|Když probíhá nahrávání
+155|Vždy spustit
+156|Při nahrávání přeskočit
+157|Při nahrávání odložit
 [sk]
 1|OK: zap/vyp   MENU: crond/nastavenia   INFO: spustiť hneď   MODRÁ: skripty
 2|Odstrániť
@@ -916,6 +941,11 @@
 150|Aktualizácia nainštalovaná. Reštartovať GUI?
 151|Aktualizácia zlyhala. Pozrite výstup.
 152|žiadne aktívne časovače
+153|Reštartovať prijímač
+154|Keď prebieha nahrávanie
+155|Vždy spustiť
+156|Pri nahrávaní preskočiť
+157|Pri nahrávaní odložiť
 [sl]
 1|OK: vkl/izkl   MENU: crond/nastavitve   INFO: zaženi zdaj   MODRA: skripte
 2|Izbriši
@@ -1069,6 +1099,11 @@
 150|Posodobitev nameščena. Znova zaženem GUI?
 151|Posodobitev ni uspela. Glej izpis.
 152|ni aktivnih časovnikov
+153|Ponovno zaženi sprejemnik
+154|Če poteka snemanje
+155|Vedno zaženi
+156|Med snemanjem preskoči
+157|Med snemanjem odloži
 [hr]
 1|OK: uklj/isklj   MENU: crond/postavke   INFO: pokreni odmah   PLAVA: skripte
 2|Izbriši
@@ -1222,6 +1257,11 @@
 150|Ažuriranje instalirano. Ponovno pokrenuti GUI?
 151|Ažuriranje nije uspjelo. Vidi ispis.
 152|nema aktivnih tajmera
+153|Ponovno pokreni prijemnik
+154|Ako je snimanje u tijeku
+155|Uvijek pokreni
+156|Preskoči tijekom snimanja
+157|Odgodi tijekom snimanja
 [da]
 1|OK: til/fra   MENU: crond/indstillinger   INFO: kør nu   BLÅ: scripts
 2|Slet
@@ -1375,6 +1415,11 @@
 150|Opdatering installeret. Genstart GUI nu?
 151|Opdatering mislykkedes. Se output.
 152|ingen aktive timere
+153|Genstart modtager
+154|Hvis en optagelse er i gang
+155|Kør altid
+156|Spring over ved optagelse
+157|Udskyd ved optagelse
 [sv]
 1|OK: på/av   MENU: crond/inställningar   INFO: kör nu   BLÅ: skript
 2|Ta bort
@@ -1528,6 +1573,11 @@
 150|Uppdateringen installerad. Starta om GUI nu?
 151|Uppdateringen misslyckades. Se utdata.
 152|inga aktiva timers
+153|Starta om mottagaren
+154|Om en inspelning pågår
+155|Kör alltid
+156|Hoppa över vid inspelning
+157|Skjut upp vid inspelning
 [no]
 1|OK: av/på   MENU: crond/innstillinger   INFO: kjør nå   BLÅ: skript
 2|Slett
@@ -1681,6 +1731,11 @@
 150|Oppdatering installert. Starte GUI på nytt nå?
 151|Oppdateringen mislyktes. Se utdata.
 152|ingen aktive timere
+153|Start mottakeren på nytt
+154|Hvis et opptak pågår
+155|Kjør alltid
+156|Hopp over ved opptak
+157|Utsett ved opptak
 [fi]
 1|OK: päälle/pois   MENU: crond/asetukset   INFO: suorita nyt   SININEN: skriptit
 2|Poista
@@ -1834,6 +1889,11 @@
 150|Päivitys asennettu. Käynnistetäänkö GUI uudelleen?
 151|Päivitys epäonnistui. Katso tuloste.
 152|ei aktiivisia ajastimia
+153|Käynnistä vastaanotin uudelleen
+154|Jos tallennus on käynnissä
+155|Suorita aina
+156|Ohita tallennuksen aikana
+157|Lykkää tallennuksen aikana
 [et]
 1|OK: sees/väljas   MENU: crond/seaded   INFO: käivita kohe   SININE: skriptid
 2|Kustuta
@@ -1987,6 +2047,11 @@
 150|Uuendus paigaldatud. Taaskäivita GUI?
 151|Uuendus ebaõnnestus. Vaata väljundit.
 152|aktiivseid taimereid pole
+153|Taaskäivita vastuvõtja
+154|Kui salvestamine käib
+155|Käivita alati
+156|Salvestamise ajal jäta vahele
+157|Salvestamise ajal lükka edasi
 [is]
 1|OK: kveikja/slökkva   MENU: crond/stillingar   INFO: keyra núna   BLÁTT: skriftur
 2|Eyða
@@ -2140,6 +2205,11 @@
 150|Uppfærsla sett upp. Endurræsa GUI núna?
 151|Uppfærsla mistókst. Sjá úttak.
 152|engir virkir tímar
+153|Endurræsa móttakara
+154|Ef upptaka er í gangi
+155|Keyra alltaf
+156|Sleppa við upptöku
+157|Fresta við upptöku
 [lv]
 1|OK: ieslēgt/izslēgt   MENU: crond/iestatījumi   INFO: palaist tagad   ZILĀ: skripti
 2|Dzēst
@@ -2293,6 +2363,11 @@
 150|Atjauninājums instalēts. Restartēt GUI?
 151|Atjaunināšana neizdevās. Skatiet izvadi.
 152|nav aktīvu taimeru
+153|Pārstartēt uztvērēju
+154|Ja notiek ierakstīšana
+155|Vienmēr izpildīt
+156|Izlaist ieraksta laikā
+157|Atlikt ieraksta laikā
 [lt]
 1|OK: įj./išj.   MENU: crond/nustatymai   INFO: vykdyti dabar   MĖLYNAS: scenarijai
 2|Ištrinti
@@ -2446,6 +2521,11 @@
 150|Naujinimas įdiegtas. Perkrauti GUI?
 151|Naujinimas nepavyko. Žr. išvestį.
 152|nėra aktyvių laikmačių
+153|Perkrauti imtuvą
+154|Jei vyksta įrašymas
+155|Visada vykdyti
+156|Praleisti įrašymo metu
+157|Atidėti įrašymo metu
 [tr]
 1|OK: aç/kapat   MENU: crond/ayarlar   INFO: şimdi çalıştır   MAVİ: betikler
 2|Sil
@@ -2599,6 +2679,11 @@
 150|Güncelleme yüklendi. GUI yeniden başlatılsın mı?
 151|Güncelleme başarısız. Çıktıya bakın.
 152|etkin zamanlayıcı yok
+153|Alıcıyı yeniden başlat
+154|Kayıt sürüyorsa
+155|Her zaman çalıştır
+156|Kayıt sırasında atla
+157|Kayıt sırasında ertele
 [el]
 1|OK: ενεργ./απενεργ.   MENU: crond/ρυθμίσεις   INFO: εκτέλεση τώρα   ΜΠΛΕ: σενάρια
 2|Διαγραφή
@@ -2752,6 +2837,11 @@
 150|Η ενημέρωση εγκαταστάθηκε. Επανεκκίνηση GUI;
 151|Η ενημέρωση απέτυχε. Δείτε την έξοδο.
 152|κανένας ενεργός χρονοδιακόπτης
+153|Επανεκκίνηση δέκτη
+154|Αν γίνεται εγγραφή
+155|Εκτέλεση πάντα
+156|Παράλειψη σε εγγραφή
+157|Αναβολή σε εγγραφή
 [sq]
 1|OK: aktiv/çaktiv   MENU: crond/cilësimet   INFO: ekzekuto tani   BLU: skriptet
 2|Fshij
@@ -2905,6 +2995,11 @@
 150|Përditësimi u instalua. Të rinisë GUI-n?
 151|Përditësimi dështoi. Shihni daljen.
 152|asnjë kohëmatës aktiv
+153|Rinis marrësin
+154|Nëse po regjistrohet
+155|Ekzekuto gjithmonë
+156|Kapërce gjatë regjistrimit
+157|Shty gjatë regjistrimit
 [bg]
 1|OK: вкл./изкл.   MENU: crond/настройки   INFO: стартиране   СИНЬО: скриптове
 2|Изтриване
@@ -3058,6 +3153,11 @@
 150|Актуализацията е инсталирана. Рестарт на GUI?
 151|Актуализацията неуспешна. Вижте изхода.
 152|няма активни таймери
+153|Рестарт на приемника
+154|Ако тече запис
+155|Изпълнявай винаги
+156|Пропусни при запис
+157|Отложи при запис
 [ru]
 1|OK: вкл./выкл.   MENU: crond/настройки   INFO: запустить   СИНЯЯ: скрипты
 2|Удалить
@@ -3211,6 +3311,11 @@
 150|Обновление установлено. Перезапустить GUI?
 151|Обновление не удалось. См. вывод.
 152|нет активных таймеров
+153|Перезапустить ресивер
+154|Если идёт запись
+155|Выполнять всегда
+156|Пропустить при записи
+157|Отложить при записи
 [uk]
 1|OK: увімк./вимк.   MENU: crond/налаштування   INFO: запустити   СИНЯ: скрипти
 2|Видалити
@@ -3364,6 +3469,11 @@
 150|Оновлення встановлено. Перезапустити GUI?
 151|Оновлення не вдалося. Див. вивід.
 152|немає активних таймерів
+153|Перезапустити ресивер
+154|Якщо триває запис
+155|Виконувати завжди
+156|Пропустити під час запису
+157|Відкласти під час запису
 [mk]
 1|OK: вкл./искл.   MENU: crond/поставки   INFO: изврши сега   СИНО: скрипти
 2|Избриши
@@ -3517,6 +3627,11 @@
 150|Ажурирањето е инсталирано. Рестарт на GUI?
 151|Ажурирањето не успеа. Видете го излезот.
 152|нема активни тајмери
+153|Рестартирај го приемникот
+154|Ако е во тек снимање
+155|Секогаш изврши
+156|Прескокни при снимање
+157|Одложи при снимање
 [sr]
 1|OK: uklj./isklj.   MENU: crond/podešavanja   INFO: pokreni   PLAVO: skripte
 2|Obriši
@@ -3670,6 +3785,11 @@
 150|Ažuriranje je instalirano. Ponovo pokrenuti GUI?
 151|Ažuriranje nije uspelo. Pogledajte izlaz.
 152|nema aktivnih tajmera
+153|Restartuj prijemnik
+154|Ako je snimanje u toku
+155|Uvek pokreni
+156|Preskoči tokom snimanja
+157|Odloži tokom snimanja
 [mt]
 1|OK: attiva/iddiżattiva   MENU: crond/settings   INFO: mexxi issa   AZZURR: skripts
 2|Ħassar
@@ -3823,6 +3943,11 @@
 150|Aġġornament installat. Terġa' tibda l-GUI?
 151|L-aġġornament falla. Ara l-output.
 152|l-ebda timers attivi
+153|Erġa' ibda r-riċevitur
+154|Jekk ikun hemm reġistrazzjoni għaddejja
+155|Ħaddem dejjem
+156|Aqbeż waqt reġistrazzjoni
+157|Ipposponi waqt reġistrazzjoni
 [ga]
 1|OK: air/as   MENU: crond/socruithe   INFO: rith anois   GORM: scripteanna
 2|Scrios
@@ -3976,6 +4101,11 @@
 150|Suiteáladh an nuashonrú. Atosaigh an GUI anois?
 151|Theip ar an nuashonrú. Féach an t-aschur.
 152|gan amadóirí gníomhacha
+153|Atosaigh an glacadóir
+154|Má tá taifeadadh ar siúl
+155|Rith i gcónaí
+156|Léim le linn taifeadta
+157|Cuir siar le linn taifeadta
 [ar]
 1|OK: تشغيل/إيقاف   MENU: crond/الإعدادات   INFO: تشغيل الآن   الأزرق: السكربتات
 2|حذف
@@ -4129,3 +4259,8 @@
 150|تم تثبيت التحديث. إعادة تشغيل الواجهة الآن؟
 151|فشل التحديث. راجع المخرجات.
 152|لا توجد مؤقتات نشطة
+153|إعادة تشغيل الجهاز
+154|إذا كان هناك تسجيل جارٍ
+155|تشغيل دائمًا
+156|تخطٍّ أثناء التسجيل
+157|تأجيل أثناء التسجيل

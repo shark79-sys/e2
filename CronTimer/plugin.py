@@ -74,11 +74,21 @@ ACTIONS = [
     ("wakeup", "Wake up from standby"),
     ("deepstandby", "Deep standby (shutdown)"),
     ("restart", "Restart GUI"),
+    ("reboot", "Restart receiver"),
     ("command", "Run shell command"),
     ("message", "Show message"),
 ]
 ACTION_NAMES = dict(ACTIONS)
 NEEDS_ARG = ("zap", "command", "message")
+# What a timer does while a recording is running ("rec" in the timer, missing = run).
+# Only for actions that can disturb a recording and that the plugin runs itself;
+# lines in the system crontab are started by crond, which knows no recordings.
+REC_ACTIONS = ("zap", "deepstandby", "restart", "reboot", "command")
+POWER_ACTIONS = ("deepstandby", "restart", "reboot")
+REC_MODES = [("run", "Always run"), ("skip", "Skip while recording"),
+             ("wait", "Postpone while recording")]
+REC_MARGIN = 20 * 60       # power actions also respect a recording that starts soon
+REC_MAX_WAIT = 6 * 3600    # a postponed run is dropped after this time
 
 LANG_CHOICES = [("auto", None), ("en", "English"), ("de", "Deutsch"),
                 ("fr", "Français"), ("it", "Italiano"),
@@ -316,6 +326,38 @@ def service_report(cmd, output):
 
 
 # ------------------------------------------------------------- scheduler
+def rec_mode(entry):
+    """"run", "skip" or "wait": what to do while a recording is running."""
+    action = entry.get("action")
+    if action not in REC_ACTIONS or (action == "command" and entry.get("crontab")):
+        return "run"
+    mode = entry.get("rec")
+    return mode if mode in ("skip", "wait") else "run"
+
+
+def recording_blocks(session, action):
+    """True if a recording is running, or starts soon and the action would
+    take the receiver or the GUI down."""
+    nav = session.nav
+    try:
+        if nav.RecordTimer.isRecording():
+            return True
+    except Exception as err:
+        print("[CronTimer] record timer check failed: %s" % err)
+    try:
+        if nav.getRecordings():             # instant recordings, streams
+            return True
+    except Exception as err:
+        print("[CronTimer] recording check failed: %s" % err)
+    if action in POWER_ACTIONS:
+        try:
+            left = nav.RecordTimer.getNextRecordingTime() - time.time()
+            return 0 < left < REC_MARGIN    # -1 = no recording planned
+        except Exception as err:
+            print("[CronTimer] next recording check failed: %s" % err)
+    return False
+
+
 class CronScheduler(object):
     def __init__(self, session):
         self.session = session
@@ -325,6 +367,7 @@ class CronScheduler(object):
         self.last_key = None
         self.wake_at = 0
         self.delayed = []
+        self.pending = {}                       # timer id -> time it was due
         self.reload()
         self.timer = eTimer()
         try:
@@ -346,6 +389,7 @@ class CronScheduler(object):
         now = time.localtime()
         if now.tm_year < 2015:
             return
+        done = self.run_pending()
         key = (now.tm_year, now.tm_yday, now.tm_hour, now.tm_min)
         if key == self.last_key:
             return
@@ -354,8 +398,37 @@ class CronScheduler(object):
             if e.get("action") == "command" and e.get("crontab"):
                 continue                        # system crond runs these
             expr = self.compiled.get(i)
-            if e.get("enabled", True) and expr and expr.matches(now):
-                self.run(e)
+            if e.get("enabled", True) and expr and expr.matches(now) \
+                    and e.get("id") not in done:
+                self.run_due(e)
+
+    def run_due(self, entry):
+        """A scheduled run: respects the recording option of the timer."""
+        mode = rec_mode(entry)
+        if mode != "run" and recording_blocks(self.session, entry.get("action")):
+            print("[CronTimer] recording: %s %s" % (mode, entry.get("name")))
+            if mode == "wait":                  # several due runs become one
+                self.pending.setdefault(entry.get("id"), time.time())
+            return
+        self.run(entry)
+
+    def run_pending(self):
+        """Run postponed timers once the recording is over; returns their ids."""
+        done = []
+        for eid, since in list(self.pending.items()):
+            entry = None
+            for e in self.entries:
+                if e.get("id") == eid:
+                    entry = e
+            if entry is None or not entry.get("enabled", True) \
+                    or rec_mode(entry) != "wait" \
+                    or time.time() - since > REC_MAX_WAIT:
+                del self.pending[eid]           # deleted, changed or too late
+            elif not recording_blocks(self.session, entry.get("action")):
+                del self.pending[eid]
+                done.append(eid)
+                self.run(entry)
+        return done
 
     def run(self, entry):
         action = entry.get("action")
@@ -375,6 +448,8 @@ class CronScheduler(object):
                 self.session.open(TryQuitMainloop, 1)
             elif action == "restart":
                 self.session.open(TryQuitMainloop, 3)
+            elif action == "reboot":
+                self.session.open(TryQuitMainloop, 2)
             elif action == "command":
                 c = eConsoleAppContainer()
                 self.containers.append(c)
@@ -692,7 +767,7 @@ def _txt(x, y, w, h, font, text, color, flags):
 
 
 ACTION_CODE = {"zap": "ZAP", "standby": "STANDBY", "wakeup": "WAKE",
-               "deepstandby": "SHUTDOWN", "restart": "GUI", "command": "CMD",
+               "deepstandby": "SHUTDOWN", "restart": "GUI", "reboot": "REBOOT", "command": "CMD",
                "message": "MSG"}
 
 
@@ -1455,6 +1530,9 @@ class CronTimerList(ListNav, Screen):
             what += ": " + e["arg"]
         if e.get("crontab") and e.get("action") == "command":
             what += "   [crontab]"
+        mode = rec_mode(e)
+        if mode != "run":                       # two lines: option and command/channel
+            what = "%s\n%s" % (e.get("arg") or what, _(dict(REC_MODES)[mode]))
         self["d_act"].setText(what)
 
     def refresh(self, keep=0):
@@ -1775,12 +1853,14 @@ class CronTimerList(ListNav, Screen):
         keys = [k for k, _l in ACTIONS]
         sel = keys.index(self.work["action"]) if self.work.get("action") in keys else 0
         items = [(_(label), key) for key, label in ACTIONS]
+        self.choose(self.got_action, _("Action"), items, sel)
+
+    def choose(self, callback, title, items, sel):
         try:
-            self.session.openWithCallback(self.got_action, ChoiceBox,
-                                          title=_("Action"), list=items, selection=sel)
+            self.session.openWithCallback(callback, ChoiceBox,
+                                          title=title, list=items, selection=sel)
         except TypeError:
-            self.session.openWithCallback(self.got_action, ChoiceBox,
-                                          title=_("Action"), list=items)
+            self.session.openWithCallback(callback, ChoiceBox, title=title, list=items)
 
     def got_action(self, choice=None):
         if choice is None:
@@ -1798,7 +1878,7 @@ class CronTimerList(ListNav, Screen):
         else:
             self.work["arg"] = ""
             self.work["crontab"] = False
-            self.finish()
+            self.ask_rec()
 
     def got_arg(self, value=None):
         if value is None:
@@ -1808,7 +1888,7 @@ class CronTimerList(ListNav, Screen):
             self.ask_crontab()
         else:
             self.work["crontab"] = False
-            self.finish()
+            self.ask_rec()
 
     def ask_crontab(self):
         self.session.openWithCallback(
@@ -1818,6 +1898,27 @@ class CronTimerList(ListNav, Screen):
 
     def got_crontab(self, answer=False):
         self.work["crontab"] = bool(answer)
+        self.ask_rec()
+
+    def ask_rec(self):
+        """Ask what to do while recording, where the plugin can act on it."""
+        action = self.work.get("action")
+        if action not in REC_ACTIONS or self.work.get("crontab"):
+            self.work.pop("rec", None)
+            self.finish()
+            return
+        keys = [k for k, _l in REC_MODES]
+        mode = self.work.get("rec")
+        if mode not in keys:                    # new timer, or one from before 1.6.9
+            new = self.index is None or self.entries[self.index].get("action") != action
+            mode = "wait" if new and action in POWER_ACTIONS else "run"
+        self.choose(self.got_rec, _("If a recording is running"),
+                    [(_(label), key) for key, label in REC_MODES], keys.index(mode))
+
+    def got_rec(self, choice=None):
+        if choice is None:
+            return
+        self.work["rec"] = choice[1]
         self.finish()
 
     def finish(self):

@@ -9,7 +9,9 @@ Cron scheduler and script runner for Enigma2 receivers, in one plugin.
 * Script browser: any folder, `.sh` and `.py` files, test-run with OK, output on screen
 * Writes plain lines to `/etc/cron/crontabs/root` and imports the lines already there
 * Menu: start / stop / status of crond (`/etc/init.d/crond`, `crontab -l`)
-* Actions: zap, standby, wake up, deep standby, restart GUI, shell command, message
+* Actions: zap, standby, wake up, deep standby, restart GUI, restart receiver, shell command, message
+* Recording protection per timer: always run, skip, or postpone while a recording is running
+  (not for lines in the system crontab, crond runs those)
 * 33 languages including Arabic (right-to-left layout), automatic from the box language
 * Scales automatically for HD, Full HD, WQHD and 4K (or forced in Settings)
 

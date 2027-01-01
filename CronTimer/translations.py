@@ -284,6 +284,12 @@ TABLE = [
  ('Update installed. Restart the GUI now?', 'Update installiert. GUI jetzt neu starten?', "Mise à jour installée. Redémarrer l'interface ?", 'Aggiornamento installato. Riavviare la GUI?', 'Actualizare instalată. Repornești GUI acum?', 'A frissítés telepítve. Újraindítja a GUI-t?'),
  ('Update failed. See the output for details.', 'Update fehlgeschlagen. Details in der Ausgabe.', 'Échec de la mise à jour. Voir la sortie.', "Aggiornamento non riuscito. Vedi l'output.", 'Actualizarea a eșuat. Vezi detaliile.', 'A frissítés sikertelen. Lásd a kimenetet.'),
  ('no active timers', 'keine aktiven Timer', 'aucun minuteur actif', 'nessun timer attivo', 'niciun timer activ', 'nincs aktív időzítő'),
+ # --- restart receiver, recording option
+ ("Restart receiver", "Receiver neu starten", "Redémarrer le récepteur", "Riavvia ricevitore", "Repornește receiverul", "Vevő újraindítása"),
+ ("If a recording is running", "Wenn eine Aufnahme läuft", "Si un enregistrement est en cours", "Se è in corso una registrazione", "Dacă o înregistrare este în curs", "Ha felvétel van folyamatban"),
+ ("Always run", "Immer ausführen", "Toujours exécuter", "Esegui sempre", "Rulează întotdeauna", "Futtatás mindig"),
+ ("Skip while recording", "Bei Aufnahme überspringen", "Ignorer si enregistrement", "Salta se registra", "Omite la înregistrare", "Felvételkor kihagyás"),
+ ("Postpone while recording", "Bei Aufnahme verschieben", "Reporter si enregistrement", "Rinvia se registra", "Amână la înregistrare", "Felvételkor halasztás"),
 ]
 
 TR = {}
