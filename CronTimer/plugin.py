@@ -59,7 +59,7 @@ from .translations import TR, translate, is_rtl, normalize
 from . import updater
 from .crontab import sync_crontab, import_crontab, has_state, CRONTAB_FILE
 
-VERSION = "1.6.7"
+VERSION = "1.6.8"
 AUTHOR = "shark79"
 LICENSE_NAME = "GPL-2.0"
 CONFIG_FILE = "/etc/enigma2/crontimer.json"
@@ -593,20 +593,23 @@ def main_skin():
     x, w, y = g["rx"] + 18, g["rw"] - 36, top + 14
     sb.w("d_name", x, y, w, f + 10, f + 2, TXT, 'valign="center" wrap="1"')
     y += f + 20
-    sb.w("d_sched_h", x, y, w, 26, f - 10, SUB)
-    y += 28
+    hf = f - 6                                  # small headings
+    vf = f - 4 if f <= 30 else f - 6            # values (keeps "Huge" inside the card)
+    hb = hf + 10
+    sb.w("d_sched_h", x, y, w, hb, hf, SUB)
+    y += hb + 2
     sb.w("d_cron", x, y, w, f + 6, f, HILITE)
     y += f + 8
-    lh = f - 8 + 6
-    sb.w("d_desc", x, y, w, 2 * lh, f - 8, TXT, 'wrap="1"')
+    lh = vf + 6
+    sb.w("d_desc", x, y, w, 2 * lh, vf, TXT, 'wrap="1"')
     y += 2 * lh + 10
-    sb.w("d_next_h", x, y, w, 26, f - 10, SUB)
-    y += 28
-    sb.w("d_next", x, y, w, 3 * lh + 4, f - 8, TXT)
+    sb.w("d_next_h", x, y, w, hb, hf, SUB)
+    y += hb + 2
+    sb.w("d_next", x, y, w, 3 * lh + 4, vf, TXT)
     y += 3 * lh + 14
-    sb.w("d_act_h", x, y, w, 26, f - 10, SUB)
-    y += 28
-    sb.w("d_act", x, y, w, 2 * lh, f - 8, TXT, 'wrap="1"')
+    sb.w("d_act_h", x, y, w, hb, hf, SUB)
+    y += hb + 2
+    sb.w("d_act", x, y, w, 2 * lh, vf, TXT, 'wrap="1"')
     footer(sb, ["red", "green", "yellow", "blue"], f)
     return sb.xml("CronTimerList")
 

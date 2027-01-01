@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.6.8
+* Larger text in the details panel on the right (headings 20, values 22; still fits "Huge").
+
 ## 1.6.7
 * The dark navy design is 10 % transparent (like the EMC mod); text, selection and keys stay opaque.
 * Menu -> "Update plugin": checks the latest GitHub release and installs its `.ipk` with opkg (asks first, offers a GUI restart).
